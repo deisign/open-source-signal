@@ -1,0 +1,199 @@
+{
+  "issue_number": "171",
+  "date_iso": "2026-11-28",
+  "date_label_en": "28 November 2026",
+  "date_label_uk": "28 листопада 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Tool Radar",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Seven tools for archiving, analysis and presentation.",
+  "subtitle_uk": "Сім інструментів для архівування, аналізу та представлення.",
+  "dek_en": "From archived records to visual investigation outputs.",
+  "dek_uk": "Від архівних записів до візуальних результатів розслідування.",
+  "editorial_frame": {
+    "what_this_is": "Editorial selection for 28 November, prepared 29 November.",
+    "what_this_is_not": "A list of new releases or independent technical tests."
+  },
+  "rubric_map": [
+    "🧰 Tool Radar / Радар інструментів",
+    "🗄️ Evidence & Archive / Докази й архів",
+    "🛡️ Investigator OPSEC / Безпека дослідника",
+    "🔗 Entity Research / Дослідження сутностей"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Registry IDs checked; full historical archive deduplication and independent technical tests not completed."
+  ],
+  "items": [
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "pywb",
+      "source_url": "https://github.com/webrecorder/pywb",
+      "source_date_label_en": "Editorial selection, 28 November 2026",
+      "source_date_label_uk": "Редакційна добірка, 28 листопада 2026",
+      "title_en": "pywb: Replay archived websites",
+      "title_uk": "pywb: Відтворювати архівовані вебсайти",
+      "what_happened_en": "Replay archived websites.",
+      "what_happened_uk": "Відтворювати архівовані вебсайти.",
+      "why_it_matters_en": "Supports structured investigative workflows.",
+      "why_it_matters_uk": "Підтримує структуровані процеси розслідування.",
+      "how_to_use_en": "Use nonsensitive warc and indexes to evaluate archived web pages.",
+      "how_to_use_uk": "Перевірте на нечутливих даних: warc та індекси. Результат: архівовані вебсторінки.",
+      "limits_en": "Replay does not establish authenticity.",
+      "limits_uk": "Відтворення не підтверджує автентичність.",
+      "tags": [
+        "tool-radar",
+        "pywb"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "warcio",
+      "source_url": "https://github.com/webrecorder/warcio",
+      "source_date_label_en": "Editorial selection, 28 November 2026",
+      "source_date_label_uk": "Редакційна добірка, 28 листопада 2026",
+      "title_en": "warcio: Process WARC and ARC records in Python",
+      "title_uk": "warcio: Обробляти записи WARC та ARC у Python",
+      "what_happened_en": "Process WARC and ARC records in Python.",
+      "what_happened_uk": "Обробляти записи WARC та ARC у Python.",
+      "why_it_matters_en": "Supports structured investigative workflows.",
+      "why_it_matters_uk": "Підтримує структуровані процеси розслідування.",
+      "how_to_use_en": "Use nonsensitive archive files to evaluate extracted archive records.",
+      "how_to_use_uk": "Перевірте на нечутливих даних: архівні файли. Результат: вилучені архівні записи.",
+      "limits_en": "Requires programming skills.",
+      "limits_uk": "Потребує навичок програмування.",
+      "tags": [
+        "tool-radar",
+        "warcio"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "TimelineJS",
+      "source_url": "https://timeline.knightlab.com/",
+      "source_date_label_en": "Editorial selection, 28 November 2026",
+      "source_date_label_uk": "Редакційна добірка, 28 листопада 2026",
+      "title_en": "TimelineJS: Publish interactive timelines",
+      "title_uk": "TimelineJS: Публікувати інтерактивні хронології",
+      "what_happened_en": "Publish interactive timelines.",
+      "what_happened_uk": "Публікувати інтерактивні хронології.",
+      "why_it_matters_en": "Supports structured investigative workflows.",
+      "why_it_matters_uk": "Підтримує структуровані процеси розслідування.",
+      "how_to_use_en": "Use nonsensitive dated events to evaluate interactive timeline.",
+      "how_to_use_uk": "Перевірте на нечутливих даних: датовані події. Результат: інтерактивна хронологія.",
+      "limits_en": "Presentation is not independent verification.",
+      "limits_uk": "Представлення не є незалежною перевіркою.",
+      "tags": [
+        "tool-radar",
+        "timelinejs"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Datawrapper",
+      "source_url": "https://www.datawrapper.de/",
+      "source_date_label_en": "Editorial selection, 28 November 2026",
+      "source_date_label_uk": "Редакційна добірка, 28 листопада 2026",
+      "title_en": "Datawrapper: Publish charts, maps and tables",
+      "title_uk": "Datawrapper: Публікувати графіки, карти й таблиці",
+      "what_happened_en": "Publish charts, maps and tables.",
+      "what_happened_uk": "Публікувати графіки, карти й таблиці.",
+      "why_it_matters_en": "Supports structured investigative workflows.",
+      "why_it_matters_uk": "Підтримує структуровані процеси розслідування.",
+      "how_to_use_en": "Use nonsensitive structured data to evaluate published graphics.",
+      "how_to_use_uk": "Перевірте на нечутливих даних: структуровані дані. Результат: опублікована графіка.",
+      "limits_en": "Check denominators and data quality.",
+      "limits_uk": "Перевіряйте знаменники та якість даних.",
+      "tags": [
+        "tool-radar",
+        "datawrapper"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Flowsint",
+      "source_url": "https://www.flowsint.io/docs/overview",
+      "source_date_label_en": "Editorial selection, 28 November 2026",
+      "source_date_label_uk": "Редакційна добірка, 28 листопада 2026",
+      "title_en": "Flowsint: Explore entity relationships in graphs",
+      "title_uk": "Flowsint: Досліджувати зв’язки сутностей у графах",
+      "what_happened_en": "Explore entity relationships in graphs.",
+      "what_happened_uk": "Досліджувати зв’язки сутностей у графах.",
+      "why_it_matters_en": "Supports structured investigative workflows.",
+      "why_it_matters_uk": "Підтримує структуровані процеси розслідування.",
+      "how_to_use_en": "Use nonsensitive entities and relationships to evaluate investigation graph.",
+      "how_to_use_uk": "Перевірте на нечутливих даних: сутності та зв’язки. Результат: граф розслідування.",
+      "limits_en": "Relationships require independent corroboration.",
+      "limits_uk": "Зв’язки потребують незалежного підтвердження.",
+      "tags": [
+        "tool-radar",
+        "flowsint"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "World Monitor",
+      "source_url": "https://github.com/koala73/worldmonitor",
+      "source_date_label_en": "Editorial selection, 28 November 2026",
+      "source_date_label_uk": "Редакційна добірка, 28 листопада 2026",
+      "title_en": "World Monitor: Discover global monitoring signals",
+      "title_uk": "World Monitor: Виявляти сигнали глобального моніторингу",
+      "what_happened_en": "Discover global monitoring signals.",
+      "what_happened_uk": "Виявляти сигнали глобального моніторингу.",
+      "why_it_matters_en": "Supports structured investigative workflows.",
+      "why_it_matters_uk": "Підтримує структуровані процеси розслідування.",
+      "how_to_use_en": "Use nonsensitive aggregated public information to evaluate monitoring dashboard.",
+      "how_to_use_uk": "Перевірте на нечутливих даних: агрегована публічна інформація. Результат: панель моніторингу.",
+      "limits_en": "Verify signals against original sources.",
+      "limits_uk": "Перевіряйте сигнали за першоджерелами.",
+      "tags": [
+        "tool-radar",
+        "world_monitor"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "ImgOps",
+      "source_url": "https://imgops.com/",
+      "source_date_label_en": "Editorial selection, 28 November 2026",
+      "source_date_label_uk": "Редакційна добірка, 28 листопада 2026",
+      "title_en": "ImgOps: Route images to external processing services",
+      "title_uk": "ImgOps: Передавати зображення до зовнішніх сервісів обробки",
+      "what_happened_en": "Route images to external processing services.",
+      "what_happened_uk": "Передавати зображення до зовнішніх сервісів обробки.",
+      "why_it_matters_en": "Supports structured investigative workflows.",
+      "why_it_matters_uk": "Підтримує структуровані процеси розслідування.",
+      "how_to_use_en": "Use nonsensitive images to evaluate external search or processing results.",
+      "how_to_use_uk": "Перевірте на нечутливих даних: зображення. Результат: результати зовнішнього пошуку чи обробки.",
+      "limits_en": "Do not submit sensitive evidence to untrusted services.",
+      "limits_uk": "Не передавайте чутливі докази ненадійним сервісам.",
+      "tags": [
+        "tool-radar",
+        "imgops"
+      ]
+    }
+  ]
+}
