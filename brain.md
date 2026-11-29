@@ -1,6 +1,6 @@
 # Open Source Signal — brain.md
 
-Last updated: 2026-11-24 (Europe/Kyiv). Read this file before every editorial or publishing session. This is the operational memory, not a replacement for the code or editorial policies. Update it after confirmed publication or an operational change.
+Last updated: 2026-11-29 (Europe/Kyiv). Read this file before every editorial or publishing session. This is the operational memory, not a replacement for the code or editorial policies. Update it after confirmed publication or an operational change.
 
 ## 1. Identity and editorial contract
 
@@ -24,7 +24,7 @@ Last updated: 2026-11-24 (Europe/Kyiv). Read this file before every editorial or
 - Toolkit: data/osint_tools.yaml, data/osint_tool_categories.yaml, scripts/build_toolkit.py, templates/toolkit.html.j2. Public page https://osintsignal.org/toolkit/. Do NOT use data/toolkit.json as a second registry.
 - Source registries: data/sources_web.yaml, data/sources_telegram.yaml.
 - Daily Telegram: telegram_digest.py, send_telegram.py, telegram_sent_log.py, .github/workflows/telegram.yml, telegram/requests/, data/telegram_sent.json.
-- Weekly Telegram: .github/workflows/weekly-telegram.yml, telegram/weekly_requests/. Current implementation is hardcoded to W47; inspect and update for the actual week before triggering. It does not share daily duplicate protection. Never rerun blindly.
+- Weekly Telegram: .github/workflows/weekly-telegram.yml, telegram/weekly_requests/. Current implementation is hardcoded to W48; inspect and update for the actual week before triggering. It does not share daily duplicate protection. Never rerun blindly.
 
 ## 3. Daily schema and validation
 
@@ -82,3 +82,10 @@ Allowed tested_status: core, recommended, situational, watchlist, caution, depre
 ## 8. Tool Radar candidate intake
 
 Read `tool-radar-backlog.md` before Saturday selection and Toolkit updates. Evaluate user-submitted tools on receipt, record verdicts including rejections, and deduplicate against prior issues and the canonical Toolkit. Intake is not publication approval. Backlog statuses are separate from Toolkit tested_status values.
+
+## 9. Operational state — 2026-11-29
+
+- Tool Radar #171 committed; seven Toolkit additions committed. CI and deployment not independently checked.
+- Weekly W48 canonical file committed in 7debb7c. Erroneous daily #172 removed in c2eedd3. User confirmed deployment; CI run not independently inspected.
+- Weekly Telegram workflow switched to W48 in 75bbbdb. Single request telegram/weekly_requests/2026-W48.json committed in 2999a00. Delivery not yet verified; do not resend without inspecting the run.
+- Read brain.md before publication; never substitute daily schema for weekly. Next daily number should be checked against the archive (#172 expected).
