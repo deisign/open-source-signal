@@ -1,0 +1,257 @@
+{
+  "issue_number": "W48",
+  "slug": "open-source-signal-weekly-2026-W48",
+  "output_name": "open-source-signal-weekly-2026-W48.html",
+  "date_iso": "2026-11-29",
+  "week_label_en": "23–29 November 2026",
+  "week_label_uk": "23–29 листопада 2026",
+  "title_en": "Open Source Signal Weekly",
+  "title_uk": "Тижневий сигнал відкритих джерел",
+  "subtitle_en": "When numbers become evidence",
+  "subtitle_uk": "Коли цифри стають доказами",
+  "dek_en": "23–29 November: administrative records, statistical estimates, forensic identification and documented testimony answer different questions.",
+  "dek_uk": "23–29 листопада: адміністративні записи, статистичні оцінки, судово-медична ідентифікація та документовані свідчення відповідають на різні запитання.",
+  "editorial_frame": {
+    "what_this_is": "Weekly editorial synthesis, 2026-W48.",
+    "what_this_is_not": "Independent forensic or statistical replication."
+  },
+  "rubric_map": [
+    "📡 Signal of the Week / Головний сигнал тижня",
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🧭 Tradecraft / Методика",
+    "🧰 Tools / Datasets / Інструменти й набори даних",
+    "⚠️ Risk Watch / Межі й ризики"
+  ],
+  "editorial_note_en": "Every number needs a passport: distinguish source authenticity, classification and statistical inference.",
+  "editorial_note_uk": "Кожне число потребує паспорта: розрізняйте автентичність джерела, класифікацію та статистичні висновки.",
+  "items": [
+    {
+      "rubric_en": "Signal of the Week",
+      "rubric_uk": "Сигнал тижня",
+      "emoji": "📡",
+      "title_en": "The Rosstat leak: authentication is only the beginning",
+      "title_uk": "Витік Росстату: перевірка автентичності — лише початок",
+      "what_happened_en": "Mediazona and Meduza analysed leaked Russian mortality records against named casualty records, probate records and official statistics. The authors estimate approximately 490,000 registered military deaths and around 700,000 deaths accounting for registration delays.",
+      "what_happened_uk": "«Медіазона» та «Медуза» зіставили витік даних про смертність із поіменними списками, спадковими справами та офіційною статистикою. Автори оцінюють зареєстровані військові смерті приблизно у 490 тисяч, а з урахуванням затримок реєстрації — близько 700 тисяч.",
+      "why_it_matters_en": "Database authenticity, classification and extrapolation are separate questions.",
+      "why_it_matters_uk": "Автентичність бази, класифікація та екстраполяція — окремі питання.",
+      "how_to_use_en": "Assess each layer independently and retain the original methodology.",
+      "how_to_use_uk": "Оцінюйте кожен рівень окремо та зберігайте вихідну методологію.",
+      "limits_en": "These are researchers’ estimates, not official Russian military casualty figures or independently reproduced results.",
+      "limits_uk": "Це оцінки дослідників, а не офіційні російські дані про військові втрати чи незалежно відтворені результати.",
+      "tags": [
+        "weekly",
+        "2026-W48"
+      ],
+      "rubric_key": "signal",
+      "source_line_en": "Source: https://en.zona.media/article/2026/11/23/rosstat_leaked",
+      "source_line_uk": "Джерело: https://en.zona.media/article/2026/11/23/rosstat_leaked"
+    },
+    {
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "emoji": "🇺🇦",
+      "title_en": "Repatriation is not identification",
+      "title_uk": "Репатріація ще не означає ідентифікацію",
+      "what_happened_en": "Ukrainian authorities announced another repatriation of remains.",
+      "what_happened_uk": "Українські органи повідомили про чергову репатріацію тіл.",
+      "why_it_matters_en": "Transfer, forensic examination, identification and family notification are separate stages.",
+      "why_it_matters_uk": "Передача тіл, експертиза, ідентифікація та сповіщення родини — окремі етапи.",
+      "how_to_use_en": "Document each stage separately.",
+      "how_to_use_uk": "Документуйте кожен етап окремо.",
+      "limits_en": "A repatriation announcement cannot establish individual identity.",
+      "limits_uk": "Повідомлення про репатріацію не встановлює особу загиблого.",
+      "tags": [
+        "weekly",
+        "2026-W48"
+      ],
+      "rubric_key": "ukraine",
+      "source_line_en": "Source: https://www.ssu.gov.ua/en/novyny/sbu-spilno-z-inshymy-skladovymy-syl-bezpeky-ta-oborony-orhanizuvala-cherhovu-repatriatsiiu-til-zahyblykh-oborontsiv-ukrainy16",
+      "source_line_uk": "Джерело: https://www.ssu.gov.ua/en/novyny/sbu-spilno-z-inshymy-skladovymy-syl-bezpeky-ta-oborony-orhanizuvala-cherhovu-repatriatsiiu-til-zahyblykh-oborontsiv-ukrainy16"
+    },
+    {
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "emoji": "📊",
+      "title_en": "Reading the missing persons register",
+      "title_uk": "Як читати реєстр зниклих безвісти",
+      "what_happened_en": "The commissioner reported records concerning more than 117,000 people in the register of persons missing under special circumstances.",
+      "what_happened_uk": "Уповноважений повідомив про відомості щодо понад 117 тисяч людей у реєстрі зниклих безвісти за особливих обставин.",
+      "why_it_matters_en": "Administrative status is not a confirmed death toll.",
+      "why_it_matters_uk": "Адміністративний статус не є підтвердженою кількістю загиблих.",
+      "how_to_use_en": "Distinguish new reports, unresolved cases, located persons and confirmed deaths.",
+      "how_to_use_uk": "Розмежовуйте нові повідомлення, невирішені справи, знайдених осіб та підтверджені смерті.",
+      "limits_en": "Category totals remain undisclosed.",
+      "limits_uk": "Розподіл за категоріями не оприлюднено.",
+      "tags": [
+        "weekly",
+        "2026-W48"
+      ],
+      "rubric_key": "captivity",
+      "source_line_en": "Source: https://www.ukrinform.net/rubric-society/4189194-ukraines-missing-persons-register-now-holds-data-on-over-117000-people.html",
+      "source_line_uk": "Джерело: https://www.ukrinform.net/rubric-society/4189194-ukraines-missing-persons-register-now-holds-data-on-over-117000-people.html"
+    },
+    {
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "emoji": "⚖️",
+      "title_en": "From documentation to procedural standards",
+      "title_uk": "Від документування до процесуальних стандартів",
+      "what_happened_en": "Ukrainian investigators and prosecutors completed work on common investigative standards concerning torture and ill-treatment with Council of Europe support.",
+      "what_happened_uk": "Українські слідчі та прокурори за підтримки Ради Європи завершили розроблення спільних стандартів розслідування катувань і жорстокого поводження.",
+      "why_it_matters_en": "Structured documentation and traceable provenance matter.",
+      "why_it_matters_uk": "Важливі структуроване документування та простежуване походження доказів.",
+      "how_to_use_en": "Distinguish allegations from established findings.",
+      "how_to_use_uk": "Розмежовуйте повідомлення про порушення та встановлені факти.",
+      "limits_en": "Formal interagency approval remains pending.",
+      "limits_uk": "Попереду офіційне міжвідомче затвердження.",
+      "tags": [
+        "weekly",
+        "2026-W48"
+      ],
+      "rubric_key": "verification",
+      "source_line_en": "Source: https://www.coe.int/en/web/kyiv/-/development-of-standards-for-pre-trial-investigations-into-cases-of-torture-and-ill-treatment-for-the-state-bureau-of-investigation-and-the-office-of-the-prosecutor-general-completed-with-council-of-europe-support",
+      "source_line_uk": "Джерело: https://www.coe.int/en/web/kyiv/-/development-of-standards-for-pre-trial-investigations-into-cases-of-torture-and-ill-treatment-for-the-state-bureau-of-investigation-and-the-office-of-the-prosecutor-general-completed-with-council-of-europe-support"
+    },
+    {
+      "rubric_en": "Evidence & Attribution",
+      "rubric_uk": "Докази й атрибуція",
+      "emoji": "🔬",
+      "title_en": "Scientific findings and chain of custody",
+      "title_uk": "Наукові висновки та ланцюг збереження доказів",
+      "what_happened_en": "The OPCW Director-General discussed laboratory confirmation of CS in samples from Ukraine and technical assistance to investigators, including digital evidence handling and custody procedures.",
+      "what_happened_uk": "Генеральна директорка ОЗХЗ повідомила про лабораторне підтвердження CS у зразках з України та технічну допомогу слідчим, зокрема щодо цифрових доказів і процедур їх збереження.",
+      "why_it_matters_en": "Scientific identification, attribution and legal determination are distinct.",
+      "why_it_matters_uk": "Наукова ідентифікація, атрибуція та юридична кваліфікація є окремими питаннями.",
+      "how_to_use_en": "Record laboratory findings and custody documentation separately.",
+      "how_to_use_uk": "Окремо фіксуйте лабораторні висновки та документацію збереження доказів.",
+      "limits_en": "Identification alone does not establish responsibility.",
+      "limits_uk": "Ідентифікація сама собою не встановлює відповідальність.",
+      "tags": [
+        "weekly",
+        "2026-W48"
+      ],
+      "rubric_key": "verification",
+      "source_line_en": "Source: https://www.opcw.org/media-centre/news/2026/11/opening-statement-director-general-thirty-first-session-conference-states",
+      "source_line_uk": "Джерело: https://www.opcw.org/media-centre/news/2026/11/opening-statement-director-general-thirty-first-session-conference-states"
+    },
+    {
+      "rubric_en": "Evidence & Archive",
+      "rubric_uk": "Докази й архів",
+      "emoji": "🗄️",
+      "title_en": "Preserve the history of a claim",
+      "title_uk": "Зберігайте історію твердження",
+      "what_happened_en": "Preserve earlier versions of information alongside the latest findings.",
+      "what_happened_uk": "Зберігайте попередні версії інформації разом з останніми висновками.",
+      "why_it_matters_en": "A correction is a documented event, not a replacement for history.",
+      "why_it_matters_uk": "Уточнення є документованою подією, а не заміною історії.",
+      "how_to_use_en": "Capture, preserve, compare and revise; retain each documented version.",
+      "how_to_use_uk": "Збирайте, зберігайте, порівнюйте й уточнюйте; залишайте кожну документовану версію.",
+      "limits_en": "Editorial recommendation, not a new event.",
+      "limits_uk": "Редакційна рекомендація, а не нова подія.",
+      "tags": [
+        "weekly",
+        "2026-W48"
+      ],
+      "rubric_key": "method",
+      "source_line_en": "Source: https://osintsignal.org/",
+      "source_line_uk": "Джерело: https://osintsignal.org/"
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "emoji": "🧰",
+      "title_en": "Building a reproducible investigation",
+      "title_uk": "Побудова відтворюваного розслідування",
+      "what_happened_en": "pywb replays archived web content; warcio processes WARC and ARC records; TimelineJS presents event sequences; Datawrapper communicates quantitative findings.",
+      "what_happened_uk": "pywb відтворює архівований вебконтент; warcio обробляє WARC та ARC; TimelineJS представляє хронології; Datawrapper візуалізує кількісні результати.",
+      "why_it_matters_en": "Collection, preservation, analysis and presentation are separate layers.",
+      "why_it_matters_uk": "Збір, збереження, аналіз та представлення є окремими рівнями.",
+      "how_to_use_en": "Record source, publication date, reporting period, population definition, collection method, verification status, uncertainty and revision history.",
+      "how_to_use_uk": "Фіксуйте першоджерело, дату публікації, звітний період, визначення сукупності, метод збору, статус перевірки, невизначеність та історію уточнень.",
+      "limits_en": "Visualization cannot compensate for undocumented sources; tools were not independently tested.",
+      "limits_uk": "Візуалізація не компенсує відсутності документованих джерел; незалежного тестування інструментів не проводили.",
+      "tags": [
+        "weekly",
+        "2026-W48"
+      ],
+      "rubric_key": "tools",
+      "source_line_en": "Source: https://osintsignal.org/issues/open-source-signal-2026-11-28.html",
+      "source_line_uk": "Джерело: https://osintsignal.org/issues/open-source-signal-2026-11-28.html"
+    },
+    {
+      "rubric_key": "risk",
+      "emoji": "⚠️",
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "title_en": "Do not expose sensitive evidence",
+      "title_uk": "Не розкривайте чутливі докази",
+      "what_happened_en": "Editorial risk assessment: external image processing and publication services may expose uploaded evidence.",
+      "what_happened_uk": "Редакційна оцінка ризику: зовнішні сервіси обробки зображень та публікації можуть розкрити завантажені докази.",
+      "why_it_matters_en": "Evidence preservation must not create new privacy risks.",
+      "why_it_matters_uk": "Збереження доказів не має створювати нових ризиків приватності.",
+      "how_to_use_en": "Use nonsensitive test files and review retention policies before uploading.",
+      "how_to_use_uk": "Використовуйте нечутливі тестові файли та перевіряйте політики зберігання перед завантаженням.",
+      "limits_en": "Editorial recommendation, not an allegation about a particular service.",
+      "limits_uk": "Редакційна рекомендація, а не звинувачення конкретного сервісу.",
+      "source_line_en": "Source: https://osintsignal.org/issues/open-source-signal-2026-11-28.html",
+      "source_line_uk": "Джерело: https://osintsignal.org/issues/open-source-signal-2026-11-28.html",
+      "tags": [
+        "opsec",
+        "weekly"
+      ]
+    }
+  ],
+  "reading_list": [
+    {
+      "title": "The Rosstat leak: authentication is only the beginning",
+      "href": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+      "note": "Signal of the Week"
+    },
+    {
+      "title": "Repatriation is not identification",
+      "href": "https://www.ssu.gov.ua/en/novyny/sbu-spilno-z-inshymy-skladovymy-syl-bezpeky-ta-oborony-orhanizuvala-cherhovu-repatriatsiiu-til-zahyblykh-oborontsiv-ukrainy16",
+      "note": "Ukraine Lens"
+    },
+    {
+      "title": "Reading the missing persons register",
+      "href": "https://www.ukrinform.net/rubric-society/4189194-ukraines-missing-persons-register-now-holds-data-on-over-117000-people.html",
+      "note": "Losses, Captivity & Missing"
+    },
+    {
+      "title": "From documentation to procedural standards",
+      "href": "https://www.coe.int/en/web/kyiv/-/development-of-standards-for-pre-trial-investigations-into-cases-of-torture-and-ill-treatment-for-the-state-bureau-of-investigation-and-the-office-of-the-prosecutor-general-completed-with-council-of-europe-support",
+      "note": "War Crimes Verification"
+    },
+    {
+      "title": "Scientific findings and chain of custody",
+      "href": "https://www.opcw.org/media-centre/news/2026/11/opening-statement-director-general-thirty-first-session-conference-states",
+      "note": "Evidence & Attribution"
+    },
+    {
+      "title": "Building a reproducible investigation",
+      "href": "https://osintsignal.org/issues/open-source-signal-2026-11-28.html",
+      "note": "Tool Radar"
+    }
+  ],
+  "compact_sections": [
+    {
+      "rubric_key": "method",
+      "emoji": "🧭",
+      "title": "Every number needs a passport / Кожне число потребує паспорта",
+      "short_title": "Quantitative evidence checklist",
+      "points": [
+        "Original source / Першоджерело",
+        "Publication date / Дата публікації",
+        "Reporting period / Звітний період",
+        "Population definition / Визначення сукупності",
+        "Collection method / Метод збору",
+        "Verification status / Статус перевірки",
+        "Uncertainty / Невизначеність",
+        "Revision history / Історія уточнень"
+      ]
+    }
+  ]
+}
