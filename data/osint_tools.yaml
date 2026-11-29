@@ -10723,3 +10723,255 @@
     item_index: 5
     href: issues/open-source-signal-2026-11-21.html
   mention_refs: []
+
+- id: pywb
+  name: "pywb"
+  url: https://github.com/webrecorder/pywb
+  category: data_analysis_monitoring
+  use_cases:
+  - "Replay archived websites"
+  input: "WARC and indexes"
+  output: "Archived web pages"
+  access: mixed
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: "Replay archived websites"
+  notes: "Replay does not establish authenticity."
+  use_cases_uk:
+  - "Відтворювати архівовані вебсайти"
+  input_uk:
+  - "WARC та індекси"
+  output_uk:
+  - "Архівовані вебсторінки"
+  notes_uk: "Відтворення не підтверджує автентичність."
+  coverage_status: reviewed
+  coverage_checked_at: '2026-11-29'
+  publication_refs:
+  - issue: 2026-11-28.json
+    item_index: 0
+    href: issues/open-source-signal-2026-11-28.html
+  mention_refs: []
+
+- id: warcio
+  name: "warcio"
+  url: https://github.com/webrecorder/warcio
+  category: data_analysis_monitoring
+  use_cases:
+  - "Process WARC and ARC records in Python"
+  input: "Archive files"
+  output: "Extracted archive records"
+  access: mixed
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: "Process WARC and ARC records in Python"
+  notes: "Requires programming skills."
+  use_cases_uk:
+  - "Обробляти записи WARC та ARC у Python"
+  input_uk:
+  - "Архівні файли"
+  output_uk:
+  - "Вилучені архівні записи"
+  notes_uk: "Потребує навичок програмування."
+  coverage_status: reviewed
+  coverage_checked_at: '2026-11-29'
+  publication_refs:
+  - issue: 2026-11-28.json
+    item_index: 1
+    href: issues/open-source-signal-2026-11-28.html
+  mention_refs: []
+
+- id: timelinejs
+  name: "TimelineJS"
+  url: https://timeline.knightlab.com/
+  category: data_visualization
+  use_cases:
+  - "Publish interactive timelines"
+  input: "Dated events"
+  output: "Interactive timeline"
+  access: mixed
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: "Publish interactive timelines"
+  notes: "Presentation is not independent verification."
+  use_cases_uk:
+  - "Публікувати інтерактивні хронології"
+  input_uk:
+  - "Датовані події"
+  output_uk:
+  - "Інтерактивна хронологія"
+  notes_uk: "Представлення не є незалежною перевіркою."
+  coverage_status: reviewed
+  coverage_checked_at: '2026-11-29'
+  publication_refs:
+  - issue: 2026-11-28.json
+    item_index: 2
+    href: issues/open-source-signal-2026-11-28.html
+  mention_refs: []
+
+- id: datawrapper
+  name: "Datawrapper"
+  url: https://www.datawrapper.de/
+  category: data_visualization
+  use_cases:
+  - "Publish charts, maps and tables"
+  input: "Structured data"
+  output: "Published graphics"
+  access: mixed
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: "Publish charts, maps and tables"
+  notes: "Check denominators and data quality."
+  use_cases_uk:
+  - "Публікувати графіки, карти й таблиці"
+  input_uk:
+  - "Структуровані дані"
+  output_uk:
+  - "Опублікована графіка"
+  notes_uk: "Перевіряйте знаменники та якість даних."
+  coverage_status: reviewed
+  coverage_checked_at: '2026-11-29'
+  publication_refs:
+  - issue: 2026-11-28.json
+    item_index: 3
+    href: issues/open-source-signal-2026-11-28.html
+  mention_refs: []
+
+- id: flowsint
+  name: "Flowsint"
+  url: https://www.flowsint.io/docs/overview
+  category: data_visualization
+  use_cases:
+  - "Explore entity relationships in graphs"
+  input: "Entities and relationships"
+  output: "Investigation graph"
+  access: mixed
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: "Explore entity relationships in graphs"
+  notes: "Relationships require independent corroboration."
+  use_cases_uk:
+  - "Досліджувати зв’язки сутностей у графах"
+  input_uk:
+  - "Сутності та зв’язки"
+  output_uk:
+  - "Граф розслідування"
+  notes_uk: "Зв’язки потребують незалежного підтвердження."
+  coverage_status: reviewed
+  coverage_checked_at: '2026-11-29'
+  publication_refs:
+  - issue: 2026-11-28.json
+    item_index: 4
+    href: issues/open-source-signal-2026-11-28.html
+  mention_refs: []
+
+- id: world_monitor
+  name: "World Monitor"
+  url: https://github.com/koala73/worldmonitor
+  category: data_analysis_monitoring
+  use_cases:
+  - "Discover global monitoring signals"
+  input: "Aggregated public information"
+  output: "Monitoring dashboard"
+  access: mixed
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: "Discover global monitoring signals"
+  notes: "Verify signals against original sources."
+  use_cases_uk:
+  - "Виявляти сигнали глобального моніторингу"
+  input_uk:
+  - "Агрегована публічна інформація"
+  output_uk:
+  - "Панель моніторингу"
+  notes_uk: "Перевіряйте сигнали за першоджерелами."
+  coverage_status: reviewed
+  coverage_checked_at: '2026-11-29'
+  publication_refs:
+  - issue: 2026-11-28.json
+    item_index: 5
+    href: issues/open-source-signal-2026-11-28.html
+  mention_refs: []
+
+- id: imgops
+  name: "ImgOps"
+  url: https://imgops.com/
+  category: data_analysis_monitoring
+  use_cases:
+  - "Route images to external processing services"
+  input: "Images"
+  output: "External search or processing results"
+  access: mixed
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: "Route images to external processing services"
+  notes: "Do not submit sensitive evidence to untrusted services."
+  use_cases_uk:
+  - "Передавати зображення до зовнішніх сервісів обробки"
+  input_uk:
+  - "Зображення"
+  output_uk:
+  - "Результати зовнішнього пошуку чи обробки"
+  notes_uk: "Не передавайте чутливі докази ненадійним сервісам."
+  coverage_status: reviewed
+  coverage_checked_at: '2026-11-29'
+  publication_refs:
+  - issue: 2026-11-28.json
+    item_index: 6
+    href: issues/open-source-signal-2026-11-28.html
+  mention_refs: []
