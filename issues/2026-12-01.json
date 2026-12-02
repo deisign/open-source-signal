@@ -1,0 +1,177 @@
+{
+  "issue_number": "173",
+  "date_iso": "2026-12-01",
+  "date_label_en": "1 December 2026",
+  "date_label_uk": "1 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "From fragmented records to verifiable evidence",
+  "subtitle_uk": "Від фрагментарних записів до перевірюваних доказів",
+  "dek_en": "Six signals on accountability and international OSINT.",
+  "dek_uk": "Шість сигналів про підзвітність та міжнародний OSINT.",
+  "editorial_frame": {
+    "what_this_is": "Editorial digest for 1 December, prepared 2 December.",
+    "what_this_is_not": "Independent forensic verification."
+  },
+  "rubric_map": [
+    "📡 Signal One / Головний сигнал",
+    "🔎 Casefile / Розбір кейсу",
+    "🧰 Toolbox / Інструментарій",
+    "🗺️ Map Room / Картографічна кімната",
+    "🛡️ Surveillance Watch / Інфраструктура стеження",
+    "🧭 Investigator OPSEC / Безпека дослідника"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Six source pages retrieved. Coordination Headquarters candidate omitted because direct source not recovered. Local tests and full archive deduplication not performed."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "📡",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "source_name": "European Court of Human Rights",
+      "source_url": "https://www.echr.coe.int/w/ukrainian-helsinki-human-rights-union-on-behalf-of-ten-ukrainian-children-v.-russia-3",
+      "title_en": "Ten missing children: judicial findings",
+      "title_uk": "Десять зниклих дітей: висновки суду",
+      "what_happened_en": "The Court found violations of Articles 5 and 8 and failure to comply with Article 38 in case 6719/23 concerning children missing from Crimean institutions since 2014.",
+      "what_happened_uk": "У справі №6719/23 щодо дітей, зниклих із закладів Криму після 2014 року, ЄСПЛ встановив порушення статей 5 і 8 та невиконання зобов’язань за статтею 38.",
+      "why_it_matters_en": "Judicial findings are a distinct evidence tier.",
+      "why_it_matters_uk": "Судові висновки є окремим рівнем доказової інформації.",
+      "how_to_use_en": "Record the case number, findings and procedural status.",
+      "how_to_use_uk": "Фіксуйте номер справи, висновки та процесуальний статус.",
+      "limits_en": "Chamber judgment; do not assume finality or publish children's identities.",
+      "limits_uk": "Рішення палати; не слід вважати його остаточним або розкривати особи дітей.",
+      "source_date_label_en": "1 December 2026",
+      "source_date_label_uk": "1 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🔎",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "source_name": "Hromadske",
+      "source_url": "https://hromadske.ua/amp/viyskovi/275329-fina-hrekina-iakyy-voiuvav-za-ukrayinu-vykraly-v-afrytsi-y-vyvezly-v-rosiiu-de-zasudyly-teper-vin-u-spyskakh-na-obmin-media",
+      "title_en": "Cross-border disappearance",
+      "title_uk": "Транскордонне зникнення",
+      "what_happened_en": "Hromadske reports a Novaya Gazeta Europe investigation into a man who fought for Ukraine and was allegedly abducted in Africa and imprisoned in Russia.",
+      "what_happened_uk": "Hromadske переказує розслідування Нової газети Європа щодо чоловіка, який воював за Україну та, ймовірно, був викрадений в Африці й ув’язнений у Росії.",
+      "why_it_matters_en": "Correspondence and testimony can reconstruct a fragmented timeline.",
+      "why_it_matters_uk": "Листування та свідчення допомагають відновити фрагментарну хронологію.",
+      "how_to_use_en": "Separate documented events from reported allegations.",
+      "how_to_use_uk": "Відокремлюйте документовані події від повідомлених тверджень.",
+      "limits_en": "Secondary coverage is not independent corroboration.",
+      "limits_uk": "Переказ не є незалежним підтвердженням.",
+      "source_date_label_en": "1 December 2026",
+      "source_date_label_uk": "1 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧰",
+      "rubric_en": "Toolbox",
+      "rubric_uk": "Інструментарій",
+      "source_name": "GIJN",
+      "source_url": "https://gijn.org/stories/top-investigative-tools-2026/",
+      "title_en": "Tools that support investigations",
+      "title_uk": "Інструменти для розслідувань",
+      "what_happened_en": "GIJN published its annual selection of investigative tools and databases.",
+      "what_happened_uk": "GIJN опублікувала щорічну добірку розслідувальних інструментів і баз даних.",
+      "why_it_matters_en": "Practical outcomes matter more than feature counts.",
+      "why_it_matters_uk": "Практичні результати важливіші за кількість функцій.",
+      "how_to_use_en": "Evaluate tools using documented cases and reproducible tests.",
+      "how_to_use_uk": "Оцінюйте інструменти за документованими кейсами та відтворюваними тестами.",
+      "limits_en": "Editorial selection is not our own technical testing.",
+      "limits_uk": "Редакційна добірка не є нашим технічним тестуванням.",
+      "source_date_label_en": "1 December 2026",
+      "source_date_label_uk": "1 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🗺️",
+      "rubric_en": "Map Room",
+      "rubric_uk": "Картографічна кімната",
+      "source_name": "Bellingcat",
+      "source_url": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
+      "title_en": "December geolocation practice",
+      "title_uk": "Груднева практика геолокації",
+      "what_happened_en": "Bellingcat launched a month of daily geolocation exercises using 31 photographs.",
+      "what_happened_uk": "Bellingcat запустив місяць щоденних вправ із геолокації за 31 фотографією.",
+      "why_it_matters_en": "Exercises encourage systematic visual verification.",
+      "why_it_matters_uk": "Вправи сприяють систематичній візуальній верифікації.",
+      "how_to_use_en": "Document reasoning and alternative hypotheses for the published exercises.",
+      "how_to_use_uk": "Документуйте аргументи й альтернативні гіпотези під час виконання опублікованих вправ.",
+      "limits_en": "Training images are not operational intelligence.",
+      "limits_uk": "Навчальні зображення не є оперативними розвідданими.",
+      "source_date_label_en": "1 December 2026",
+      "source_date_label_uk": "1 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🛡️",
+      "rubric_en": "Surveillance Watch",
+      "rubric_uk": "Інфраструктура стеження",
+      "source_name": "Access Now",
+      "source_url": "https://www.accessnow.org/press-release/protopterus-new-windows-malware-targets-azerbaijan/",
+      "title_en": "Digital surveillance of civil society",
+      "title_uk": "Цифрове стеження за громадянським суспільством",
+      "what_happened_en": "Access Now, Citizen Lab and Qurium report targeted Windows malware against Azerbaijani civil society in 2025–2026.",
+      "what_happened_uk": "Access Now, Citizen Lab і Qurium повідомили про цільове застосування шкідливого ПЗ для Windows проти громадянського суспільства Азербайджану у 2025–2026 роках.",
+      "why_it_matters_en": "Civil society researchers face targeted digital threats.",
+      "why_it_matters_uk": "Дослідники громадянського суспільства стикаються з цільовими цифровими загрозами.",
+      "how_to_use_en": "Review attachment handling and incident reporting practices.",
+      "how_to_use_uk": "Перегляньте правила роботи з вкладеннями та повідомлення про інциденти.",
+      "limits_en": "Collaborating organizations are not independent confirmations.",
+      "limits_uk": "Спільне дослідження організацій не є незалежними підтвердженнями.",
+      "source_date_label_en": "1 December 2026",
+      "source_date_label_uk": "1 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Investigator OPSEC",
+      "rubric_uk": "Безпека дослідника",
+      "source_name": "CERT-EU",
+      "source_url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/",
+      "title_en": "November cyber threat synthesis",
+      "title_uk": "Листопадовий огляд кіберзагроз",
+      "what_happened_en": "CERT-EU released a November review based on 389 public reports.",
+      "what_happened_uk": "CERT-EU оприлюднила листопадовий огляд на основі 389 відкритих повідомлень.",
+      "why_it_matters_en": "Structured monitoring separates reports from events.",
+      "why_it_matters_uk": "Структурований моніторинг відокремлює повідомлення від подій.",
+      "how_to_use_en": "Track original sources and merge duplicate reports.",
+      "how_to_use_uk": "Відстежуйте першоджерела й об’єднуйте дублікати повідомлень.",
+      "limits_en": "Report count is not incident count.",
+      "limits_uk": "Кількість повідомлень не дорівнює кількості інцидентів.",
+      "source_date_label_en": "1 December 2026",
+      "source_date_label_uk": "1 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    }
+  ]
+}
