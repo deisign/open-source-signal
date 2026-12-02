@@ -1,0 +1,177 @@
+{
+  "issue_number": "174",
+  "date_iso": "2026-12-02",
+  "date_label_en": "2 December 2026",
+  "date_label_uk": "2 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Attribution, provenance and the limits of public records",
+  "subtitle_uk": "Атрибуція, походження та межі відкритих даних",
+  "dek_en": "Six signals on accountability and international OSINT.",
+  "dek_uk": "Шість сигналів про підзвітність та міжнародний OSINT.",
+  "editorial_frame": {
+    "what_this_is": "Morning editorial digest for 2 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal One / Головний сигнал",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🛡️ Surveillance Watch / Інфраструктура стеження",
+    "🔎 Casefile / Розбір кейсу",
+    "⚠️ Risk Watch / Межі й ризики",
+    "🧭 Tradecraft / Методика"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Six publisher pages retrieved; OCCRP articles located directly. German and ZMINA reports are secondary coverage. Official underlying documents not independently checked. Local tests and full archive deduplication not performed."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "📡",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "source_name": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/eu-naval-operation-boards-russian-shadow-fleet-ship-in-arabian-sea-for-first-time/",
+      "title_en": "Maritime monitoring and enforcement",
+      "title_uk": "Морський моніторинг і правозастосування",
+      "what_happened_en": "On 1 December, EU foreign policy chief Kaja Kallas announced the first EU naval boarding of a suspected Russian shadow fleet vessel in the Arabian Sea.",
+      "what_happened_uk": "1 грудня представниця ЄС Кая Каллас повідомила про перший огляд силами ЄС імовірного судна російського тіньового флоту в Аравійському морі.",
+      "why_it_matters_en": "Enforcement is distinct from suspicion.",
+      "why_it_matters_uk": "Правозастосування слід відрізняти від підозри.",
+      "how_to_use_en": "Compare historical registration and sanctions records.",
+      "how_to_use_uk": "Зіставляйте історичні реєстраційні та санкційні записи.",
+      "limits_en": "The vessel's identity was not disclosed in the report.",
+      "limits_uk": "Особу судна в повідомленні не розкрито.",
+      "source_date_label_en": "2 December 2026",
+      "source_date_label_uk": "2 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "source_name": "ZMINA",
+      "source_url": "https://zmina.info/en/news-en/viktoriia-roshchynas-death-record-found-in-russian-statistics-agencys-database-date-and-cause-of-death-altered-several-times/",
+      "title_en": "Changes in a death record",
+      "title_uk": "Зміни в записі про смерть",
+      "what_happened_en": "ZMINA reports IStories findings that the administrative death record for journalist Viktoriia Roshchyna was repeatedly amended.",
+      "what_happened_uk": "ZMINA переказує висновки розслідування Важливих історій щодо неодноразових змін адміністративного запису про смерть журналістки Вікторії Рощиної.",
+      "why_it_matters_en": "Record revisions can reveal inconsistencies requiring investigation.",
+      "why_it_matters_uk": "Зміни записів можуть виявити суперечності, що потребують розслідування.",
+      "how_to_use_en": "Distinguish event, registration and revision dates.",
+      "how_to_use_uk": "Розрізняйте дату події, реєстрації та зміни запису.",
+      "limits_en": "Secondary reporting on leaked data is not forensic proof; no raw records reproduced.",
+      "limits_uk": "Переказ даних витоку не є судово-медичним доказом; первинні записи не відтворюємо.",
+      "source_date_label_en": "30 November 2026",
+      "source_date_label_uk": "30 листопада 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🛡️",
+      "rubric_en": "Surveillance Watch",
+      "rubric_uk": "Інфраструктура стеження",
+      "source_name": "Meduza",
+      "source_url": "https://meduza.io/en/news/2026/12/01/germany-charges-two-with-spying-for-russia-prosecutors-say-they-monitored-a-businessman-whose-company-supplied-drones-to-ukraine-a-lawmaker-says-there-was-a-plot-to-poison-him-with-novichok",
+      "title_en": "From allegations to charges",
+      "title_uk": "Від тверджень до обвинувачень",
+      "what_happened_en": "Meduza reports German federal prosecutors charged two people with suspected espionage for Russia in a case involving surveillance of a businessperson supplying Ukraine.",
+      "what_happened_uk": "За повідомленням Meduza, федеральна прокуратура Німеччини висунула двом особам обвинувачення у шпигунстві на користь Росії у справі щодо стеження за підприємцем, який здійснював постачання Україні.",
+      "why_it_matters_en": "A charge changes procedural status.",
+      "why_it_matters_uk": "Обвинувачення змінює процесуальний статус.",
+      "how_to_use_en": "Track formal legal milestones and source attribution.",
+      "how_to_use_uk": "Фіксуйте процесуальні етапи та атрибуцію джерел.",
+      "limits_en": "Charges are not convictions; no surveillance details reproduced.",
+      "limits_uk": "Обвинувачення не є вироком; подробиці стеження не відтворюємо.",
+      "source_date_label_en": "1 December 2026",
+      "source_date_label_uk": "1 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🔎",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/baghdad-targets-foreign-firms-and-local-operators-in-escalating-crackdown-on-alleged-kurdish-oil-smuggling",
+      "title_en": "Oil trade and regulatory accountability",
+      "title_uk": "Торгівля нафтою та регуляторна підзвітність",
+      "what_happened_en": "An Iraqi government committee recommended legal measures against companies over allegedly unauthorized crude production in Kurdistan, OCCRP reported.",
+      "what_happened_uk": "За повідомленням OCCRP, урядовий комітет Іраку рекомендував правові заходи щодо компаній через імовірно несанкціонований видобуток нафти в Курдистані.",
+      "why_it_matters_en": "Commercial relationships and legal liability are separate questions.",
+      "why_it_matters_uk": "Комерційні зв’язки та юридична відповідальність є різними питаннями.",
+      "how_to_use_en": "Compare corporate disclosures, trade data and regulatory decisions.",
+      "how_to_use_uk": "Зіставляйте корпоративні звіти, торговельні дані та регуляторні рішення.",
+      "limits_en": "Committee recommendations are not judicial findings.",
+      "limits_uk": "Рекомендації комітету не є судовими висновками.",
+      "source_date_label_en": "1 December 2026",
+      "source_date_label_uk": "1 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "⚠️",
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/st-kitts-and-nevis-to-end-golden-passport-program",
+      "title_en": "Investment citizenship reform",
+      "title_uk": "Реформа інвестиційного громадянства",
+      "what_happened_en": "OCCRP reports that St. Kitts and Nevis plans to end citizenship by investment by January 2030 under an agreement with the EU.",
+      "what_happened_uk": "OCCRP повідомляє про плани Сент-Кітс і Невіс припинити програму інвестиційного громадянства до січня 2030 року за домовленістю з ЄС.",
+      "why_it_matters_en": "Regulatory announcements and implementation differ.",
+      "why_it_matters_uk": "Регуляторні оголошення та їх виконання відрізняються.",
+      "how_to_use_en": "Track application deadlines and official implementation notices.",
+      "how_to_use_uk": "Відстежуйте строки подання заяв та офіційні повідомлення про реалізацію.",
+      "limits_en": "Investment citizenship alone does not indicate wrongdoing.",
+      "limits_uk": "Інвестиційне громадянство саме по собі не свідчить про правопорушення.",
+      "source_date_label_en": "30 November 2026",
+      "source_date_label_uk": "30 листопада 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "verification",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "source_name": "IWPR",
+      "source_url": "https://iwpr.net/impact/ukraine-war-crimes-courts-and-public-oversight",
+      "title_en": "Public oversight of trials",
+      "title_uk": "Громадський контроль судових процесів",
+      "what_happened_en": "IWPR published a report on a Kyiv expert panel discussing war-crimes trials, survivors' rights and fair trial safeguards.",
+      "what_happened_uk": "IWPR опублікував звіт про київську експертну дискусію щодо судових процесів у справах воєнних злочинів, прав потерпілих та гарантій справедливого суду.",
+      "why_it_matters_en": "Accountability requires scrutiny of procedure, not only verdict counts.",
+      "why_it_matters_uk": "Підзвітність потребує оцінки процедур, а не лише кількості вироків.",
+      "how_to_use_en": "Follow public court decisions and procedural milestones while protecting survivors.",
+      "how_to_use_uk": "Відстежуйте відкриті судові рішення та процесуальні етапи, захищаючи потерпілих.",
+      "limits_en": "Retrospective guidance; public oversight must not pressure judges.",
+      "limits_uk": "Ретроспективна методика; громадський контроль не має перетворюватися на тиск на суддів.",
+      "source_date_label_en": "26 November 2026 — retrospective",
+      "source_date_label_uk": "26 листопада 2026 — ретроспектива",
+      "tags": [
+        "verification",
+        "osint"
+      ]
+    }
+  ]
+}
