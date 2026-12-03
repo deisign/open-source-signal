@@ -1,0 +1,177 @@
+{
+  "issue_number": "175",
+  "date_iso": "2026-12-03",
+  "date_label_en": "3 December 2026",
+  "date_label_uk": "3 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Evidence, attribution and the protection of sources",
+  "subtitle_uk": "Докази, атрибуція та захист джерел",
+  "dek_en": "Six signals on Ukrainian accountability and international OSINT.",
+  "dek_uk": "Шість сигналів про українську підзвітність та міжнародний OSINT.",
+  "editorial_frame": {
+    "what_this_is": "Morning editorial digest for 3 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal One / Головний сигнал",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "🔎 Casefile / Розбір кейсу",
+    "🧭 Tradecraft / Методика",
+    "🏛️ Infrastructure Signals / Інфраструктурні сигнали"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved editorial draft. FATF primary report not independently checked; Evidence Hub is a mutable landing page. Full archive deduplication and local tests not performed."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "📡",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "source_name": "United Nations",
+      "source_url": "https://ukraine.un.org/en/326935-call-submissions-united-nations-independent-international-commission-inquiry-ukraine",
+      "title_en": "UN seeks new evidence concerning Ukraine",
+      "title_uk": "ООН збирає нові докази порушень в Україні",
+      "what_happened_en": "The UN Independent International Commission of Inquiry on Ukraine issued a call for submissions, preferably by 10 January 2027, covering humanitarian access, forced displacement, property confiscation, violations affecting children and persecution.",
+      "what_happened_uk": "Комісія ООН оголосила збір матеріалів щодо перешкоджання гуманітарній допомозі, примусового переміщення, конфіскації майна, депортації дітей та переслідувань. Бажаний строк подання — 10 січня 2027 року.",
+      "why_it_matters_en": "Open-source researchers can contribute to accountability.",
+      "why_it_matters_uk": "Дослідники відкритих джерел можуть долучитися до міжнародного документування.",
+      "how_to_use_en": "Organize records by incident, preserve provenance and use the recommended secure submission channel.",
+      "how_to_use_uk": "Систематизуйте матеріали за епізодами, зберігайте походження та використовуйте рекомендований захищений канал.",
+      "limits_en": "Submission does not guarantee inclusion in a report; protect witnesses.",
+      "limits_uk": "Подання не гарантує включення до звіту; безпека свідків має пріоритет.",
+      "source_date_label_en": "2 December 2026",
+      "source_date_label_uk": "2 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "source_name": "T4P",
+      "source_url": "https://www.t4pua.org/en/stats",
+      "title_en": "Documenting the scale of violations",
+      "title_uk": "130 тисяч задокументованих інцидентів",
+      "what_happened_en": "The December 2 statistical snapshot contains 130,817 documented cases of suspected war crimes.",
+      "what_happened_uk": "Статистичний зріз T4P містить 130 817 випадків імовірних воєнних злочинів.",
+      "why_it_matters_en": "Structured records support regional and longitudinal analysis.",
+      "why_it_matters_uk": "Структурована база дозволяє аналізувати географію та динаміку документування.",
+      "how_to_use_en": "Preserve dated snapshots and distinguish incidents, victims and legal classifications.",
+      "how_to_use_uk": "Зберігайте датовані зрізи та розрізняйте інциденти, потерпілих і правові категорії.",
+      "limits_en": "Coverage varies; entries are not judicial findings.",
+      "limits_uk": "Охоплення різниться; записи не є судовими вироками.",
+      "source_date_label_en": "2 December 2026",
+      "source_date_label_uk": "2 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "source_name": "Ukraine Evidence Hub",
+      "source_url": "https://ukraine-evidence.org/",
+      "title_en": "Evidence changes as reporting develops",
+      "title_uk": "Як змінюється картина задокументованої атаки",
+      "what_happened_en": "Ukraine Evidence Hub updated documentation of the December 2 Russian attacks, aggregating official Ukrainian reporting.",
+      "what_happened_uk": "Проєкт оновив матеріали щодо атак 2 грудня, систематизувавши офіційні повідомлення.",
+      "why_it_matters_en": "Preliminary figures differ from verified historical records.",
+      "why_it_matters_uk": "Оперативні повідомлення не є остаточними результатами розслідування.",
+      "how_to_use_en": "Maintain version histories and attach claims to original sources.",
+      "how_to_use_uk": "Ведіть історію версій та фіксуйте джерело кожного твердження.",
+      "limits_en": "Aggregated reporting cannot replace original evidence or independent verification.",
+      "limits_uk": "Агрегатор не замінює первинні докази та незалежну верифікацію.",
+      "source_date_label_en": "2–3 December 2026",
+      "source_date_label_uk": "2–3 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🔎",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "source_name": "Eurojust / Europol",
+      "source_url": "https://www.eurojust.europa.eu/news/authorities-target-eur-153-million-vat-fraud-scheme-19-arrests",
+      "title_en": "Following corporate networks across borders",
+      "title_uk": "Транскордонні корпоративні мережі",
+      "what_happened_en": "Eurojust and Europol reported a suspected €153 million fuel-sector VAT fraud investigation. The November 18 operation resulted in 19 arrests.",
+      "what_happened_uk": "Eurojust та Europol повідомили про розслідування ймовірної схеми ухилення від ПДВ у паливному секторі на 153 млн євро. Операція 18 листопада призвела до 19 затримань.",
+      "why_it_matters_en": "Cross-jurisdictional structures complicate accountability.",
+      "why_it_matters_uk": "Транскордонні структури ускладнюють фінансову підзвітність.",
+      "how_to_use_en": "Compare stable company identifiers, ownership histories and court documents.",
+      "how_to_use_uk": "Зіставляйте реєстраційні номери, історію власності та судові документи.",
+      "limits_en": "Corporate association does not establish criminal liability; some evidence is restricted.",
+      "limits_uk": "Корпоративний зв’язок не доводить злочину; частина доказів непублічна.",
+      "source_date_label_en": "2 December 2026",
+      "source_date_label_uk": "2 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/investigation/the-mysterious-death-of-a-young-american-in-iraqi-kurdistan",
+      "title_en": "Reconstructing disputed events",
+      "title_uk": "Реконструкція подій за суперечливими джерелами",
+      "what_happened_en": "An OCCRP investigation revisits a 2021 death in Iraqi Kurdistan, comparing records, photographs, GPS information and expert assessments.",
+      "what_happened_uk": "OCCRP досліджує обставини смерті американського мандрівника в Іракському Курдистані у 2021 році, зіставляючи документи, фотографії, GPS та експертні оцінки.",
+      "why_it_matters_en": "Retrospective investigations can reveal unresolved questions.",
+      "why_it_matters_uk": "Ретроспективні розслідування можуть виявити невирішені питання.",
+      "how_to_use_en": "Construct competing timelines and document discrepancies.",
+      "how_to_use_uk": "Будуйте паралельні хронології та фіксуйте суперечності.",
+      "limits_en": "The investigation does not conclusively establish the cause of death.",
+      "limits_uk": "Остаточну причину смерті не встановлено.",
+      "source_date_label_en": "2 December 2026",
+      "source_date_label_uk": "2 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🏛️",
+      "rubric_en": "Infrastructure Signals",
+      "rubric_uk": "Інфраструктурні сигнали",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/global-watchdog-raps-us-over-weak-beneficial-ownership-rules",
+      "title_en": "Corporate transparency under pressure",
+      "title_uk": "Прозорість корпоративної власності у США",
+      "what_happened_en": "OCCRP reports that FATF's US assessment identifies weaknesses associated with reduced beneficial ownership disclosure requirements.",
+      "what_happened_uk": "За повідомленням OCCRP, оцінка FATF щодо США вказує на слабкі місця, пов’язані з послабленням вимог розкриття бенефіціарної власності.",
+      "why_it_matters_en": "Regulatory changes affect corporate intelligence availability.",
+      "why_it_matters_uk": "Регуляторні зміни впливають на доступність корпоративних даних.",
+      "how_to_use_en": "Record the applicable disclosure regime and distinguish directors from beneficial owners.",
+      "how_to_use_uk": "Враховуйте чинні на відповідну дату вимоги та розрізняйте директорів і бенефіціарів.",
+      "limits_en": "Missing ownership information is not proof of illicit activity; FATF report not independently checked.",
+      "limits_uk": "Відсутність даних не доводить злочину; первинний звіт FATF окремо не перевірено.",
+      "source_date_label_en": "2 December 2026",
+      "source_date_label_uk": "2 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    }
+  ]
+}
