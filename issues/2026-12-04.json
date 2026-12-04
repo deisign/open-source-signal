@@ -1,0 +1,177 @@
+{
+  "issue_number": "176",
+  "date_iso": "2026-12-04",
+  "date_label_en": "4 December 2026",
+  "date_label_uk": "4 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Context is part of the evidence",
+  "subtitle_uk": "Контекст — частина доказу",
+  "dek_en": "Six signals on context, accountability and investigative methods.",
+  "dek_uk": "Шість сигналів про контекст, підзвітність та методику розслідувань.",
+  "editorial_frame": {
+    "what_this_is": "Morning editorial digest for 4 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal One / Головний сигнал",
+    "⚖️ Risk Watch / Межі й ризики",
+    "🛡️ Investigator OPSEC / Безпека дослідника",
+    "🌍 Map Room / Картографічна кімната",
+    "🔎 Casefile / Розбір кейсу",
+    "🧭 Tradecraft / Методика"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved draft. Two retrospective items. CyberBoroshno raw dataset, Yale appendix and full ICIJ judgment not independently examined. Full archive deduplication and local tests not performed. Additional sources: https://zmina.info/en/columns-en/russias-relocation-of-ukrainian-children-what-yales-figures-dont-tell-us/ ; https://hromadske.ua/suspilstvo/275430-zmina-zvynuvatyla-slidstvoinfo-u-pidtrymtsi-naratyviv-rosiyi-cherez-teksty-pro-pasporty-rf-tam-kazut-pro-manipuliatsiiu"
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "📡",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "source_name": "Yale HRL / ZMINA",
+      "source_url": "https://ysph.yale.edu/hrl/news-article/counting-the-taken-38601-of-ukraines-children-moved-to-russia-and-occupied-crimea/",
+      "title_en": "Counting Ukraine's displaced children",
+      "title_uk": "38 601 дитина: що саме встановили дослідники Єлю",
+      "what_happened_en": "Yale HRL's November 30 report estimates 38,601 Ukrainian children transferred to Russia or occupied Crimea within documented groups. ZMINA examined the figures on December 2.",
+      "what_happened_uk": "Звіт Yale HRL оцінює кількість переміщених до Росії та окупованого Криму дітей у задокументованих групах у 38 601. ZMINA проаналізувала значення показників 2 грудня.",
+      "why_it_matters_en": "Systematic OSINT can document large-scale human rights violations.",
+      "why_it_matters_uk": "Систематичний OSINT допомагає документувати масштабні порушення прав людини.",
+      "how_to_use_en": "Distinguish group estimates from individually verified cases and temporary from permanent transfers.",
+      "how_to_use_uk": "Розрізняйте групові оцінки, індивідуально підтверджені випадки, тимчасові та постійні переміщення.",
+      "limits_en": "The estimate is not a comprehensive named register; the actual scale may be greater.",
+      "limits_uk": "Оцінка не є повним поіменним реєстром; реальний масштаб може бути більшим.",
+      "source_date_label_en": "30 November 2026; analysis 2 December",
+      "source_date_label_uk": "30 листопада 2026; аналіз 2 грудня",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "source_name": "Slidstvo.Info / hromadske",
+      "source_url": "https://www.slidstvo.info/news/vidpovid-redaktsii-slidstva-info-na-zvynuvachennia-pravozakhysnoi-orhanizatsii-zmina/",
+      "title_en": "A passport is not proof of collaboration",
+      "title_uk": "Паспорт не є доказом колабораціонізму",
+      "what_happened_en": "ZMINA and Slidstvo.Info disagree over reporting involving Russian passports held by Ukrainians. ZMINA raises concerns about stigmatization under occupation; the newsroom rejects the accusations.",
+      "what_happened_uk": "ZMINA та «Слідство.Інфо» дискутують щодо матеріалів про російські паспорти українців. Правозахисники застерігають від стигматизації людей в окупації; редакція відкидає звинувачення.",
+      "why_it_matters_en": "Authentic documents can support misleading conclusions when coercion and context are ignored.",
+      "why_it_matters_uk": "Автентичний документ може призвести до хибних висновків без урахування примусу та контексту.",
+      "how_to_use_en": "Establish acquisition circumstances, independently documented conduct and public interest.",
+      "how_to_use_uk": "Встановлюйте обставини отримання документа, незалежно підтверджені дії та суспільний інтерес.",
+      "limits_en": "The dispute is not a final ethics determination.",
+      "limits_uk": "Дискусія не є остаточним висновком органу журналістської етики.",
+      "source_date_label_en": "3 December 2026",
+      "source_date_label_uk": "3 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🛡️",
+      "rubric_en": "Investigator OPSEC",
+      "rubric_uk": "Безпека дослідника",
+      "source_name": "ZMINA",
+      "source_url": "https://zmina.info/en/articles-en/under-pressure-ukrainska-pravda-and-mykhailo-tkach/",
+      "title_en": "Monitoring pressure on journalists",
+      "title_uk": "Тиск на журналістів і Telegram-кампанії",
+      "what_happened_en": "ZMINA documents reported pressure on Ukrainska Pravda and Mykhailo Tkach, citing CyberBoroshno research covering 16,333 Telegram posts, including 1,422 negative posts about the newsroom.",
+      "what_happened_uk": "ZMINA описує повідомлення про тиск на «Українську правду» та Михайла Ткача. За наведеними даними CyberBoroshno, проаналізовано 16 333 дописи, з яких 1 422 негативні щодо редакції.",
+      "why_it_matters_en": "Monitoring reputational attacks is relevant to newsroom security.",
+      "why_it_matters_uk": "Моніторинг інформаційних кампаній важливий для безпеки редакцій.",
+      "how_to_use_en": "Compare publication timing, repeated narratives, textual similarities and network concentration.",
+      "how_to_use_uk": "Зіставляйте час публікацій, наративи, текстові збіги та концентрацію переглядів.",
+      "limits_en": "Synchronization does not establish a common controller; reported surveillance requires independent verification.",
+      "limits_uk": "Синхронність не доводить єдиного замовника; повідомлення про стеження потребують незалежної перевірки.",
+      "source_date_label_en": "3 December 2026",
+      "source_date_label_uk": "3 грудня 2026",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🌍",
+      "rubric_en": "Map Room",
+      "rubric_uk": "Картографічна кімната",
+      "source_name": "GIJN",
+      "source_url": "https://gijn.org/stories/lithium-treasure-map-investigative-journalists/",
+      "title_en": "Mapping the lithium economy",
+      "title_uk": "Lithium Atlas: географія стратегічних ресурсів",
+      "what_happened_en": "GIJN highlights Lithium Atlas, developed through a collaborative investigation identifying more than 500 emerging lithium extraction projects worldwide.",
+      "what_happened_uk": "GIJN описує Lithium Atlas, створений у межах спільного розслідування, що виявило понад 500 нових літієвидобувних проєктів у світі.",
+      "why_it_matters_en": "Investigative datasets can become reusable research infrastructure.",
+      "why_it_matters_uk": "Журналістські набори даних можуть стати багаторазовою дослідницькою інфраструктурою.",
+      "how_to_use_en": "Combine ownership records, environmental boundaries, imagery and project stages.",
+      "how_to_use_uk": "Поєднуйте корпоративні реєстри, природоохоронні межі, зображення та стадії розробки.",
+      "limits_en": "Proposed projects are not operating mines; algorithmic detections require corroboration.",
+      "limits_uk": "Заплановані проєкти не є діючими шахтами; алгоритмічні знахідки потребують перевірки.",
+      "source_date_label_en": "26 November 2026 — retrospective",
+      "source_date_label_uk": "26 листопада 2026 — ретроспектива",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🔎",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "source_name": "ICIJ",
+      "source_url": "https://www.icij.org/news/2026/12/bahamas-bank-chair-helped-kuwaiti-official-hide-31-5m-in-bribes-uk-civil-court-finds/",
+      "title_en": "Financial intelligence from court records",
+      "title_uk": "Судові документи як джерело фінансової розвідки",
+      "what_happened_en": "ICIJ examined a previously unreported London High Court civil judgment concerning corruption involving Kuwait's former pension fund director and international financial relationships.",
+      "what_happened_uk": "ICIJ проаналізував раніше не висвітлене цивільне рішення Високого суду Лондона щодо корупційної справи, пов’язаної з колишнім керівником пенсійного фонду Кувейту.",
+      "why_it_matters_en": "Judicial records can reveal relationships absent from corporate databases.",
+      "why_it_matters_uk": "Судові документи можуть розкривати зв’язки, відсутні в корпоративних реєстрах.",
+      "how_to_use_en": "Extract entities and relationships while preserving references to specific judicial findings.",
+      "how_to_use_uk": "Виділяйте сутності та зв’язки з посиланнями на конкретні судові висновки.",
+      "limits_en": "Deltec chairman Jean Chalopin was a witness, not a defendant, and disputes findings concerning him.",
+      "limits_uk": "Голова Deltec Жан Шалопен був свідком, а не відповідачем, і заперечує висновки щодо нього.",
+      "source_date_label_en": "2 December 2026",
+      "source_date_label_uk": "2 грудня 2026",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "source_name": "Europol",
+      "source_url": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
+      "title_en": "Following the financial infrastructure of digital services",
+      "title_uk": "Фінансові сліди цифрових сервісів",
+      "what_happened_en": "Europol reported an international investigation into unauthorized IPTV services, tracing more than €26 million in cryptocurrency transactions.",
+      "what_happened_uk": "Europol повідомив про міжнародне розслідування фінансових мереж нелегальних IPTV-сервісів, у межах якого відстежено понад 26 млн євро криптовалютних транзакцій.",
+      "why_it_matters_en": "Financial relationships can reveal connections beyond visible websites.",
+      "why_it_matters_uk": "Фінансові зв’язки можуть виявляти відносини за межами видимих вебресурсів.",
+      "how_to_use_en": "Separate observed transactions, inferred associations and independently established ownership.",
+      "how_to_use_uk": "Розрізняйте спостережувані транзакції, припущення про зв’язки та підтверджену належність активів.",
+      "limits_en": "Blockchain records do not automatically establish identity; the operation relied on restricted information too.",
+      "limits_uk": "Блокчейн-дані не встановлюють особу автоматично; операція також спиралася на непублічні дані.",
+      "source_date_label_en": "24 November 2026 — retrospective",
+      "source_date_label_uk": "24 листопада 2026 — ретроспектива",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    }
+  ]
+}
