@@ -1584,6 +1584,17 @@
         "text_file": "dist/telegram-open-source-signal-2026-12-03.uk.txt"
       }
     },
+    "2026-12-04.json": {
+      "uk": {
+        "github_run_id": "47270961263",
+        "github_run_url": "https://github.com/deisign/open-source-signal/actions/runs/47270961263",
+        "issue": "2026-12-04.json",
+        "issue_url": "https://osintsignal.org/issues/open-source-signal-2026-12-04.html",
+        "lang": "uk",
+        "sent_at": "2026-12-04T05:03:26Z",
+        "text_file": "dist/telegram-open-source-signal-2026-12-04.uk.txt"
+      }
+    },
     "open-source-signal-weekly-2026-W42.json": {
       "uk": {
         "github_run_id": "39123868683",
