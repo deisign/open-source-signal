@@ -1,0 +1,199 @@
+{
+  "issue_number": "177",
+  "date_iso": "2026-12-05",
+  "date_label_en": "5 December 2026",
+  "date_label_uk": "5 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Tool Radar",
+  "language_label": "EN + UKR",
+  "subtitle_en": "From collection to reproducible research",
+  "subtitle_uk": "Від збирання даних до відтворюваного дослідження",
+  "dek_en": "Seven open-source components for investigative workflows.",
+  "dek_uk": "Сім відкритих компонентів для дослідницьких процесів.",
+  "editorial_frame": {
+    "what_this_is": "Editorial selection for 5 December 2026.",
+    "what_this_is_not": "A list of new releases or independent technical tests."
+  },
+  "rubric_map": [
+    "🧰 Tool Radar / Радар інструментів",
+    "🗄️ Evidence & Archive / Докази й архів",
+    "🛡️ Investigator OPSEC / Безпека дослідника",
+    "🔗 Entity Research / Дослідження сутностей"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved draft. Registry and GitHub indexed search checked for seven candidates; exhaustive archive review not completed. No hands-on tests. Conceptual integration diagram omitted."
+  ],
+  "items": [
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Frictionless Data",
+      "source_url": "https://github.com/frictionlessdata/frictionless-py",
+      "source_date_label_en": "Editorial selection, 5 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 5 грудня 2026",
+      "title_en": "Frictionless Data: Validate structured datasets against explicit schemas",
+      "title_uk": "Frictionless Data: Перевірка структурованих даних за схемами",
+      "what_happened_en": "Validate structured datasets against explicit schemas.",
+      "what_happened_uk": "Перевірка структурованих даних за схемами.",
+      "why_it_matters_en": "Quality assurance for public registries and monitoring datasets.",
+      "why_it_matters_uk": "Контроль якості відкритих реєстрів та даних моніторингу.",
+      "how_to_use_en": "Input: Table and schema. Output: Validation report and metadata.",
+      "how_to_use_uk": "Вхід: Таблиця та схема. Вихід: Звіт перевірки та метадані.",
+      "limits_en": "Structural validation cannot establish factual accuracy.",
+      "limits_uk": "Структурна перевірка не встановлює достовірність фактів.",
+      "tags": [
+        "tool-radar",
+        "frictionless"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "MapLibre GL JS",
+      "source_url": "https://github.com/maplibre/maplibre-gl-js",
+      "source_date_label_en": "Editorial selection, 5 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 5 грудня 2026",
+      "title_en": "MapLibre GL JS: Render interactive web maps with vector tiles",
+      "title_uk": "MapLibre GL JS: Створення інтерактивних вебкарт із векторними тайлами",
+      "what_happened_en": "Render interactive web maps with vector tiles.",
+      "what_happened_uk": "Створення інтерактивних вебкарт із векторними тайлами.",
+      "why_it_matters_en": "Publish historical incident maps and regional statistics.",
+      "why_it_matters_uk": "Публікація карт історичних подій та регіональної статистики.",
+      "how_to_use_en": "Input: Geodata, layers and styles. Output: Interactive map.",
+      "how_to_use_uk": "Вхід: Геодані, шари та стилі. Вихід: Інтерактивна карта.",
+      "limits_en": "Data quality, tile hosting and licensing remain separate responsibilities.",
+      "limits_uk": "Якість даних, хостинг тайлів та ліцензії потребують окремого контролю.",
+      "tags": [
+        "tool-radar",
+        "maplibre_gl_js"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Brozzler",
+      "source_url": "https://github.com/internetarchive/brozzler",
+      "source_date_label_en": "Editorial selection, 5 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 5 грудня 2026",
+      "title_en": "Brozzler: Browser-based crawler for dynamic web archiving with warcprox",
+      "title_uk": "Brozzler: Браузерний краулер для архівування динамічного вебу з warcprox",
+      "what_happened_en": "Browser-based crawler for dynamic web archiving with warcprox.",
+      "what_happened_uk": "Браузерний краулер для архівування динамічного вебу з warcprox.",
+      "why_it_matters_en": "Preserve public websites and multimedia for retrospective investigations.",
+      "why_it_matters_uk": "Збереження публічних сайтів та мультимедіа для ретроспективних розслідувань.",
+      "how_to_use_en": "Input: Public URLs and crawl configuration. Output: Web archives with configured warcprox.",
+      "how_to_use_uk": "Вхід: Публічні URL та конфігурація. Вихід: Вебархіви за налаштованого warcprox.",
+      "limits_en": "Deployment is complex; distributed operation uses RethinkDB. Capture may be incomplete.",
+      "limits_uk": "Розгортання складне; розподілений режим використовує RethinkDB. Захоплення може бути неповним.",
+      "tags": [
+        "tool-radar",
+        "brozzler"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Jupyter nbconvert",
+      "source_url": "https://github.com/jupyter/nbconvert",
+      "source_date_label_en": "Editorial selection, 5 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 5 грудня 2026",
+      "title_en": "Jupyter nbconvert: Convert research notebooks into HTML, Markdown, PDF and scripts",
+      "title_uk": "Jupyter nbconvert: Перетворення дослідницьких блокнотів на HTML, Markdown, PDF та скрипти",
+      "what_happened_en": "Convert research notebooks into HTML, Markdown, PDF and scripts.",
+      "what_happened_uk": "Перетворення дослідницьких блокнотів на HTML, Markdown, PDF та скрипти.",
+      "why_it_matters_en": "Publish transparent analytical methodologies.",
+      "why_it_matters_uk": "Публікація прозорої методики аналітичних досліджень.",
+      "how_to_use_en": "Input: Jupyter notebook. Output: Static report or script.",
+      "how_to_use_uk": "Вхід: Блокнот Jupyter. Вихід: Статичний звіт або скрипт.",
+      "limits_en": "Preserve inputs and dependencies; review exports for sensitive information.",
+      "limits_uk": "Зберігайте вхідні дані та залежності; перевіряйте експорт на чутливі відомості.",
+      "tags": [
+        "tool-radar",
+        "nbconvert"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "pdfplumber",
+      "source_url": "https://github.com/jsvine/pdfplumber",
+      "source_date_label_en": "Editorial selection, 5 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 5 грудня 2026",
+      "title_en": "pdfplumber: Extract text, tables and page geometry from PDFs",
+      "title_uk": "pdfplumber: Вилучення тексту, таблиць та геометрії сторінок PDF",
+      "what_happened_en": "Extract text, tables and page geometry from PDFs.",
+      "what_happened_uk": "Вилучення тексту, таблиць та геометрії сторінок PDF.",
+      "why_it_matters_en": "Analyze public judicial and financial documents.",
+      "why_it_matters_uk": "Аналіз публічних судових та фінансових документів.",
+      "how_to_use_en": "Input: PDF document. Output: Text, tables and page elements.",
+      "how_to_use_uk": "Вхід: PDF-документ. Вихід: Текст, таблиці та елементи сторінки.",
+      "limits_en": "Scans require OCR; compare extracted tables with originals.",
+      "limits_uk": "Скани потребують OCR; звіряйте вилучені таблиці з оригіналом.",
+      "tags": [
+        "tool-radar",
+        "pdfplumber"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "DuckDB",
+      "source_url": "https://github.com/duckdb/duckdb",
+      "source_date_label_en": "Editorial selection, 5 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 5 грудня 2026",
+      "title_en": "DuckDB: Embedded analytical SQL database",
+      "title_uk": "DuckDB: Вбудована аналітична СУБД SQL",
+      "what_happened_en": "Embedded analytical SQL database.",
+      "what_happened_uk": "Вбудована аналітична СУБД SQL.",
+      "why_it_matters_en": "Compare public datasets and aggregate monitoring records locally.",
+      "why_it_matters_uk": "Локальне порівняння відкритих наборів даних та агрегація моніторингу.",
+      "how_to_use_en": "Input: CSV, Parquet and tables. Output: Query results and aggregated datasets.",
+      "how_to_use_uk": "Вхід: CSV, Parquet та таблиці. Вихід: Результати запитів та агреговані дані.",
+      "limits_en": "Not a replacement for every transactional database; control external network access.",
+      "limits_uk": "Не замінює всі транзакційні СУБД; контролюйте зовнішній мережевий доступ.",
+      "tags": [
+        "tool-radar",
+        "duckdb"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Dedupe",
+      "source_url": "https://github.com/dedupeio/dedupe",
+      "source_date_label_en": "Editorial selection, 5 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 5 грудня 2026",
+      "title_en": "Dedupe: Fuzzy record matching with human-labelled training examples",
+      "title_uk": "Dedupe: Нечітке зіставлення записів із розміченими людиною прикладами",
+      "what_happened_en": "Fuzzy record matching with human-labelled training examples.",
+      "what_happened_uk": "Нечітке зіставлення записів із розміченими людиною прикладами.",
+      "why_it_matters_en": "Reconcile organizational records across public databases.",
+      "why_it_matters_uk": "Зіставлення записів організацій у відкритих реєстрах.",
+      "how_to_use_en": "Input: Structured records and labelled examples. Output: Candidate record matches.",
+      "how_to_use_uk": "Вхід: Структуровані записи та розмічені приклади. Вихід: Кандидати на зіставлення записів.",
+      "limits_en": "Probabilistic matches require independent review; similarity is not proof of identity.",
+      "limits_uk": "Імовірнісні збіги потребують незалежної перевірки; схожість не доводить тотожність.",
+      "tags": [
+        "tool-radar",
+        "dedupe"
+      ]
+    }
+  ]
+}
