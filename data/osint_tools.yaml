@@ -10975,3 +10975,206 @@
     item_index: 6
     href: issues/open-source-signal-2026-11-28.html
   mention_refs: []
+
+- id: "frictionless"
+  name: "Frictionless Data"
+  url: "https://github.com/frictionlessdata/frictionless-py"
+  category: "data_analysis_monitoring"
+  use_cases: ["Quality assurance for public registries and monitoring datasets"]
+  input: "Table and schema"
+  output: "Validation report and metadata"
+  access: "free"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "high"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Quality assurance for public registries and monitoring datasets"
+  notes: "Structural validation cannot establish factual accuracy."
+  use_cases_uk: ["Контроль якості відкритих реєстрів та даних моніторингу"]
+  input_uk: ["Таблиця та схема"]
+  output_uk: ["Звіт перевірки та метадані"]
+  notes_uk: "Структурна перевірка не встановлює достовірність фактів."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-05"
+  publication_refs: [{"issue":"2026-12-05.json","item_index":0,"href":"issues/open-source-signal-2026-12-05.html"}]
+  mention_refs: []
+
+- id: "maplibre_gl_js"
+  name: "MapLibre GL JS"
+  url: "https://github.com/maplibre/maplibre-gl-js"
+  category: "data_visualization"
+  use_cases: ["Publish historical incident maps and regional statistics"]
+  input: "Geodata, layers and styles"
+  output: "Interactive map"
+  access: "free"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "high"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Publish historical incident maps and regional statistics"
+  notes: "Data quality, tile hosting and licensing remain separate responsibilities."
+  use_cases_uk: ["Публікація карт історичних подій та регіональної статистики"]
+  input_uk: ["Геодані, шари та стилі"]
+  output_uk: ["Інтерактивна карта"]
+  notes_uk: "Якість даних, хостинг тайлів та ліцензії потребують окремого контролю."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-05"
+  publication_refs: [{"issue":"2026-12-05.json","item_index":1,"href":"issues/open-source-signal-2026-12-05.html"}]
+  mention_refs: []
+
+- id: "brozzler"
+  name: "Brozzler"
+  url: "https://github.com/internetarchive/brozzler"
+  category: "archiving"
+  use_cases: ["Preserve public websites and multimedia for retrospective investigations"]
+  input: "Public URLs and crawl configuration"
+  output: "Web archives with configured warcprox"
+  access: "free"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "high"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Preserve public websites and multimedia for retrospective investigations"
+  notes: "Deployment is complex; distributed operation uses RethinkDB. Capture may be incomplete."
+  use_cases_uk: ["Збереження публічних сайтів та мультимедіа для ретроспективних розслідувань"]
+  input_uk: ["Публічні URL та конфігурація"]
+  output_uk: ["Вебархіви за налаштованого warcprox"]
+  notes_uk: "Розгортання складне; розподілений режим використовує RethinkDB. Захоплення може бути неповним."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-05"
+  publication_refs: [{"issue":"2026-12-05.json","item_index":2,"href":"issues/open-source-signal-2026-12-05.html"}]
+  mention_refs: []
+
+- id: "nbconvert"
+  name: "Jupyter nbconvert"
+  url: "https://github.com/jupyter/nbconvert"
+  category: "workflow_methods"
+  use_cases: ["Publish transparent analytical methodologies"]
+  input: "Jupyter notebook"
+  output: "Static report or script"
+  access: "free"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "high"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Publish transparent analytical methodologies"
+  notes: "Preserve inputs and dependencies; review exports for sensitive information."
+  use_cases_uk: ["Публікація прозорої методики аналітичних досліджень"]
+  input_uk: ["Блокнот Jupyter"]
+  output_uk: ["Статичний звіт або скрипт"]
+  notes_uk: "Зберігайте вхідні дані та залежності; перевіряйте експорт на чутливі відомості."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-05"
+  publication_refs: [{"issue":"2026-12-05.json","item_index":3,"href":"issues/open-source-signal-2026-12-05.html"}]
+  mention_refs: []
+
+- id: "pdfplumber"
+  name: "pdfplumber"
+  url: "https://github.com/jsvine/pdfplumber"
+  category: "data_analysis_monitoring"
+  use_cases: ["Analyze public judicial and financial documents"]
+  input: "PDF document"
+  output: "Text, tables and page elements"
+  access: "free"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "high"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Analyze public judicial and financial documents"
+  notes: "Scans require OCR; compare extracted tables with originals."
+  use_cases_uk: ["Аналіз публічних судових та фінансових документів"]
+  input_uk: ["PDF-документ"]
+  output_uk: ["Текст, таблиці та елементи сторінки"]
+  notes_uk: "Скани потребують OCR; звіряйте вилучені таблиці з оригіналом."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-05"
+  publication_refs: [{"issue":"2026-12-05.json","item_index":4,"href":"issues/open-source-signal-2026-12-05.html"}]
+  mention_refs: []
+
+- id: "duckdb"
+  name: "DuckDB"
+  url: "https://github.com/duckdb/duckdb"
+  category: "data_analysis_monitoring"
+  use_cases: ["Compare public datasets and aggregate monitoring records locally"]
+  input: "CSV, Parquet and tables"
+  output: "Query results and aggregated datasets"
+  access: "free"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "high"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Compare public datasets and aggregate monitoring records locally"
+  notes: "Not a replacement for every transactional database; control external network access."
+  use_cases_uk: ["Локальне порівняння відкритих наборів даних та агрегація моніторингу"]
+  input_uk: ["CSV, Parquet та таблиці"]
+  output_uk: ["Результати запитів та агреговані дані"]
+  notes_uk: "Не замінює всі транзакційні СУБД; контролюйте зовнішній мережевий доступ."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-05"
+  publication_refs: [{"issue":"2026-12-05.json","item_index":5,"href":"issues/open-source-signal-2026-12-05.html"}]
+  mention_refs: []
+
+- id: "dedupe"
+  name: "Dedupe"
+  url: "https://github.com/dedupeio/dedupe"
+  category: "data_analysis_monitoring"
+  use_cases: ["Reconcile organizational records across public databases"]
+  input: "Structured records and labelled examples"
+  output: "Candidate record matches"
+  access: "free"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "high"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Reconcile organizational records across public databases"
+  notes: "Probabilistic matches require independent review; similarity is not proof of identity."
+  use_cases_uk: ["Зіставлення записів організацій у відкритих реєстрах"]
+  input_uk: ["Структуровані записи та розмічені приклади"]
+  output_uk: ["Кандидати на зіставлення записів"]
+  notes_uk: "Імовірнісні збіги потребують незалежної перевірки; схожість не доводить тотожність."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-05"
+  publication_refs: [{"issue":"2026-12-05.json","item_index":6,"href":"issues/open-source-signal-2026-12-05.html"}]
+  mention_refs: []
