@@ -1,0 +1,177 @@
+{
+  "issue_number": "178",
+  "date_iso": "2026-12-07",
+  "date_label_en": "7 December 2026",
+  "date_label_uk": "7 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Beyond the first report",
+  "subtitle_uk": "За межами першого повідомлення",
+  "dek_en": "Six signals on investigator safety, humanitarian records and investigative methods.",
+  "dek_uk": "Шість сигналів про безпеку дослідників, гуманітарний облік та методику розслідувань.",
+  "editorial_frame": {
+    "what_this_is": "Morning editorial digest for 7 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "🛡️ Investigator OPSEC / Безпека дослідника",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "📊 Tradecraft / Методика",
+    "🔎 Casefile / Розбір кейсу",
+    "🏗️ Infrastructure Signals / Інфраструктурні сигнали",
+    "🧭 Tradecraft / Методика"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved draft adapted into full bilingual fields. EPPO retrospective. Original ombudsman statement, full British court order and absolute casualty data not independently examined. Bellingcat link is a mutable homepage. Diagrams omitted. Local tests not run."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "🛡️",
+      "rubric_en": "Investigator OPSEC",
+      "rubric_uk": "Безпека дослідника",
+      "title_en": "Attack on Ukrainian investigative journalists in Austria",
+      "title_uk": "Напад на українських розслідувачок в Австрії",
+      "source_name": "Slidstvo.Info",
+      "source_url": "https://www.slidstvo.info/news/v-avstrii-napaly-na-zhurnalistok-slidstva-info-iaki-vysvitliuvaly-zakrytu-zustrich-tak-zvanoi-ukrainskoi-opozytsii-v-ekzyli/",
+      "source_date_label_en": "5 December 2026",
+      "source_date_label_uk": "5 грудня 2026",
+      "what_happened_en": "Slidstvo.Info reported that two journalists were attacked while covering a gathering near Vienna on December 5.",
+      "what_happened_uk": "«Слідство.Інфо» повідомило про напад на двох журналісток під час висвітлення зустрічі поблизу Відня 5 грудня.",
+      "why_it_matters_en": "Cross-border investigations require physical as well as digital security planning.",
+      "why_it_matters_uk": "Транскордонні розслідування потребують планування фізичної та цифрової безпеки.",
+      "how_to_use_en": "Keep backups, document incidents and maintain contact with the newsroom.",
+      "how_to_use_uk": "Зберігайте резервні копії, документуйте інциденти та підтримуйте зв'язок із редакцією.",
+      "limits_en": "The newsroom's account does not replace a police investigation.",
+      "limits_uk": "Повідомлення редакції не замінює поліцейського розслідування.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🕯️",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "title_en": "Return of 29 Ukrainians from occupied territories",
+      "title_uk": "Повернення 29 українців з окупованих територій",
+      "source_name": "The Kyiv Independent",
+      "source_url": "https://kyivindependent.com/kyiv-evacuates-29-ukrainians-from-russian-occupied-territory-ombudsman-says/",
+      "source_date_label_en": "6 December 2026",
+      "source_date_label_uk": "6 грудня 2026",
+      "what_happened_en": "Ukraine's ombudsman reported the evacuation of 29 citizens from occupied territories on December 5, according to The Kyiv Independent.",
+      "what_happened_uk": "За повідомленням The Kyiv Independent, 5 грудня український омбудсман повідомив про евакуацію 29 громадян з окупованих територій.",
+      "why_it_matters_en": "Humanitarian returns form a distinct category of displacement records.",
+      "why_it_matters_uk": "Гуманітарні повернення утворюють окрему категорію обліку переміщень.",
+      "how_to_use_en": "Separate civilian evacuation, child returns and prisoner exchanges.",
+      "how_to_use_uk": "Розрізняйте евакуацію цивільних, повернення дітей та обмін полоненими.",
+      "limits_en": "The figure is attributed to the ombudsman, not independently verified.",
+      "limits_uk": "Показник наведено зі слів омбудсмана, без незалежної перевірки.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "📊",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Interpreting a reported 25% reduction in losses",
+      "title_uk": "Що означає заявлене скорочення втрат на 25%",
+      "source_name": "The Kyiv Independent",
+      "source_url": "https://kyivindependent.com/ukraines-military-losses-fell-by-25-over-past-4-months-army-chief-drapatyi-says/",
+      "source_date_label_en": "6 December 2026",
+      "source_date_label_uk": "6 грудня 2026",
+      "what_happened_en": "The Kyiv Independent reports a Ukrainian military statement describing a 25% reduction in monthly combat losses compared with four months earlier.",
+      "what_happened_uk": "The Kyiv Independent повідомляє про заяву українського військового керівництва щодо скорочення місячних бойових втрат на 25% порівняно з показником чотиримісячної давності.",
+      "why_it_matters_en": "A relative monthly change is not a reduction in cumulative wartime losses.",
+      "why_it_matters_uk": "Відносна місячна зміна не є скороченням сукупних втрат за час війни.",
+      "how_to_use_en": "Record the metric, baseline, period and source of the claim.",
+      "how_to_use_uk": "Фіксуйте показник, базу порівняння, період та джерело заяви.",
+      "limits_en": "Absolute figures and detailed methodology are unavailable for independent replication.",
+      "limits_uk": "Абсолютні показники та детальна методика недоступні для незалежного відтворення.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🔎",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "Unexplained wealth and investigative archives",
+      "title_uk": "Походження статків та архіви розслідувань",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/uk-court-orders-abdukadyr-family-to-explain-how-they-paid-for-london-properties",
+      "source_date_label_en": "4 December 2026",
+      "source_date_label_uk": "4 грудня 2026",
+      "what_happened_en": "OCCRP reports a British court order requiring the Abdukadyr family to explain asset origins. The family maintains that its wealth comes from legitimate business.",
+      "what_happened_uk": "OCCRP повідомляє про вимогу британського суду до родини Абдукадирів пояснити походження активів. Родина наполягає на законному походженні статків.",
+      "why_it_matters_en": "Historical investigative reporting may contribute to later legal proceedings.",
+      "why_it_matters_uk": "Попередні журналістські розслідування можуть сприяти подальшим судовим процесам.",
+      "how_to_use_en": "Preserve ownership histories and changes in procedural status.",
+      "how_to_use_uk": "Зберігайте історію власності та зміни процесуального статусу.",
+      "limits_en": "An unexplained wealth order is not a criminal conviction or confiscation.",
+      "limits_uk": "Вимога пояснити походження статків не є кримінальним вироком чи конфіскацією.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🏗️",
+      "rubric_en": "Infrastructure Signals",
+      "rubric_uk": "Інфраструктурні сигнали",
+      "title_en": "Prometheus: procurement and accountability",
+      "title_uk": "Prometheus: закупівлі та підзвітність",
+      "source_name": "EPPO",
+      "source_url": "https://www.eppo.europa.eu/media/news/investigation-prometheus-one-arrest-and-searches-cyprus-and-greece-probe-project-liquefied-natural-2026-12-03_en",
+      "source_date_label_en": "3 December (retrospective) 2026",
+      "source_date_label_uk": "3 грудня (ретроспектива) 2026",
+      "what_happened_en": "The European Public Prosecutor's Office reported investigative actions concerning an unfinished LNG terminal project in Cyprus, valued at €542 million.",
+      "what_happened_uk": "Європейська прокуратура повідомила про слідчі дії щодо незавершеного проєкту LNG-термінала на Кіпрі вартістю 542 млн євро.",
+      "why_it_matters_en": "Procurement, financing and delivery records provide complementary evidence.",
+      "why_it_matters_uk": "Документи закупівель, фінансування та виконання доповнюють одне одного.",
+      "how_to_use_en": "Compare tender documents, audit reports, corporate records and project delivery.",
+      "how_to_use_uk": "Зіставляйте тендерні документи, аудиторські звіти, корпоративні реєстри та виконання проєкту.",
+      "limits_en": "Project value is not proven financial damage; the investigation continues.",
+      "limits_uk": "Вартість проєкту не дорівнює доведеним збиткам; розслідування триває.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Command-line and satellite imagery training",
+      "title_uk": "Командний рядок та супутникові знімки",
+      "source_name": "Bellingcat",
+      "source_url": "https://www.bellingcat.com/",
+      "source_date_label_en": "Upcoming 9–11 December 2026",
+      "source_date_label_uk": "Анонс на 9–11 грудня 2026",
+      "what_happened_en": "Bellingcat's announced training covers command-line and AI-assisted coding on December 9 and advanced satellite imagery techniques on December 10–11.",
+      "what_happened_uk": "Анонсовані навчальні заходи Bellingcat охоплюють командний рядок і програмування з ШІ 9 грудня та поглиблену роботу із супутниковими знімками 10–11 грудня.",
+      "why_it_matters_en": "Computational skills can support reproducible investigations.",
+      "why_it_matters_uk": "Обчислювальні навички сприяють відтворюваним розслідуванням.",
+      "how_to_use_en": "Consult the organizer for current registration and course details.",
+      "how_to_use_uk": "Перевіряйте актуальні умови реєстрації та програму в організатора.",
+      "limits_en": "The source is the organizer's mutable homepage; schedules may change.",
+      "limits_uk": "Джерело — змінювана головна сторінка організатора; розклад може змінитися.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    }
+  ]
+}
