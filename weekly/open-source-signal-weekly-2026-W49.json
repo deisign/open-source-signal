@@ -1,0 +1,266 @@
+{
+  "issue_number": "W49",
+  "slug": "open-source-signal-weekly-2026-W49",
+  "output_name": "open-source-signal-weekly-2026-W49.html",
+  "date_iso": "2026-12-06",
+  "week_label_en": "30 November – 6 December 2026",
+  "week_label_uk": "30 листопада — 6 грудня 2026",
+  "title_en": "Open Source Signal Weekly",
+  "title_uk": "Тижневий сигнал відкритих джерел",
+  "subtitle_en": "The architecture of evidence",
+  "subtitle_uk": "Архітектура доказів",
+  "dek_en": "From documented observations to institutional accountability.",
+  "dek_uk": "Від задокументованих спостережень до інституційної підзвітності.",
+  "editorial_frame": {
+    "what_this_is": "Weekly editorial synthesis, 2026-W49.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal of the Week / Головний сигнал тижня",
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🧭 Tradecraft / Методика",
+    "🧰 Tools / Datasets / Інструменти й набори даних",
+    "⚠️ Risk Watch / Межі й ризики"
+  ],
+  "editorial_note_en": "Evidence requires provenance, collection context, uncertainty, revisions and procedural status.",
+  "editorial_note_uk": "Докази потребують фіксації походження, контексту отримання, невизначеності, уточнень та процесуального статусу.",
+  "items": [
+    {
+      "rubric_en": "Signal of the Week",
+      "rubric_uk": "Сигнал тижня",
+      "emoji": "📡",
+      "title_en": "Counting transferred children",
+      "title_uk": "Облік переміщених дітей",
+      "what_happened_en": "Yale HRL estimates 38,601 Ukrainian children transferred to Russia or occupied Crimea in documented groups.",
+      "what_happened_uk": "Yale HRL оцінює кількість українських дітей, переміщених до Росії або окупованого Криму в задокументованих групах, у 38 601.",
+      "why_it_matters_en": "Group documentation and named registers answer different questions.",
+      "why_it_matters_uk": "Групове документування та поіменні реєстри відповідають на різні питання.",
+      "how_to_use_en": "Separate group estimates, individual identification and confirmed returns.",
+      "how_to_use_uk": "Розрізняйте групові оцінки, персональну ідентифікацію та підтверджені повернення.",
+      "limits_en": "Do not add counts from different methodologies or infer their overlap.",
+      "limits_uk": "Не додавайте показники різних методик і не припускайте їхнього перетину.",
+      "tags": [
+        "weekly",
+        "2026-W49"
+      ],
+      "rubric_key": "signal",
+      "source_line_en": "Source: https://ysph.yale.edu/hrl/news-article/counting-the-taken-38601-of-ukraines-children-moved-to-russia-and-occupied-crimea/",
+      "source_line_uk": "Джерело: https://ysph.yale.edu/hrl/news-article/counting-the-taken-38601-of-ukraines-children-moved-to-russia-and-occupied-crimea/"
+    },
+    {
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "emoji": "🇺🇦",
+      "title_en": "Tracing the funding of a tribunal project",
+      "title_uk": "Фінансування проєкту «трибуналу»",
+      "what_happened_en": "OCCRP and KibOrg report that documents link funding of a Russian tribunal project publishing allegations of Ukrainian war crimes to the Kremlin-backed Pravfond foundation.",
+      "what_happened_uk": "OCCRP та KibOrg повідомляють, що документи пов'язують фінансування російського проєкту «трибуналу», який публікує твердження про українські воєнні злочини, з фондом Pravfond.",
+      "why_it_matters_en": "Funding and distribution networks provide context for evaluating claims.",
+      "why_it_matters_uk": "Фінансування та мережі поширення дають контекст для оцінки тверджень.",
+      "how_to_use_en": "Trace original publishers, funding and subsequent amplification separately.",
+      "how_to_use_uk": "Окремо досліджуйте першого публікатора, фінансування та подальше поширення.",
+      "limits_en": "Reported funding links do not prove centralized control of every publication.",
+      "limits_uk": "Описані фінансові зв'язки не доводять централізованого управління кожною публікацією.",
+      "tags": [
+        "weekly",
+        "2026-W49"
+      ],
+      "rubric_key": "ukraine",
+      "source_line_en": "Source: https://www.occrp.org/en/scoop/a-tribunal-publishing-claims-of-ukrainian-war-crimes-was-secretly-funded-by-a-kremlin-backed-foundation",
+      "source_line_uk": "Джерело: https://www.occrp.org/en/scoop/a-tribunal-publishing-claims-of-ukrainian-war-crimes-was-secretly-funded-by-a-kremlin-backed-foundation"
+    },
+    {
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "emoji": "⚖️",
+      "title_en": "UN requests new evidence",
+      "title_uk": "ООН запрошує нові докази",
+      "what_happened_en": "The UN Commission of Inquiry on Ukraine requests submissions preferably by 10 January 2027, including evidence concerning displacement, children and humanitarian access.",
+      "what_happened_uk": "Комісія ООН з розслідування порушень в Україні запрошує матеріали бажано до 10 січня 2027 року, зокрема щодо переміщення, дітей та гуманітарного доступу.",
+      "why_it_matters_en": "Documentation can contribute to institutional accountability.",
+      "why_it_matters_uk": "Документування може сприяти інституційній підзвітності.",
+      "how_to_use_en": "Preserve provenance, collection context and witness consent; use secure submission channels.",
+      "how_to_use_uk": "Зберігайте походження, контекст отримання та згоду свідків; використовуйте захищені канали.",
+      "limits_en": "A submission is not a judicial finding.",
+      "limits_uk": "Подання матеріалів не є судовим висновком.",
+      "tags": [
+        "weekly",
+        "2026-W49"
+      ],
+      "rubric_key": "verification",
+      "source_line_en": "Source: https://ukraine.un.org/en/326935-call-submissions-united-nations-independent-international-commission-inquiry-ukraine",
+      "source_line_uk": "Джерело: https://ukraine.un.org/en/326935-call-submissions-united-nations-independent-international-commission-inquiry-ukraine"
+    },
+    {
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "emoji": "🕯️",
+      "title_en": "ICC investigations into detention abuses",
+      "title_uk": "Розслідування МКС щодо місць утримання",
+      "what_happened_en": "The ICC Prosecutor's annual report describes investigations into alleged crimes against prisoners of war and civilians in Russian or Russian-controlled detention facilities.",
+      "what_happened_uk": "Річний звіт прокурора МКС описує розслідування ймовірних злочинів щодо військовополонених та цивільних у російських або контрольованих Росією місцях утримання.",
+      "why_it_matters_en": "Detention, alleged abuse and individual responsibility require distinct evidence.",
+      "why_it_matters_uk": "Утримання, ймовірне жорстоке поводження та персональна відповідальність потребують окремих доказів.",
+      "how_to_use_en": "Record procedural status and protect witness identities.",
+      "how_to_use_uk": "Фіксуйте процесуальний статус та захищайте особи свідків.",
+      "limits_en": "Prosecutorial investigations are not convictions.",
+      "limits_uk": "Розслідування прокуратури не є вироками.",
+      "tags": [
+        "weekly",
+        "2026-W49"
+      ],
+      "rubric_key": "captivity",
+      "source_line_en": "Source: https://www.icc-cpi.int/sites/default/files/2026-12/2026-12-02-icc-otp-annual-report-eng.pdf#page=35",
+      "source_line_uk": "Джерело: https://www.icc-cpi.int/sites/default/files/2026-12/2026-12-02-icc-otp-annual-report-eng.pdf#page=35"
+    },
+    {
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "emoji": "🔎",
+      "title_en": "Investigative reporting and unexplained wealth",
+      "title_uk": "Журналістські розслідування та походження статків",
+      "what_happened_en": "OCCRP reports that a British court ordered the Abdukadyr family to explain the origins of assets previously examined by investigative journalists. The family maintains that its wealth comes from legitimate business.",
+      "what_happened_uk": "OCCRP повідомляє, що британський суд зобов'язав родину Абдукадирів пояснити походження активів, які раніше досліджували журналісти. Родина наполягає на законному походженні статків.",
+      "why_it_matters_en": "Investigative archives may retain evidentiary value for years.",
+      "why_it_matters_uk": "Архіви розслідувань можуть зберігати доказову цінність роками.",
+      "how_to_use_en": "Preserve ownership history, source documents and procedural changes.",
+      "how_to_use_uk": "Зберігайте історію власності, вихідні документи та процесуальні зміни.",
+      "limits_en": "An unexplained wealth order is neither confiscation nor a criminal conviction.",
+      "limits_uk": "Вимога пояснити походження статків не є конфіскацією чи кримінальним вироком.",
+      "tags": [
+        "weekly",
+        "2026-W49"
+      ],
+      "rubric_key": "method",
+      "source_line_en": "Source: https://www.occrp.org/en/news/uk-court-orders-abdukadyr-family-to-explain-how-they-paid-for-london-properties",
+      "source_line_uk": "Джерело: https://www.occrp.org/en/news/uk-court-orders-abdukadyr-family-to-explain-how-they-paid-for-london-properties"
+    },
+    {
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "emoji": "🧭",
+      "title_en": "Versioning conflicting official figures",
+      "title_uk": "Версійність суперечливих офіційних показників",
+      "what_happened_en": "Updates on the consequences of attacks illustrate why official reports may differ in timing and scope.",
+      "what_happened_uk": "Оновлення щодо наслідків атак демонструють, чому офіційні повідомлення можуть різнитися за часом та охопленням.",
+      "why_it_matters_en": "Silent replacement destroys the history of observations.",
+      "why_it_matters_uk": "Непомітна заміна знищує історію спостережень.",
+      "how_to_use_en": "Record event ID, source, observation time, reporting cutoff, value, status and previous version.",
+      "how_to_use_uk": "Фіксуйте ідентифікатор події, джерело, час спостереження, часовий зріз, показник, статус та попередню версію.",
+      "limits_en": "The hub is a mutable source; preserve dated snapshots.",
+      "limits_uk": "Ресурс оновлюється; зберігайте датовані копії.",
+      "tags": [
+        "weekly",
+        "2026-W49"
+      ],
+      "rubric_key": "method",
+      "source_line_en": "Source: https://www.ukraine-evidence.org/",
+      "source_line_uk": "Джерело: https://www.ukraine-evidence.org/"
+    },
+    {
+      "rubric_en": "Toolbox",
+      "rubric_uk": "Інструментарій",
+      "emoji": "🧰",
+      "title_en": "A reproducible research pipeline",
+      "title_uk": "Відтворюваний дослідницький процес",
+      "what_happened_en": "Tool Radar #177 presents Brozzler, pdfplumber, Frictionless, DuckDB, Dedupe, MapLibre and nbconvert.",
+      "what_happened_uk": "Tool Radar №177 представляє Brozzler, pdfplumber, Frictionless, DuckDB, Dedupe, MapLibre та nbconvert.",
+      "why_it_matters_en": "Collection, extraction, validation, analysis and publication can be separated into auditable stages.",
+      "why_it_matters_uk": "Збирання, вилучення, перевірку, аналіз та публікацію можна розділити на контрольовані етапи.",
+      "how_to_use_en": "Evaluate each component on a controlled public dataset.",
+      "how_to_use_uk": "Перевіряйте кожен компонент на контрольному відкритому наборі даних.",
+      "limits_en": "This is a conceptual architecture, not a tested integrated product.",
+      "limits_uk": "Це концептуальна архітектура, а не перевірений інтегрований продукт.",
+      "tags": [
+        "weekly",
+        "2026-W49"
+      ],
+      "rubric_key": "tools",
+      "source_line_en": "Source: https://osintsignal.org/issues/open-source-signal-2026-12-05.html",
+      "source_line_uk": "Джерело: https://osintsignal.org/issues/open-source-signal-2026-12-05.html"
+    },
+    {
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "emoji": "⚠️",
+      "title_en": "Journalist safety and evidence preservation",
+      "title_uk": "Безпека журналістів та збереження доказів",
+      "what_happened_en": "Slidstvo.Info reported an attack on its journalists during an assignment in Austria on December 5.",
+      "what_happened_uk": "«Слідство.Інфо» повідомило про напад на журналісток під час редакційного завдання в Австрії 5 грудня.",
+      "why_it_matters_en": "Physical safety and evidence preservation are connected.",
+      "why_it_matters_uk": "Фізична безпека та збереження доказів взаємопов'язані.",
+      "how_to_use_en": "Maintain backups, minimize sensitive data on field devices and establish editorial check-ins.",
+      "how_to_use_uk": "Зберігайте резервні копії, мінімізуйте чутливі дані на польових пристроях та підтримуйте зв'язок із редакцією.",
+      "limits_en": "The newsroom account is not a completed police investigation.",
+      "limits_uk": "Повідомлення редакції не є завершеним поліцейським розслідуванням.",
+      "tags": [
+        "weekly",
+        "2026-W49"
+      ],
+      "rubric_key": "risk",
+      "source_line_en": "Source: https://kyivindependent.com/ukrainian-journalists-attacked-while-confronting-wanted-ukrainian-officials-in-austria/",
+      "source_line_uk": "Джерело: https://kyivindependent.com/ukrainian-journalists-attacked-while-confronting-wanted-ukrainian-officials-in-austria/"
+    }
+  ],
+  "reading_list": [
+    {
+      "title": "Counting transferred children",
+      "href": "https://ysph.yale.edu/hrl/news-article/counting-the-taken-38601-of-ukraines-children-moved-to-russia-and-occupied-crimea/",
+      "note": "Signal of the Week"
+    },
+    {
+      "title": "Tracing the funding of a tribunal project",
+      "href": "https://www.occrp.org/en/scoop/a-tribunal-publishing-claims-of-ukrainian-war-crimes-was-secretly-funded-by-a-kremlin-backed-foundation",
+      "note": "Ukraine Lens"
+    },
+    {
+      "title": "UN requests new evidence",
+      "href": "https://ukraine.un.org/en/326935-call-submissions-united-nations-independent-international-commission-inquiry-ukraine",
+      "note": "War Crimes Verification"
+    },
+    {
+      "title": "ICC investigations into detention abuses",
+      "href": "https://www.icc-cpi.int/sites/default/files/2026-12/2026-12-02-icc-otp-annual-report-eng.pdf#page=35",
+      "note": "Losses, Captivity & Missing"
+    },
+    {
+      "title": "Investigative reporting and unexplained wealth",
+      "href": "https://www.occrp.org/en/news/uk-court-orders-abdukadyr-family-to-explain-how-they-paid-for-london-properties",
+      "note": "Casefile"
+    },
+    {
+      "title": "Versioning conflicting official figures",
+      "href": "https://www.ukraine-evidence.org/",
+      "note": "Tradecraft"
+    },
+    {
+      "title": "A reproducible research pipeline",
+      "href": "https://osintsignal.org/issues/open-source-signal-2026-12-05.html",
+      "note": "Toolbox"
+    },
+    {
+      "title": "Journalist safety and evidence preservation",
+      "href": "https://kyivindependent.com/ukrainian-journalists-attacked-while-confronting-wanted-ukrainian-officials-in-austria/",
+      "note": "Risk Watch"
+    }
+  ],
+  "compact_sections": [
+    {
+      "rubric_key": "method",
+      "emoji": "🧭",
+      "title": "Versioned observations / Історія спостережень",
+      "short_title": "Evidence checklist",
+      "points": [
+        "Event ID / Ідентифікатор події",
+        "Source / Джерело",
+        "Observed at / Час спостереження",
+        "As of / Часовий зріз",
+        "Value / Показник",
+        "Status / Статус",
+        "Supersedes / Попередня версія"
+      ]
+    }
+  ]
+}
