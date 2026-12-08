@@ -1,0 +1,202 @@
+{
+  "issue_number": "179",
+  "date_iso": "2026-12-08",
+  "date_label_en": "8 December 2026",
+  "date_label_uk": "8 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Evidence, accountability and confidentiality",
+  "subtitle_uk": "Докази, відповідальність і конфіденційність",
+  "dek_en": "Seven signals on documentation, accountability and investigative practice.",
+  "dek_uk": "Сім сигналів про документування, підзвітність та практику розслідувань.",
+  "editorial_frame": {
+    "what_this_is": "Morning editorial digest for 8 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "🔎 Casefile / Розбір кейсу",
+    "🛡️ Investigator OPSEC / Безпека дослідника",
+    "🌍 Casefile / Розбір кейсу",
+    "🧰 Toolbox / Інструментарій"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved draft; seven direct source URLs located, four retrospective items. Full underlying judicial and investigative records not independently reviewed. Unverified additional details omitted. Diagrams omitted. Local tests not run."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "title_en": "Vyazma detention facility: indictments submitted",
+      "title_uk": "СІЗО у Вязьмі: обвинувальні акти передано до суду",
+      "source_name": "SSU",
+      "source_url": "https://ssu.gov.ua/en/novyny/za-materialamy-sbu-sudytymut-dvokh-tiuremnykiv-iz-smolenskoi-oblasti-yaki-katuvaly-ukrainskykh-polonenykh",
+      "source_date_label_en": "7 December",
+      "source_date_label_uk": "7 грудня",
+      "what_happened_en": "The SSU announced indictments against two detention officials following an investigation into alleged abuse of at least 11 Ukrainian prisoners of war between April 2022 and August 2025.",
+      "what_happened_uk": "СБУ повідомила про передання до суду обвинувальних актів щодо двох посадовців СІЗО після розслідування ймовірного жорстокого поводження щонайменше з 11 українськими військовополоненими у квітні 2022 — серпні 2025 року.",
+      "why_it_matters_en": "Detention records and testimony can support accountability.",
+      "why_it_matters_uk": "Облік місць утримання та свідчення сприяють встановленню відповідальності.",
+      "how_to_use_en": "Separate identification, documented incidents and procedural status.",
+      "how_to_use_uk": "Розрізняйте ідентифікацію, документовані епізоди та процесуальний статус.",
+      "limits_en": "An indictment is not a conviction.",
+      "limits_uk": "Обвинувальний акт не є вироком.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🕯️",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "title_en": "Updated child-return figures",
+      "title_uk": "Повернення дітей: нові показники",
+      "source_name": "Ukrinform",
+      "source_url": "https://www.ukrinform.net/rubric-society/4191432-ukraine-has-repatriated-2881-children-from-russia-and-occupied-territories.html",
+      "source_date_label_en": "4 December (retrospective)",
+      "source_date_label_uk": "4 грудня (ретроспектива)",
+      "what_happened_en": "According to Ukraine's ombudsman, 2,881 children had returned as of December 2, including 503 assisted by his institution; the Ministry of Justice had verified 20,775 cases of deportation or forced displacement.",
+      "what_happened_uk": "За словами омбудсмана, станом на 2 грудня повернуто 2 881 дитину, зокрема 503 за сприяння його інституції; Мін'юст верифікував 20 775 випадків депортації або примусового переміщення.",
+      "why_it_matters_en": "Return records and deportation registers serve different purposes.",
+      "why_it_matters_uk": "Облік повернень та реєстри депортації мають різні функції.",
+      "how_to_use_en": "Preserve the reporting date and population definition for each figure.",
+      "how_to_use_uk": "Зберігайте дату зрізу та визначення сукупності для кожного показника.",
+      "limits_en": "Administrative records are not comprehensive estimates of all deportations.",
+      "limits_uk": "Державний облік не є вичерпною оцінкою всіх депортацій.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "OSCE cooperation on Ukrainian children",
+      "title_uk": "ОБСЄ: співпраця щодо повернення українських дітей",
+      "source_name": "Ministry of Foreign Affairs of Ukraine",
+      "source_url": "https://mfa.gov.ua/en/news/rmzs-obsye-2026-spilna-zayava-grupi-druziv-ukrayinskih-ditej",
+      "source_date_label_en": "4 December (retrospective)",
+      "source_date_label_uk": "4 грудня (ретроспектива)",
+      "what_happened_en": "Ukraine and Canada launched the Group of Friends of Ukrainian Children at the OSCE Ministerial Council in Lugano on December 4.",
+      "what_happened_uk": "Україна та Канада оголосили про запуск Групи друзів українських дітей на засіданні Ради міністрів ОБСЄ в Лугано 4 грудня.",
+      "why_it_matters_en": "International mechanisms provide documentation and follow-up on violations.",
+      "why_it_matters_uk": "Міжнародні механізми забезпечують документування порушень та контроль виконання рекомендацій.",
+      "how_to_use_en": "Track recommendations, commitments and implementation separately.",
+      "how_to_use_uk": "Окремо відстежуйте рекомендації, зобов'язання та їх виконання.",
+      "limits_en": "A diplomatic initiative does not establish individual returns.",
+      "limits_uk": "Дипломатична ініціатива не підтверджує повернення конкретних дітей.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🔎",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "Cross-border asset verification",
+      "title_uk": "Транскордонна перевірка активів",
+      "source_name": "OCCRP / Schemes",
+      "source_url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
+      "source_date_label_en": "4 December (retrospective)",
+      "source_date_label_uk": "4 грудня (ретроспектива)",
+      "what_happened_en": "Schemes reported foreign property worth over $800,000 owned by a Ukrainian judge's husband and absent from her declarations. The court confirmed that she had applied to resign.",
+      "what_happened_uk": "«Схеми» повідомили про закордонну нерухомість чоловіка української судді вартістю понад 800 тисяч доларів, не зазначену в її деклараціях. Суд підтвердив подання заяви про відставку.",
+      "why_it_matters_en": "Cross-border records can help examine asset declarations.",
+      "why_it_matters_uk": "Транскордонні реєстри допомагають перевіряти декларації.",
+      "how_to_use_en": "Compare acquisition dates, ownership records and applicable disclosure rules.",
+      "how_to_use_uk": "Зіставляйте дати придбання, записи про власність та правила декларування.",
+      "limits_en": "Investigative findings and a resignation request do not establish legal guilt.",
+      "limits_uk": "Журналістські висновки та заява про відставку не встановлюють юридичної вини.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🛡️",
+      "rubric_en": "Investigator OPSEC",
+      "rubric_uk": "Безпека дослідника",
+      "title_en": "ICIJ protects source confidentiality",
+      "title_uk": "ICIJ захищає конфіденційність джерела",
+      "source_name": "ICIJ",
+      "source_url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+      "source_date_label_en": "7 December",
+      "source_date_label_uk": "7 грудня",
+      "what_happened_en": "ICIJ reported that a US federal court closed its inquiry into the identity of a confidential source after the newsroom provided assurances about protecting victims' identities.",
+      "what_happened_uk": "ICIJ повідомив, що федеральний суд США припинив розгляд питання про розкриття конфіденційного джерела після запевнень редакції щодо захисту осіб потерпілих.",
+      "why_it_matters_en": "Evidence preservation, source confidentiality and victim privacy are interconnected.",
+      "why_it_matters_uk": "Збереження доказів, конфіденційність джерел та приватність потерпілих взаємопов'язані.",
+      "how_to_use_en": "Separate restricted evidence archives from public versions and minimize sensitive data disclosure.",
+      "how_to_use_uk": "Розділяйте закриті доказові архіви та публічні версії, мінімізуйте розкриття чутливих даних.",
+      "limits_en": "The ruling is case-specific and does not guarantee source protection in every jurisdiction.",
+      "limits_uk": "Рішення стосується конкретної справи й не гарантує захисту джерел в усіх юрисдикціях.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🌍",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "Investigative lessons from Bangladesh",
+      "title_uk": "Бангладеш: уроки розслідувальної журналістики",
+      "source_name": "GIJN",
+      "source_url": "https://gijn.org/stories/2026-editors-picks-bangladesh/",
+      "source_date_label_en": "7 December",
+      "source_date_label_uk": "7 грудня",
+      "what_happened_en": "GIJN's annual selection covers investigations into personal-data markets, fraudulent medical credentials, vaccination failures, pollution and insurance scams.",
+      "what_happened_uk": "Річна добірка GIJN охоплює розслідування торгівлі персональними даними, підроблених медичних кваліфікацій, проблем вакцинації, забруднення та страхового шахрайства.",
+      "why_it_matters_en": "Regional investigations offer comparative methods for public-interest research.",
+      "why_it_matters_uk": "Регіональні розслідування пропонують порівняльні методи суспільно важливих досліджень.",
+      "how_to_use_en": "Follow the original reporting to examine methods and evidence.",
+      "how_to_use_uk": "Звертайтеся до оригінальних матеріалів для аналізу методів та доказів.",
+      "limits_en": "An editorial selection is not independent corroboration of every story.",
+      "limits_uk": "Редакційна добірка не є незалежним підтвердженням кожного матеріалу.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🧰",
+      "rubric_en": "Toolbox",
+      "rubric_uk": "Інструментарій",
+      "title_en": "GIJN's methodological library",
+      "title_uk": "GIJN: методологічна бібліотека розслідувача",
+      "source_name": "GIJN",
+      "source_url": "https://gijn.org/stories/026-editors-picks-best-resource-center-guides-tipsheets/",
+      "source_date_label_en": "3 December (retrospective)",
+      "source_date_label_uk": "3 грудня (ретроспектива)",
+      "what_happened_en": "GIJN's annual guide selection includes research into technology and AI in warfare, cryptocurrency, QGIS mapping and open databases.",
+      "what_happened_uk": "Річна добірка посібників GIJN охоплює технології та ШІ у війні, криптовалюти, картографування в QGIS та відкриті бази даних.",
+      "why_it_matters_en": "Documented methods support reproducible investigations.",
+      "why_it_matters_uk": "Документовані методики сприяють відтворюваним розслідуванням.",
+      "how_to_use_en": "Adapt guides into research protocols with controlled examples and verification criteria.",
+      "how_to_use_uk": "Адаптуйте посібники до дослідницьких протоколів із контрольними прикладами та критеріями перевірки.",
+      "limits_en": "Tools and guides do not guarantee factual accuracy.",
+      "limits_uk": "Інструменти та посібники не гарантують достовірності результатів.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    }
+  ]
+}
