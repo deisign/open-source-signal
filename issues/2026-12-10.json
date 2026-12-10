@@ -1,0 +1,177 @@
+{
+  "issue_number": "181",
+  "date_iso": "2026-12-10",
+  "date_label_en": "10 December 2026",
+  "date_label_uk": "10 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Beyond official narratives",
+  "subtitle_uk": "За межами офіційних наративів",
+  "dek_en": "Beyond official narratives: evidence and investigative practice.",
+  "dek_uk": "За межами офіційних наративів: докази та практика розслідувань.",
+  "editorial_frame": {
+    "what_this_is": "Daily editorial digest for 10 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🔎 Tradecraft / Методика",
+    "🚢 Infrastructure Signals / Інфраструктурні сигнали",
+    "💰 Casefile / Розбір кейсу",
+    "🌍 Tradecraft / Методика"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved draft. GIJN Southeast Asia direct URL confirmed; Pakistan editorial index confirmed, individual URL unavailable. Other sources retained from draft, not independently reopened this turn. Some numerical details and diagrams omitted. Local tests not run."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "🕯️",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "title_en": "Foreign recruitment and potential EU sanctions",
+      "title_uk": "Вербування іноземців та можливі санкції ЄС",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/eu-should-weigh-sanctions-counter-russias-recruitment-foreign-fighters-2026-12-09/",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "Reuters reported an EEAS proposal to consider sanctions against actors involved in recruiting foreign fighters for Russia, including cases involving deception and coercion.",
+      "what_happened_uk": "Reuters повідомило про пропозицію Європейської служби зовнішніх дій розглянути санкції проти причетних до вербування іноземців для РФ, зокрема випадків обману та примусу.",
+      "why_it_matters_en": "Recruitment is becoming a sanctions policy issue.",
+      "why_it_matters_uk": "Вербування стає предметом санкційної політики.",
+      "how_to_use_en": "Distinguish documented contracts, coercion and estimates.",
+      "how_to_use_uk": "Розрізняйте документовані контракти, примус та оцінки.",
+      "limits_en": "A proposal is not adopted sanctions.",
+      "limits_uk": "Пропозиція не є ухваленими санкціями.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "title_en": "Prosecutions in occupied Luhansk",
+      "title_uk": "Переслідування на окупованій Луганщині",
+      "source_name": "Kyiv Independent / KHPG",
+      "source_url": "https://kyivindependent.com/russia-sentences-2-young-men-in-occupied-luhansk-oblast-for-alleged-spying-for-ukraine/",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "Two young Ukrainians received sentences of 15 and 16 years on espionage charges in separate cases reported by human rights monitors.",
+      "what_happened_uk": "Двоє молодих українців отримали вироки на 15 та 16 років за обвинуваченнями у шпигунстві в окремих справах, описаних правозахисниками.",
+      "why_it_matters_en": "Court announcements can document persecution.",
+      "why_it_matters_uk": "Судові повідомлення допомагають документувати переслідування.",
+      "how_to_use_en": "Compare procedural records and rights monitoring.",
+      "how_to_use_uk": "Зіставляйте процесуальні записи та правозахисний моніторинг.",
+      "limits_en": "Announcements do not independently establish allegations.",
+      "limits_uk": "Повідомлення не підтверджують незалежно обвинувачення.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🔎",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Conflicting territorial assessments",
+      "title_uk": "Суперечливі оцінки територіального контролю",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/russian-generals-ukraine-war-claims-raise-eyebrows-home-abroad-2026-12-10/",
+      "source_date_label_en": "10 December",
+      "source_date_label_uk": "10 грудня",
+      "what_happened_en": "Reuters examined discrepancies between Russian military statements and independent assessments of territorial change.",
+      "what_happened_uk": "Reuters дослідило розбіжності між заявами російського військового керівництва та незалежними оцінками територіальних змін.",
+      "why_it_matters_en": "Definitions of control affect comparisons.",
+      "why_it_matters_uk": "Визначення контролю впливають на порівняння.",
+      "how_to_use_en": "Preserve observation dates and uncertainty categories.",
+      "how_to_use_uk": "Зберігайте дати спостережень та категорії невизначеності.",
+      "limits_en": "Claims are not verified geospatial facts.",
+      "limits_uk": "Заяви не є верифікованими геопросторовими фактами.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🚢",
+      "rubric_en": "Infrastructure Signals",
+      "rubric_uk": "Інфраструктурні сигнали",
+      "title_en": "Maritime registration and legal status",
+      "title_uk": "Морська реєстрація та правовий статус",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/sweden-releases-tanker-seized-may-suspicion-sailing-under-false-flag-2026-12-09/",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "Sweden lifted restrictions on tanker Jin Hui after confirmation of registration by Cameroon.",
+      "what_happened_uk": "Швеція зняла обмеження щодо танкера Jin Hui після підтвердження реєстрації Камеруном.",
+      "why_it_matters_en": "Registration histories matter in maritime investigations.",
+      "why_it_matters_uk": "Історія реєстрації важлива для морських розслідувань.",
+      "how_to_use_en": "Compare historical identifiers, ownership and regulatory decisions.",
+      "how_to_use_uk": "Зіставляйте історичні ідентифікатори, власність та рішення регуляторів.",
+      "limits_en": "Permission to operate does not remove all possible sanctions.",
+      "limits_uk": "Дозвіл на експлуатацію не скасовує всіх можливих санкцій.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "💰",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "Online promotion and market manipulation",
+      "title_uk": "Онлайн-реклама та маніпулювання ринком",
+      "source_name": "SEC",
+      "source_url": "https://www.sec.gov/newsroom/speeches-statements/woodcock-120926-statement-jurys-verdict-trial-jonathan-farber-aarif-jamani",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "The SEC announced a jury verdict finding two defendants liable for securities fraud and market manipulation involving artificial trading and online promotion.",
+      "what_happened_uk": "SEC повідомила про рішення присяжних щодо відповідальності двох відповідачів за шахрайство з цінними паперами та маніпулювання ринком із використанням штучної торгової активності й онлайн-реклами.",
+      "why_it_matters_en": "Digital advertising can form part of financial evidence.",
+      "why_it_matters_uk": "Цифрова реклама може бути частиною фінансових доказів.",
+      "how_to_use_en": "Compare promotional, corporate and market records.",
+      "how_to_use_uk": "Зіставляйте рекламні, корпоративні та ринкові записи.",
+      "limits_en": "Temporal correlation alone is not proof.",
+      "limits_uk": "Часова кореляція сама по собі не є доказом.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🌍",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Investigative lessons from Pakistan",
+      "title_uk": "Пакистан: уроки розслідувань",
+      "source_name": "GIJN",
+      "source_url": "https://gijn.org/stories/",
+      "source_date_label_en": "10 December",
+      "source_date_label_uk": "10 грудня",
+      "what_happened_en": "GIJN’s December 10 editorial index lists Amel Ghani’s annual selection covering elections, migration, public health, labour and lending.",
+      "what_happened_uk": "Редакційний індекс GIJN від 10 грудня містить річну добірку Amel Ghani про вибори, міграцію, громадське здоров’я, працю та кредитування.",
+      "why_it_matters_en": "Regional cases provide comparative research opportunities.",
+      "why_it_matters_uk": "Регіональні кейси дають можливості для порівняльних досліджень.",
+      "how_to_use_en": "Examine original reporting and underlying records.",
+      "how_to_use_uk": "Досліджуйте оригінальні матеріали та первинні записи.",
+      "limits_en": "The linked index is mutable; the individual article was not accessible.",
+      "limits_uk": "Індекс оновлюється; окрема стаття була недоступна.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    }
+  ]
+}
