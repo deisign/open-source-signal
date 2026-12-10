@@ -1,0 +1,152 @@
+{
+  "issue_number": "180",
+  "date_iso": "2026-12-09",
+  "date_label_en": "9 December 2026",
+  "date_label_uk": "9 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "From documentation to accountability",
+  "subtitle_uk": "Від документування до відповідальності",
+  "dek_en": "From documentation to accountability: evidence and investigative practice.",
+  "dek_uk": "Від документування до відповідальності: докази та практика розслідувань.",
+  "editorial_frame": {
+    "what_this_is": "Daily editorial digest for 9 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "⚖️ Signal One / Головний сигнал",
+    "🧭 Tradecraft / Методика",
+    "🔎 Ukraine Lens / Українська оптика",
+    "💰 Casefile / Розбір кейсу",
+    "🌏 Tradecraft / Методика"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved draft. GIJN Southeast Asia direct URL confirmed; Pakistan editorial index confirmed, individual URL unavailable. Other sources retained from draft, not independently reopened this turn. Some numerical details and diagrams omitted. Local tests not run."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "title_en": "Civilian harm in Ukraine",
+      "title_uk": "Цивільні втрати в Україні",
+      "source_name": "OHCHR",
+      "source_url": "https://ukraine.un.org/en/327337-ukraine-civilian-harm-highest-2022-new-un-human-rights-report-finds",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "OHCHR reported 2,087 civilian deaths and 12,390 injuries in government-controlled territory in June–November 2026, a combined increase of 76% year on year.",
+      "what_happened_uk": "ООН повідомила про 2 087 загиблих та 12 390 поранених цивільних на підконтрольній уряду території за червень–листопад 2026 року, на 76% більше сукупно, ніж роком раніше.",
+      "why_it_matters_en": "Verified records support civilian harm research.",
+      "why_it_matters_uk": "Верифіковані записи є основою дослідження цивільних втрат.",
+      "how_to_use_en": "Compare equivalent periods and geographic coverage.",
+      "how_to_use_uk": "Порівнюйте однакові періоди та географічне охоплення.",
+      "limits_en": "Verified cases are not exhaustive.",
+      "limits_uk": "Верифіковані випадки не є вичерпним обліком.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "UN monitoring methodology",
+      "title_uk": "Методологія моніторингу ООН",
+      "source_name": "OHCHR",
+      "source_url": "https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=6",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "The report describes 1,904 interviews alongside field visits, detention monitoring, court records and open sources.",
+      "what_happened_uk": "Доповідь описує 1 904 інтерв’ю, польові візити, моніторинг місць несвободи, судові документи та відкриті джерела.",
+      "why_it_matters_en": "Open sources complement other evidence.",
+      "why_it_matters_uk": "Відкриті джерела доповнюють інші докази.",
+      "how_to_use_en": "Record provenance and corroboration.",
+      "how_to_use_uk": "Фіксуйте походження та підтвердження доказів.",
+      "limits_en": "Access to Russia and occupied territory was restricted.",
+      "limits_uk": "Доступ до РФ та окупованих територій був обмежений.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🔎",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Operation Midas: first conviction",
+      "title_uk": "Операція «Мідас»: перший вирок",
+      "source_name": "OCCRP / hromadske",
+      "source_url": "https://www.occrp.org/en/news/ukraine-reveals-first-conviction-in-major-energy-graft-case",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "OCCRP reported the first conviction in the Energoatom case following a plea agreement with a former executive. The decision was approved in October and took effect in November.",
+      "what_happened_uk": "OCCRP повідомив про перший вирок у справі «Енергоатома» після угоди з колишнім керівником. Рішення затверджено в жовтні, воно набрало сили в листопаді.",
+      "why_it_matters_en": "Disclosure dates differ from procedural dates.",
+      "why_it_matters_uk": "Дата оприлюднення відрізняється від процесуальної дати.",
+      "how_to_use_en": "Compare court and corporate records.",
+      "how_to_use_uk": "Зіставляйте судові та корпоративні документи.",
+      "limits_en": "One conviction does not establish others’ guilt.",
+      "limits_uk": "Один вирок не встановлює вини інших.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "💰",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "Cross-border banking evidence",
+      "title_uk": "Транскордонні банківські докази",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/bank-of-america-dragged-into-case-against-alleged-south-american-drug-lord-marset",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "Lawyers for accused drug trafficker Sebastián Marset sought Bank of America records concerning a disputed international transfer.",
+      "what_happened_uk": "Захист обвинуваченого в наркоторгівлі Себастьяна Марсета запросив документи Bank of America щодо спірного міжнародного переказу.",
+      "why_it_matters_en": "Transaction jurisdiction can differ from participants’ locations.",
+      "why_it_matters_uk": "Юрисдикція операції може відрізнятися від місця перебування учасників.",
+      "how_to_use_en": "Distinguish parties and intermediary banks.",
+      "how_to_use_uk": "Розрізняйте учасників та банки-посередники.",
+      "limits_en": "Legal claims remain disputed.",
+      "limits_uk": "Правові твердження залишаються спірними.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🌏",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Lessons from Southeast Asia",
+      "title_uk": "Уроки Південно-Східної Азії",
+      "source_name": "GIJN",
+      "source_url": "https://gijn.org/stories/2026-editors-picks-southeast-asia/",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "Kholikul Alim’s selection covers deforestation, energy auctions, labour exploitation and political lobbying. Cases combine satellite imagery, documents and interviews.",
+      "what_happened_uk": "Добірка Kholikul Alim охоплює вирубування лісів, енергетичні аукціони, трудову експлуатацію та політичний лобізм. Кейси поєднують супутникові знімки, документи й інтерв’ю.",
+      "why_it_matters_en": "Regional cases offer comparative methods.",
+      "why_it_matters_uk": "Регіональні кейси дають порівняльні методики.",
+      "how_to_use_en": "Follow original investigations.",
+      "how_to_use_uk": "Звертайтеся до оригінальних розслідувань.",
+      "limits_en": "Editorial selection is not independent corroboration.",
+      "limits_uk": "Редакційна добірка не є незалежним підтвердженням.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    }
+  ]
+}
