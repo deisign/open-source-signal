@@ -1,0 +1,202 @@
+{
+  "issue_number": "182",
+  "date_iso": "2026-12-11",
+  "date_label_en": "11 December 2026",
+  "date_label_uk": "11 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "The right to know",
+  "subtitle_uk": "Право знати",
+  "dek_en": "From missing-person records to opaque corporate structures: access to information, evidence and accountability.",
+  "dek_uk": "Від реєстрів зниклих безвісти до непрозорих корпоративних структур: доступ до інформації, докази та відповідальність.",
+  "editorial_frame": {
+    "what_this_is": "Daily editorial digest for 11 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "🕯️ Signal One / Головний сигнал",
+    "⚖️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🔎 Ukraine Lens / Українська оптика",
+    "🌍 Casefile / Розбір кейсу",
+    "💰 Infrastructure Signals / Інфраструктурні сигнали",
+    "🤖 Tradecraft / Методика",
+    "🛡️ Risk Watch / Межі й ризики"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved draft. EPRIS direct source confirmed. ICMP statement attributed to Ukrinform via Ukrainska Pravda. OHCHR paragraph 60 verified via indexed PDF extract. Inaccessible KHPG medical-unit article replaced with verified related colony report dated December 6. ICIJ editorial index only, full article unavailable. AOAV August retrospective. Local tests not run; diagrams omitted."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "🕯️",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "title_en": "Ukraine: 124,000 people officially missing",
+      "title_uk": "Україна: 124 тисячі зниклих безвісти",
+      "source_name": "Ukrainska Pravda / Ukrinform",
+      "source_url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067106/",
+      "source_date_label_en": "10 December",
+      "source_date_label_uk": "10 грудня",
+      "what_happened_en": "ICMP Director-General Kathryne Bomberger told a human rights conference that 124,000 people were officially considered missing in Ukraine, compared with 80,000 in February.",
+      "what_happened_uk": "Генеральна директорка ICMP Кетрін Бомбергер повідомила на правозахисній конференції, що в Україні офіційно вважаються зниклими безвісти 124 тисячі людей проти 80 тисяч у лютому.",
+      "why_it_matters_en": "The reported increase highlights the scale of documentation and judicial investigation required.",
+      "why_it_matters_uk": "Озвучене зростання показує масштаб потреби в документуванні та судовому розслідуванні.",
+      "how_to_use_en": "Distinguish disappearance dates, registration dates and confirmed outcomes.",
+      "how_to_use_uk": "Розрізняйте дату зникнення, дату реєстрації та встановлення долі людини.",
+      "limits_en": "The figures are attributed to a conference statement reported by Ukrinform, not a direct registry extract. Growth is not a count of new disappearances or deaths.",
+      "limits_uk": "Цифри наведено за повідомленням Укрінформ про виступ, а не за витягом із реєстру. Зростання не дорівнює кількості нових зникнень чи загиблих.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "title_en": "Captivity without official confirmation",
+      "title_uk": "Полон без офіційного підтвердження",
+      "source_name": "OHCHR",
+      "source_url": "https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=16",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "Paragraph 60 of the UN report describes more than 100 cases involving families of service personnel missing since 2022 or 2023. Open sources and testimony from released personnel indicated that many might be in Russian captivity, while families had not received information.",
+      "what_happened_uk": "У пункті 60 доповіді ООН описано понад 100 випадків родин військовослужбовців, зниклих у 2022–2023 роках. Відкриті джерела та свідчення звільнених вказували на можливий полон багатьох із них, однак родини не отримали інформації.",
+      "why_it_matters_en": "Open sources can reveal gaps in official notification.",
+      "why_it_matters_uk": "Відкриті джерела допомагають виявляти прогалини в офіційному інформуванні.",
+      "how_to_use_en": "Distinguish indirect evidence, corroboration and official status; protect family data.",
+      "how_to_use_uk": "Розмежовуйте непрямі свідчення, підтвердження та офіційний статус; захищайте дані родин.",
+      "limits_en": "Indirect evidence does not establish current whereabouts or condition.",
+      "limits_uk": "Непрямі докази не встановлюють актуального місця перебування чи стану.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🔎",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Detention monitoring: records and access",
+      "title_uk": "Моніторинг місць несвободи: документи й доступ",
+      "source_name": "Kharkiv Human Rights Protection Group",
+      "source_url": "https://www.ukrprison.org.ua/en/1781634809",
+      "source_date_label_en": "6 December (retrospective)",
+      "source_date_label_uk": "6 грудня (ретроспектива)",
+      "what_happened_en": "KHPG published findings from an October 16 visit to Romny Correctional Colony No. 56. Monitors reported restrictions on access to risk-assessment information and discrepancies between recorded and actual working hours.",
+      "what_happened_uk": "ХПГ оприлюднила результати візиту 16 жовтня до Роменської виправної колонії №56. Монітори повідомили про обмеження доступу до інформації щодо оцінки ризиків та розбіжності між облікованим і фактичним робочим часом.",
+      "why_it_matters_en": "Document access and cross-checking are essential to institutional accountability.",
+      "why_it_matters_uk": "Доступ до документів та їх зіставлення важливі для підзвітності установ.",
+      "how_to_use_en": "Compare administrative records with interviews and observations; log unavailable documents.",
+      "how_to_use_uk": "Зіставляйте адміністративні записи з інтерв’ю та спостереженнями; фіксуйте ненадані документи.",
+      "limits_en": "These are monitoring findings, not judicial determinations. The English source is AI-translated.",
+      "limits_uk": "Це висновки моніторингу, а не судові рішення. Англомовне джерело перекладено за допомогою ШІ.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🌍",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "Hazardous waste and documentary discrepancies",
+      "title_uk": "Небезпечні відходи та документальні розбіжності",
+      "source_name": "Europol",
+      "source_url": "https://www.europol.europa.eu/media-press/newsroom/news/major-europol-coordinated-operation-dismantles-hazardous-waste-trafficking-network-across-europe",
+      "source_date_label_en": "10 December",
+      "source_date_label_uk": "10 грудня",
+      "what_happened_en": "Europol reported an investigation into a suspected hazardous-waste network involving over 60 people across nine EU countries, with EUR 5 million in assets frozen. Investigators allege that false paperwork concealed illegal disposal.",
+      "what_happened_uk": "Europol повідомив про розслідування ймовірної мережі незаконного поводження з небезпечними відходами, що охоплювала понад 60 осіб у дев’яти країнах ЄС. Заморожено активи на 5 млн євро. За версією слідства, неправдиві документи приховували незаконну утилізацію.",
+      "why_it_matters_en": "Administrative records need independent checks against physical evidence.",
+      "why_it_matters_uk": "Адміністративні записи потребують незалежної перевірки фізичними доказами.",
+      "how_to_use_en": "Compare environmental permits, corporate records and historical environmental observations.",
+      "how_to_use_uk": "Зіставляйте екологічні дозволи, корпоративні записи та історичні спостереження за довкіллям.",
+      "limits_en": "The investigation is ongoing; frozen assets are not final confiscations.",
+      "limits_uk": "Розслідування триває; заморожені активи не є остаточно конфіскованими.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "💰",
+      "rubric_en": "Infrastructure Signals",
+      "rubric_uk": "Інфраструктурні сигнали",
+      "title_en": "US corporate transparency under pressure",
+      "title_uk": "Корпоративна прозорість США під тиском",
+      "source_name": "ICIJ / Brenda Medina",
+      "source_url": "https://www.icij.org/?p=31317",
+      "source_date_label_en": "10 December",
+      "source_date_label_uk": "10 грудня",
+      "what_happened_en": "ICIJ’s editorial index lists a December 10 report on FATF criticism of exemptions to the Corporate Transparency Act and related court challenges.",
+      "what_happened_uk": "Редакційний індекс ICIJ містить матеріал від 10 грудня про критику FATF щодо винятків із вимог Corporate Transparency Act та їх судове оскарження.",
+      "why_it_matters_en": "Disclosure rules shape the completeness of ownership research.",
+      "why_it_matters_uk": "Правила розкриття визначають повноту досліджень власності.",
+      "how_to_use_en": "Track disclosure requirements and distinguish public access from regulatory collection.",
+      "how_to_use_uk": "Відстежуйте вимоги до розкриття та розрізняйте публічний доступ і збирання даних регулятором.",
+      "limits_en": "The linked editorial index is mutable; the full article was not accessible. Missing ownership information does not prove wrongdoing.",
+      "limits_uk": "Редакційний індекс оновлюється; повний матеріал був недоступний. Відсутність даних про власника не доводить порушення.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🤖",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Investigating military AI accountability",
+      "title_uk": "Розслідування відповідальності за військовий ШІ",
+      "source_name": "AOAV / Ania Munteanu",
+      "source_url": "https://aoav.org.uk/2026/ai-in-warfare-investigations-reporters/",
+      "source_date_label_en": "7 August (retrospective)",
+      "source_date_label_uk": "7 серпня (ретроспектива)",
+      "what_happened_en": "AOAV’s guide reviews investigations of military AI suppliers, procurement, cloud infrastructure and evaluation, using a layered framework drawn from SIPRI.",
+      "what_happened_uk": "Огляд AOAV систематизує розслідування постачальників військового ШІ, закупівель, хмарної інфраструктури та оцінювання систем, спираючись на багаторівневу модель SIPRI.",
+      "why_it_matters_en": "Accountability extends across infrastructure, software and institutional decisions.",
+      "why_it_matters_uk": "Відповідальність охоплює інфраструктуру, програмне забезпечення та інституційні рішення.",
+      "how_to_use_en": "Examine public contracts, corporate reporting and independent audit mechanisms.",
+      "how_to_use_uk": "Досліджуйте публічні контракти, корпоративну звітність та механізми незалежного аудиту.",
+      "limits_en": "Acquisition does not establish use in a particular incident.",
+      "limits_uk": "Придбання технології не доводить її використання в конкретному інциденті.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🛡️",
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "title_en": "EPRIS: cross-border police record indexes",
+      "title_uk": "EPRIS: транскордонні індекси поліцейських записів",
+      "source_name": "Europol",
+      "source_url": "https://www.europol.europa.eu/media-press/newsroom/news/new-eu-wide-system-helps-police-identify-suspects-known-across-borders",
+      "source_date_label_en": "9 December",
+      "source_date_label_uk": "9 грудня",
+      "what_happened_en": "Europol announced EPRIS, a system allowing competent EU authorities to check whether another member state may hold relevant police records. Searches return a hit/no-hit response using pseudonymised data; underlying records remain national.",
+      "what_happened_uk": "Europol оголосив запуск EPRIS, що дозволяє уповноваженим органам ЄС перевіряти наявність відповідних поліцейських записів в інших державах. Пошук за псевдонімізованими даними повертає відповідь про наявність збігу; самі записи залишаються під національним контролем.",
+      "why_it_matters_en": "Cross-border information exchange raises questions about oversight and record accuracy.",
+      "why_it_matters_uk": "Транскордонний обмін інформацією порушує питання нагляду та точності записів.",
+      "how_to_use_en": "Examine the Prüm II legal framework, access rules and correction mechanisms.",
+      "how_to_use_uk": "Досліджуйте правову основу Prüm II, правила доступу та механізми виправлення записів.",
+      "limits_en": "EPRIS is not a public OSINT tool and does not disclose full records at the search stage.",
+      "limits_uk": "EPRIS не є публічним OSINT-інструментом і не розкриває повні записи на етапі пошуку.",
+      "tags": [
+        "investigations",
+        "osint"
+      ]
+    }
+  ]
+}
