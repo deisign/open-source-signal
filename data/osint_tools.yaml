@@ -2344,7 +2344,7 @@
   public: true
   project_fit: Useful for keeping watch on public pages that lack feeds or structured update signals.
   notes: Useful for monitoring pages that change without RSS; keep local archives/screenshots for evidentiary
-    preservation.
+    preservation. Journalist plan (approval required): 1000 monthly checks, 25 pages, minimum 15-minute interval. https://visualping.io/journalists
   use_cases_uk:
   - Моніторити зміни на сайтах
   - Відстежувати джерела
@@ -2355,13 +2355,16 @@
   output_uk:
   - Сповіщення про зміни, visual diffs, історія змін сторінки
   notes_uk: Корисний для моніторингу сторінок, які змінюються без RSS; зберігайте локальні архіви або
-    screenshots для доказової фіксації.
+    screenshots для доказової фіксації. Програма для журналістів за схваленням заявки: 1000 перевірок на місяць, 25 сторінок, мінімальний інтервал 15 хвилин.
   coverage_status: reviewed
-  coverage_checked_at: '2026-10-19'
+  coverage_checked_at: '2026-12-12'
   publication_refs:
   - issue: 2026-07-18.json
     item_index: 3
     href: issues/open-source-signal-2026-07-18.html
+  - issue: 2026-12-12.json
+    item_index: 1
+    href: issues/open-source-signal-2026-12-12.html
   mention_refs:
   - issue: open-source-signal-weekly-2026-W29.json
     item_index: 5
@@ -11177,4 +11180,149 @@
   coverage_status: "reviewed"
   coverage_checked_at: "2026-12-05"
   publication_refs: [{"issue":"2026-12-05.json","item_index":6,"href":"issues/open-source-signal-2026-12-05.html"}]
+  mention_refs: []
+
+- id: "dynamic_world"
+  name: "Dynamic World"
+  url: "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1"
+  category: "geolocation"
+  use_cases: ["Compare long-term environmental changes in agricultural land, water and built areas."]
+  input: "Area and historical dates"
+  output: "Land-cover labels and probabilities"
+  access: "mixed"
+  requires_login: true
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "medium"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Compare long-term environmental changes in agricultural land, water and built areas."
+  notes: "Check against original imagery; classification does not prove damage, cause or responsibility."
+  use_cases_uk: ["Порівнювати довгострокові зміни посівів, водойм та забудови."]
+  input_uk: ["Територія та історичні дати"]
+  output_uk: ["Класи земного покриву та ймовірності"]
+  notes_uk: "Звіряйте з оригінальними знімками: класифікація не доводить руйнування, причину чи відповідальність."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-12"
+  publication_refs: [{"issue":"2026-12-12.json","item_index":0,"href":"issues/open-source-signal-2026-12-12.html"}]
+  mention_refs: []
+
+- id: "defuddle"
+  name: "Defuddle"
+  url: "https://github.com/kepano/defuddle"
+  category: "data_analysis_monitoring"
+  use_cases: ["Prepare news and public statements for indexing and analysis."]
+  input: "Webpage HTML"
+  output: "Extracted text or Markdown"
+  access: "mixed"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "medium"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Prepare news and public statements for indexing and analysis."
+  notes: "Derived text is not the original; retain HTML, URL, capture date and archive separately."
+  use_cases_uk: ["Готувати новини й офіційні повідомлення для індексації та аналізу."]
+  input_uk: ["HTML вебсторінки"]
+  output_uk: ["Вилучений текст або Markdown"]
+  notes_uk: "Похідний текст не є оригіналом; окремо зберігайте HTML, URL, дату отримання й архів."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-12"
+  publication_refs: [{"issue":"2026-12-12.json","item_index":2,"href":"issues/open-source-signal-2026-12-12.html"}]
+  mention_refs: []
+
+- id: "scrapy"
+  name: "Scrapy"
+  url: "https://github.com/scrapy/scrapy"
+  category: "data_analysis_monitoring"
+  use_cases: ["Collect public procurement records, news archives and institutional publications."]
+  input: "Public URLs and extraction rules"
+  output: "Structured records"
+  access: "mixed"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "medium"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Collect public procurement records, news archives and institutional publications."
+  notes: "Control request load and verify completeness; dynamic pages may require additional components."
+  use_cases_uk: ["Збирати відкриті дані закупівель, архіви новин та інституційні публікації."]
+  input_uk: ["Публічні URL та правила вилучення"]
+  output_uk: ["Структуровані записи"]
+  notes_uk: "Контролюйте навантаження та повноту; динамічні сторінки можуть потребувати додаткових компонентів."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-12"
+  publication_refs: [{"issue":"2026-12-12.json","item_index":3,"href":"issues/open-source-signal-2026-12-12.html"}]
+  mention_refs: []
+
+- id: "ice_flight_monitor"
+  name: "ICE Flight Monitor"
+  url: "https://www.humanrightsfirst.org/ice-flight-monitor"
+  category: "data_analysis_monitoring"
+  use_cases: ["Study comparative methodology for documenting forced displacement using historical aggregate records."]
+  input: "Historical reports and aggregate data"
+  output: "Comparative historical analysis"
+  access: "mixed"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "medium"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Study comparative methodology for documenting forced displacement using historical aggregate records."
+  notes: "Flight records alone do not establish passenger identity, legal status or circumstances. Historical aggregate research only."
+  use_cases_uk: ["Вивчати методологію документування примусового переміщення на історичних агрегованих даних."]
+  input_uk: ["Історичні звіти та агреговані дані"]
+  output_uk: ["Порівняльний історичний аналіз"]
+  notes_uk: "Авіаційні записи самі не встановлюють особи пасажирів, правовий статус чи обставини. Лише історичний агрегований аналіз."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-12"
+  publication_refs: [{"issue":"2026-12-12.json","item_index":4,"href":"issues/open-source-signal-2026-12-12.html"}]
+  mention_refs: []
+
+- id: "third_country_deportation_watch"
+  name: "Third Country Deportation Watch"
+  url: "https://www.thirdcountrydeportationwatch.org/"
+  category: "data_analysis_monitoring"
+  use_cases: ["Study country-level documentation methods for displacement research."]
+  input: "Country-level agreements and reports"
+  output: "Comparative documentary context"
+  access: "mixed"
+  requires_login: false
+  api_available: false
+  access_details_verified: false
+  opsec_level: "medium"
+  legal_risk: "medium"
+  evidence_value: "medium"
+  automation_value: "medium"
+  learning_cost: "medium"
+  tested_status: "watchlist"
+  public: true
+  project_fit: "Study country-level documentation methods for displacement research."
+  notes: "US-specific resource; do not transfer conclusions to Ukraine without separate evidence."
+  use_cases_uk: ["Вивчати методи документування переміщень на рівні держав."]
+  input_uk: ["Міждержавні домовленості та звіти"]
+  output_uk: ["Порівняльний документальний контекст"]
+  notes_uk: "Ресурс стосується США; не переносьте висновки на Україну без окремої доказової бази."
+  coverage_status: "reviewed"
+  coverage_checked_at: "2026-12-12"
+  publication_refs: [{"issue":"2026-12-12.json","item_index":5,"href":"issues/open-source-signal-2026-12-12.html"}]
   mention_refs: []
