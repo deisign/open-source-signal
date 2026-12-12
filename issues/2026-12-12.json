@@ -1,0 +1,175 @@
+{
+  "issue_number": "183",
+  "date_iso": "2026-12-12",
+  "date_label_en": "12 December 2026",
+  "date_label_uk": "12 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Tool Radar",
+  "language_label": "EN + UKR",
+  "subtitle_en": "From signals to evidence",
+  "subtitle_uk": "Від сигналів до доказів",
+  "dek_en": "Six tools and research resources for monitoring changes, collecting documents and investigating human rights violations.",
+  "dek_uk": "Шість інструментів і дослідницьких ресурсів для моніторингу змін, збирання документів та розслідування порушень прав людини.",
+  "editorial_frame": {
+    "what_this_is": "Editorial selection for 12 December 2026. Monitoring generates signals; collection preserves source material; extraction makes it searchable; independent corroboration determines what can responsibly be published.",
+    "what_this_is_not": "A list of new releases or independent technical tests."
+  },
+  "rubric_map": [
+    "🧰 Tool Radar / Радар інструментів",
+    "🗄️ Evidence & Archive / Докази й архів",
+    "🛡️ Investigator OPSEC / Безпека дослідника",
+    "🔗 Entity Research / Дослідження сутностей"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Approved six-item draft. Full archive deduplication and hands-on tests not completed. Conceptual diagram omitted; methodology retained in editorial frame."
+  ],
+  "items": [
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Dynamic World",
+      "source_url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
+      "source_date_label_en": "Editorial selection, 12 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 12 грудня 2026",
+      "title_en": "Dynamic World",
+      "title_uk": "Dynamic World",
+      "what_happened_en": "Global Sentinel-2 land-cover dataset with 10-metre resolution and nine class probabilities, available since June 2015. Data are CC BY 4.0.",
+      "what_happened_uk": "Глобальний набір даних Sentinel-2 про земний покрив із роздільністю 10 метрів та ймовірностями дев’яти класів. Дані доступні з червня 2015 року, ліцензія CC BY 4.0.",
+      "why_it_matters_en": "Compare long-term environmental changes in agricultural land, water and built areas.",
+      "why_it_matters_uk": "Порівнювати довгострокові зміни посівів, водойм та забудови.",
+      "how_to_use_en": "Input: Area and historical dates. Output: Land-cover labels and probabilities.",
+      "how_to_use_uk": "Вхід: Територія та історичні дати. Вихід: Класи земного покриву та ймовірності.",
+      "limits_en": "Check against original imagery; classification does not prove damage, cause or responsibility.",
+      "limits_uk": "Звіряйте з оригінальними знімками: класифікація не доводить руйнування, причину чи відповідальність.",
+      "tags": [
+        "tool-radar",
+        "dynamic_world"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Visualping for Journalists",
+      "source_url": "https://visualping.io/journalists",
+      "source_date_label_en": "Editorial selection, 12 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 12 грудня 2026",
+      "title_en": "Visualping for Journalists",
+      "title_uk": "Visualping for Journalists",
+      "what_happened_en": "Hosted website-change monitoring with a journalist plan offering 1,000 monthly checks, 25 pages and a minimum 15-minute interval, subject to approval.",
+      "what_happened_uk": "Сервіс моніторингу змін сайтів із програмою для журналістів: 1000 перевірок на місяць, 25 сторінок, мінімальний інтервал 15 хвилин, за умови схвалення заявки.",
+      "why_it_matters_en": "Discover changes in public statements, registers and court documents.",
+      "why_it_matters_uk": "Виявляти зміни в офіційних повідомленнях, реєстрах і судових документах.",
+      "how_to_use_en": "Input: Public URLs. Output: Change alerts and visual diffs.",
+      "how_to_use_uk": "Вхід: Публічні URL. Вихід: Сповіщення та візуальні відмінності.",
+      "limits_en": "All quotas apply simultaneously. Preserve local archives; do not submit confidential URLs. ChangeDetection.io is a self-hosted alternative.",
+      "limits_uk": "Усі ліміти діють одночасно. Зберігайте локальні архіви; не передавайте конфіденційні URL. Альтернатива для власної інфраструктури — ChangeDetection.io.",
+      "tags": [
+        "tool-radar",
+        "visualping"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Defuddle",
+      "source_url": "https://github.com/kepano/defuddle",
+      "source_date_label_en": "Editorial selection, 12 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 12 грудня 2026",
+      "title_en": "Defuddle",
+      "title_uk": "Defuddle",
+      "what_happened_en": "JavaScript/TypeScript library extracting main webpage content as readable text or Markdown.",
+      "what_happened_uk": "Бібліотека JavaScript/TypeScript для вилучення основного вмісту вебсторінок у текст або Markdown.",
+      "why_it_matters_en": "Prepare news and public statements for indexing and analysis.",
+      "why_it_matters_uk": "Готувати новини й офіційні повідомлення для індексації та аналізу.",
+      "how_to_use_en": "Input: Webpage HTML. Output: Extracted text or Markdown.",
+      "how_to_use_uk": "Вхід: HTML вебсторінки. Вихід: Вилучений текст або Markdown.",
+      "limits_en": "Derived text is not the original; retain HTML, URL, capture date and archive separately.",
+      "limits_uk": "Похідний текст не є оригіналом; окремо зберігайте HTML, URL, дату отримання й архів.",
+      "tags": [
+        "tool-radar",
+        "defuddle"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Scrapy",
+      "source_url": "https://github.com/scrapy/scrapy",
+      "source_date_label_en": "Editorial selection, 12 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 12 грудня 2026",
+      "title_en": "Scrapy",
+      "title_uk": "Scrapy",
+      "what_happened_en": "Python framework for repeatable structured web data collection and processing, BSD-3-Clause.",
+      "what_happened_uk": "Фреймворк Python для відтворюваного збирання й обробки структурованих вебданих, BSD-3-Clause.",
+      "why_it_matters_en": "Collect public procurement records, news archives and institutional publications.",
+      "why_it_matters_uk": "Збирати відкриті дані закупівель, архіви новин та інституційні публікації.",
+      "how_to_use_en": "Input: Public URLs and extraction rules. Output: Structured records.",
+      "how_to_use_uk": "Вхід: Публічні URL та правила вилучення. Вихід: Структуровані записи.",
+      "limits_en": "Control request load and verify completeness; dynamic pages may require additional components.",
+      "limits_uk": "Контролюйте навантаження та повноту; динамічні сторінки можуть потребувати додаткових компонентів.",
+      "tags": [
+        "tool-radar",
+        "scrapy"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "ICE Flight Monitor",
+      "source_url": "https://www.humanrightsfirst.org/ice-flight-monitor",
+      "source_date_label_en": "Editorial selection, 12 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 12 грудня 2026",
+      "title_en": "ICE Flight Monitor",
+      "title_uk": "ICE Flight Monitor",
+      "what_happened_en": "Human Rights First initiative documenting US immigration enforcement flights through historical dashboards and monthly reports, with records dating to 2020.",
+      "what_happened_uk": "Проєкт Human Rights First, що документує авіаперевезення в межах імміграційної політики США через історичну статистику та щомісячні звіти з даними від 2020 року.",
+      "why_it_matters_en": "Study comparative methodology for documenting forced displacement using historical aggregate records.",
+      "why_it_matters_uk": "Вивчати методологію документування примусового переміщення на історичних агрегованих даних.",
+      "how_to_use_en": "Input: Historical reports and aggregate data. Output: Comparative historical analysis.",
+      "how_to_use_uk": "Вхід: Історичні звіти та агреговані дані. Вихід: Порівняльний історичний аналіз.",
+      "limits_en": "Flight records alone do not establish passenger identity, legal status or circumstances. Historical aggregate research only.",
+      "limits_uk": "Авіаційні записи самі не встановлюють особи пасажирів, правовий статус чи обставини. Лише історичний агрегований аналіз.",
+      "tags": [
+        "tool-radar",
+        "ice_flight_monitor"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Third Country Deportation Watch",
+      "source_url": "https://www.thirdcountrydeportationwatch.org/",
+      "source_date_label_en": "Editorial selection, 12 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 12 грудня 2026",
+      "title_en": "Third Country Deportation Watch",
+      "title_uk": "Third Country Deportation Watch",
+      "what_happened_en": "Refugees International and Human Rights First tracker of US third-country transfer agreements, funding, legal challenges and reported human rights consequences.",
+      "what_happened_uk": "Ресурс Refugees International та Human Rights First про домовленості США з третіми країнами щодо переміщення мігрантів, фінансування, судові процеси й повідомлення про порушення прав людини.",
+      "why_it_matters_en": "Study country-level documentation methods for displacement research.",
+      "why_it_matters_uk": "Вивчати методи документування переміщень на рівні держав.",
+      "how_to_use_en": "Input: Country-level agreements and reports. Output: Comparative documentary context.",
+      "how_to_use_uk": "Вхід: Міждержавні домовленості та звіти. Вихід: Порівняльний документальний контекст.",
+      "limits_en": "US-specific resource; do not transfer conclusions to Ukraine without separate evidence.",
+      "limits_uk": "Ресурс стосується США; не переносьте висновки на Україну без окремої доказової бази.",
+      "tags": [
+        "tool-radar",
+        "third_country_deportation_watch"
+      ]
+    }
+  ]
+}
