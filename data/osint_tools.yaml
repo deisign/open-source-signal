@@ -2343,7 +2343,8 @@
   tested_status: recommended
   public: true
   project_fit: Useful for keeping watch on public pages that lack feeds or structured update signals.
-  notes: Useful for monitoring pages that change without RSS; keep local archives/screenshots for evidentiary
+  notes: >-
+    Useful for monitoring pages that change without RSS; keep local archives/screenshots for evidentiary
     preservation. Journalist plan (approval required): 1000 monthly checks, 25 pages, minimum 15-minute interval. https://visualping.io/journalists
   use_cases_uk:
   - Моніторити зміни на сайтах
@@ -2354,7 +2355,8 @@
   - URL публічної вебсторінки, вибрана зона сторінки, частота моніторингу, налаштування сповіщень
   output_uk:
   - Сповіщення про зміни, visual diffs, історія змін сторінки
-  notes_uk: Корисний для моніторингу сторінок, які змінюються без RSS; зберігайте локальні архіви або
+  notes_uk: >-
+    Корисний для моніторингу сторінок, які змінюються без RSS; зберігайте локальні архіви або
     screenshots для доказової фіксації. Програма для журналістів за схваленням заявки: 1000 перевірок на місяць, 25 сторінок, мінімальний інтервал 15 хвилин.
   coverage_status: reviewed
   coverage_checked_at: '2026-12-12'
