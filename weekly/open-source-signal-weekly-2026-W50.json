@@ -1,0 +1,335 @@
+{
+  "issue_number": "W50",
+  "slug": "open-source-signal-weekly-2026-W50",
+  "output_name": "open-source-signal-weekly-2026-W50.html",
+  "date_iso": "2026-12-13",
+  "week_label_en": "7–13 December 2026",
+  "week_label_uk": "7–13 грудня 2026",
+  "title_en": "Open Source Signal Weekly",
+  "title_uk": "Тижневий сигнал відкритих джерел",
+  "subtitle_en": "Beyond the Signal",
+  "subtitle_uk": "За межами сигналу",
+  "dek_en": "From discovery to corroboration: what records can establish and where accountability requires more.",
+  "dek_uk": "Від виявлення до підтвердження: що встановлюють записи та яких доказів потребує підзвітність.",
+  "editorial_frame": {
+    "what_this_is": "Weekly editorial synthesis of issues 178–183, 2026-W50.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal of the Week / Сигнал тижня",
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🔎 Casefile / Розбір кейсу",
+    "🧭 Tradecraft / Методика",
+    "🛡️ Investigator OPSEC / Безпека дослідника",
+    "🧰 Toolbox / Інструментарій",
+    "⚠️ Risk Watch / Межі й ризики"
+  ],
+  "editorial_note_en": "This week connects three gaps: between a reported event and a verified record, between a record and an individual status, and between documented conduct and legal responsibility. The UN report illustrates corroboration; missing-person registers illustrate the importance of definitions; judicial reporting illustrates procedural distinctions. The tools are useful precisely when their outputs remain traceable to original sources.",
+  "editorial_note_uk": "Цього тижня поєднуємо три розриви: між повідомленням про подію та верифікованим записом, між записом та індивідуальним статусом, між задокументованими діями та юридичною відповідальністю. Доповідь ООН демонструє зіставлення доказів; реєстри зниклих — важливість визначень; судові матеріали — процесуальних розмежувань. Інструменти корисні саме тоді, коли їхні результати можна простежити до першоджерел.",
+  "items": [
+    {
+      "rubric_en": "Signal of the Week",
+      "rubric_uk": "Сигнал тижня",
+      "emoji": "📡",
+      "title_en": "Civilian harm: what verified counts measure",
+      "title_uk": "Цивільні втрати: що вимірюють верифіковані показники",
+      "what_happened_en": "OHCHR reported 2,087 civilian deaths and 12,390 injuries in government-controlled territory in June–November 2026, a combined increase of 76% year on year.",
+      "what_happened_uk": "ООН повідомила про 2 087 загиблих та 12 390 поранених цивільних на підконтрольній уряду території за червень–листопад 2026 року, на 76% більше сукупно, ніж роком раніше.",
+      "why_it_matters_en": "Verified records support civilian harm research.",
+      "why_it_matters_uk": "Верифіковані записи є основою дослідження цивільних втрат.",
+      "how_to_use_en": "Compare periods using the same geographic scope and verification criteria; retain the reporting cutoff.",
+      "how_to_use_uk": "Порівнюйте періоди з однаковим географічним охопленням і критеріями верифікації; фіксуйте часовий зріз.",
+      "limits_en": "Verified cases are not exhaustive.",
+      "limits_uk": "Верифіковані випадки не є вичерпним обліком.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "signal",
+      "source_line_en": "Source: https://ukraine.un.org/en/327337-ukraine-civilian-harm-highest-2022-new-un-human-rights-report-finds",
+      "source_line_uk": "Джерело: https://ukraine.un.org/en/327337-ukraine-civilian-harm-highest-2022-new-un-human-rights-report-finds"
+    },
+    {
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "emoji": "🇺🇦",
+      "title_en": "Returns and deportation registers",
+      "title_uk": "Повернення та реєстри депортації",
+      "what_happened_en": "According to Ukraine's ombudsman, 2,881 children had returned as of December 2, including 503 assisted by his institution; the Ministry of Justice had verified 20,775 cases of deportation or forced displacement.",
+      "what_happened_uk": "За словами омбудсмана, станом на 2 грудня повернуто 2 881 дитину, зокрема 503 за сприяння його інституції; Мін'юст верифікував 20 775 випадків депортації або примусового переміщення.",
+      "why_it_matters_en": "Return records and deportation registers serve different purposes.",
+      "why_it_matters_uk": "Облік повернень та реєстри депортації мають різні функції.",
+      "how_to_use_en": "Track verified deportations and confirmed returns separately; link diplomatic initiatives without counting them as outcomes.",
+      "how_to_use_uk": "Окремо обліковуйте верифіковані депортації та підтверджені повернення; не зараховуйте дипломатичні ініціативи як результати.",
+      "limits_en": "Administrative records are not comprehensive estimates of all deportations.",
+      "limits_uk": "Державний облік не є вичерпною оцінкою всіх депортацій.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "ukraine",
+      "source_line_en": "Source: https://www.ukrinform.net/rubric-society/4191432-ukraine-has-repatriated-2881-children-from-russia-and-occupied-territories.html",
+      "source_line_uk": "Джерело: https://www.ukrinform.net/rubric-society/4191432-ukraine-has-repatriated-2881-children-from-russia-and-occupied-territories.html"
+    },
+    {
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "emoji": "⚖️",
+      "title_en": "From detention testimony to indictment",
+      "title_uk": "Від свідчень про утримання до обвинувального акта",
+      "what_happened_en": "The SSU announced indictments against two detention officials following an investigation into alleged abuse of at least 11 Ukrainian prisoners of war between April 2022 and August 2025.",
+      "what_happened_uk": "СБУ повідомила про передання до суду обвинувальних актів щодо двох посадовців СІЗО після розслідування ймовірного жорстокого поводження щонайменше з 11 українськими військовополоненими у квітні 2022 — серпні 2025 року.",
+      "why_it_matters_en": "Detention records and testimony can support accountability.",
+      "why_it_matters_uk": "Облік місць утримання та свідчення сприяють встановленню відповідальності.",
+      "how_to_use_en": "Separate testimony, corroborating records and procedural status; protect witnesses.",
+      "how_to_use_uk": "Розрізняйте свідчення, підтверджувальні документи та процесуальний статус; захищайте свідків.",
+      "limits_en": "An indictment is not a conviction.",
+      "limits_uk": "Обвинувальний акт не є вироком.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "verification",
+      "source_line_en": "Source: https://ssu.gov.ua/en/novyny/za-materialamy-sbu-sudytymut-dvokh-tiuremnykiv-iz-smolenskoi-oblasti-yaki-katuvaly-ukrainskykh-polonenykh",
+      "source_line_uk": "Джерело: https://ssu.gov.ua/en/novyny/za-materialamy-sbu-sudytymut-dvokh-tiuremnykiv-iz-smolenskoi-oblasti-yaki-katuvaly-ukrainskykh-polonenykh"
+    },
+    {
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "emoji": "🕯️",
+      "title_en": "Missing persons: a changing register",
+      "title_uk": "Зниклі безвісти: динаміка реєстру",
+      "what_happened_en": "ICMP Director-General Kathryne Bomberger told a human rights conference that 124,000 people were officially considered missing in Ukraine, compared with 80,000 in February.",
+      "what_happened_uk": "Генеральна директорка ICMP Кетрін Бомбергер повідомила на правозахисній конференції, що в Україні офіційно вважаються зниклими безвісти 124 тисячі людей проти 80 тисяч у лютому.",
+      "why_it_matters_en": "The reported increase highlights the scale of documentation and judicial investigation required.",
+      "why_it_matters_uk": "Озвучене зростання показує масштаб потреби в документуванні та судовому розслідуванні.",
+      "how_to_use_en": "Record the date, reporting institution and definition of each figure; do not infer individual outcomes from aggregate changes.",
+      "how_to_use_uk": "Фіксуйте дату, установу та визначення кожного показника; не виводьте індивідуальні долі з агрегованих змін.",
+      "limits_en": "The figures are attributed to a conference statement reported by Ukrinform, not a direct registry extract. Growth is not a count of new disappearances or deaths.",
+      "limits_uk": "Цифри наведено за повідомленням Укрінформ про виступ, а не за витягом із реєстру. Зростання не дорівнює кількості нових зникнень чи загиблих.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "captivity",
+      "source_line_en": "Source: https://www.pravda.com.ua/eng/news/2026/12/10/8067106/",
+      "source_line_uk": "Джерело: https://www.pravda.com.ua/eng/news/2026/12/10/8067106/"
+    },
+    {
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "emoji": "🕯️",
+      "title_en": "When evidence of captivity is not official confirmation",
+      "title_uk": "Коли ознаки полону не є офіційним підтвердженням",
+      "what_happened_en": "Paragraph 60 of the UN report describes more than 100 cases involving families of service personnel missing since 2022 or 2023. Open sources and testimony from released personnel indicated that many might be in Russian captivity, while families had not received information.",
+      "what_happened_uk": "У пункті 60 доповіді ООН описано понад 100 випадків родин військовослужбовців, зниклих у 2022–2023 роках. Відкриті джерела та свідчення звільнених вказували на можливий полон багатьох із них, однак родини не отримали інформації.",
+      "why_it_matters_en": "Open sources can reveal gaps in official notification.",
+      "why_it_matters_uk": "Відкриті джерела допомагають виявляти прогалини в офіційному інформуванні.",
+      "how_to_use_en": "Keep possible captivity, official confirmation and current whereabouts as separate statuses.",
+      "how_to_use_uk": "Розділяйте ймовірний полон, офіційне підтвердження та актуальне місце перебування.",
+      "limits_en": "Indirect evidence does not establish current whereabouts or condition.",
+      "limits_uk": "Непрямі докази не встановлюють актуального місця перебування чи стану.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "captivity",
+      "source_line_en": "Source: https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=16",
+      "source_line_uk": "Джерело: https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=16"
+    },
+    {
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "emoji": "🔎",
+      "title_en": "Accountability has a procedural timeline",
+      "title_uk": "Підзвітність має процесуальну хронологію",
+      "what_happened_en": "OCCRP reported the first conviction in the Energoatom case following a plea agreement with a former executive. The decision was approved in October and took effect in November.",
+      "what_happened_uk": "OCCRP повідомив про перший вирок у справі «Енергоатома» після угоди з колишнім керівником. Рішення затверджено в жовтні, воно набрало сили в листопаді.",
+      "why_it_matters_en": "Disclosure dates differ from procedural dates.",
+      "why_it_matters_uk": "Дата оприлюднення відрізняється від процесуальної дати.",
+      "how_to_use_en": "Record judgment, entry into force and publication as separate dates.",
+      "how_to_use_uk": "Фіксуйте дату рішення, набрання чинності та оприлюднення окремо.",
+      "limits_en": "One conviction does not establish others’ guilt.",
+      "limits_uk": "Один вирок не встановлює вини інших.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "method",
+      "source_line_en": "Source: https://www.occrp.org/en/news/ukraine-reveals-first-conviction-in-major-energy-graft-case",
+      "source_line_uk": "Джерело: https://www.occrp.org/en/news/ukraine-reveals-first-conviction-in-major-energy-graft-case"
+    },
+    {
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "emoji": "🧭",
+      "title_en": "Corroboration beyond open sources",
+      "title_uk": "Підтвердження поза відкритими джерелами",
+      "what_happened_en": "The report describes 1,904 interviews alongside field visits, detention monitoring, court records and open sources.",
+      "what_happened_uk": "Доповідь описує 1 904 інтерв’ю, польові візити, моніторинг місць несвободи, судові документи та відкриті джерела.",
+      "why_it_matters_en": "Open sources complement other evidence.",
+      "why_it_matters_uk": "Відкриті джерела доповнюють інші докази.",
+      "how_to_use_en": "Use the UN methodology as a model for separating interviews, documents, observations and open-source material.",
+      "how_to_use_uk": "Використовуйте методику ООН як приклад розмежування інтерв’ю, документів, спостережень та відкритих джерел.",
+      "limits_en": "Access to Russia and occupied territory was restricted.",
+      "limits_uk": "Доступ до РФ та окупованих територій був обмежений.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "method",
+      "source_line_en": "Source: https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=6",
+      "source_line_uk": "Джерело: https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=6"
+    },
+    {
+      "rubric_en": "Investigator OPSEC",
+      "rubric_uk": "Безпека дослідника",
+      "emoji": "🛡️",
+      "title_en": "Source protection is part of evidence management",
+      "title_uk": "Захист джерел як частина роботи з доказами",
+      "what_happened_en": "ICIJ reported that a US federal court closed its inquiry into the identity of a confidential source after the newsroom provided assurances about protecting victims' identities.",
+      "what_happened_uk": "ICIJ повідомив, що федеральний суд США припинив розгляд питання про розкриття конфіденційного джерела після запевнень редакції щодо захисту осіб потерпілих.",
+      "why_it_matters_en": "Evidence preservation, source confidentiality and victim privacy are interconnected.",
+      "why_it_matters_uk": "Збереження доказів, конфіденційність джерел та приватність потерпілих взаємопов'язані.",
+      "how_to_use_en": "Separate sensitive source identities from publishable evidence; establish access controls and editorial safety procedures.",
+      "how_to_use_uk": "Відокремлюйте чутливі дані джерел від матеріалів для публікації; визначайте правила доступу та редакційної безпеки.",
+      "limits_en": "The ruling is case-specific and does not guarantee source protection in every jurisdiction.",
+      "limits_uk": "Рішення стосується конкретної справи й не гарантує захисту джерел в усіх юрисдикціях.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "risk",
+      "source_line_en": "Source: https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+      "source_line_uk": "Джерело: https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/"
+    },
+    {
+      "rubric_en": "Toolbox",
+      "rubric_uk": "Інструментарій",
+      "emoji": "🧰",
+      "title_en": "Four components, four different outputs",
+      "title_uk": "Чотири компоненти — чотири різні результати",
+      "what_happened_en": "Tool Radar #183 presents Dynamic World for land-cover classification, Visualping for change alerts, Defuddle for text extraction and Scrapy for structured collection.",
+      "what_happened_uk": "Tool Radar №183 представляє Dynamic World для класифікації земного покриву, Visualping для сповіщень про зміни, Defuddle для вилучення тексту та Scrapy для структурованого збирання.",
+      "why_it_matters_en": "A change alert, extracted text and classification are distinct research outputs, not interchangeable evidence.",
+      "why_it_matters_uk": "Сповіщення про зміни, вилучений текст і класифікація — різні дослідницькі результати, а не взаємозамінні докази.",
+      "how_to_use_en": "Preserve original captures and metadata before extraction; validate classifications against imagery and structured records against sources.",
+      "how_to_use_uk": "Зберігайте оригінальні копії та метадані до вилучення; звіряйте класифікацію зі знімками, а структуровані записи — з джерелами.",
+      "limits_en": "Conceptual workflow; no integrated hands-on test.",
+      "limits_uk": "Концептуальний процес; інтегроване практичне тестування не проводилося.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "tools",
+      "source_line_en": "Source: https://osintsignal.org/issues/open-source-signal-2026-12-12.html",
+      "source_line_uk": "Джерело: https://osintsignal.org/issues/open-source-signal-2026-12-12.html"
+    },
+    {
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "emoji": "⚠️",
+      "title_en": "Investigating military AI accountability",
+      "title_uk": "Розслідування відповідальності за військовий ШІ",
+      "what_happened_en": "AOAV’s guide reviews investigations of military AI suppliers, procurement, cloud infrastructure and evaluation, using a layered framework drawn from SIPRI.",
+      "what_happened_uk": "Огляд AOAV систематизує розслідування постачальників військового ШІ, закупівель, хмарної інфраструктури та оцінювання систем, спираючись на багаторівневу модель SIPRI.",
+      "why_it_matters_en": "Accountability extends across infrastructure, software and institutional decisions.",
+      "why_it_matters_uk": "Відповідальність охоплює інфраструктуру, програмне забезпечення та інституційні рішення.",
+      "how_to_use_en": "Distinguish procurement, deployment and evidence of use in a specific incident.",
+      "how_to_use_uk": "Розрізняйте закупівлю, розгортання та докази застосування в конкретному інциденті.",
+      "limits_en": "Acquisition does not establish use in a particular incident.",
+      "limits_uk": "Придбання технології не доводить її використання в конкретному інциденті.",
+      "tags": [
+        "weekly",
+        "2026-W50"
+      ],
+      "rubric_key": "risk",
+      "source_line_en": "Source: https://aoav.org.uk/2026/ai-in-warfare-investigations-reporters/",
+      "source_line_uk": "Джерело: https://aoav.org.uk/2026/ai-in-warfare-investigations-reporters/"
+    }
+  ],
+  "reading_list": [
+    {
+      "title": "Civilian harm: what verified counts measure",
+      "href": "https://ukraine.un.org/en/327337-ukraine-civilian-harm-highest-2022-new-un-human-rights-report-finds",
+      "note": "Signal of the Week"
+    },
+    {
+      "title": "Returns and deportation registers",
+      "href": "https://www.ukrinform.net/rubric-society/4191432-ukraine-has-repatriated-2881-children-from-russia-and-occupied-territories.html",
+      "note": "Ukraine Lens"
+    },
+    {
+      "title": "From detention testimony to indictment",
+      "href": "https://ssu.gov.ua/en/novyny/za-materialamy-sbu-sudytymut-dvokh-tiuremnykiv-iz-smolenskoi-oblasti-yaki-katuvaly-ukrainskykh-polonenykh",
+      "note": "War Crimes Verification"
+    },
+    {
+      "title": "Missing persons: a changing register",
+      "href": "https://www.pravda.com.ua/eng/news/2026/12/10/8067106/",
+      "note": "Losses, Captivity & Missing"
+    },
+    {
+      "title": "When evidence of captivity is not official confirmation",
+      "href": "https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=16",
+      "note": "Losses, Captivity & Missing"
+    },
+    {
+      "title": "Accountability has a procedural timeline",
+      "href": "https://www.occrp.org/en/news/ukraine-reveals-first-conviction-in-major-energy-graft-case",
+      "note": "Casefile"
+    },
+    {
+      "title": "Corroboration beyond open sources",
+      "href": "https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf#page=6",
+      "note": "Tradecraft"
+    },
+    {
+      "title": "Source protection is part of evidence management",
+      "href": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+      "note": "Investigator OPSEC"
+    },
+    {
+      "title": "Four components, four different outputs",
+      "href": "https://osintsignal.org/issues/open-source-signal-2026-12-12.html",
+      "note": "Toolbox"
+    },
+    {
+      "title": "Investigating military AI accountability",
+      "href": "https://aoav.org.uk/2026/ai-in-warfare-investigations-reporters/",
+      "note": "Risk Watch"
+    },
+    {
+      "title": "GIJN resource guides",
+      "href": "https://gijn.org/stories/026-editors-picks-best-resource-center-guides-tipsheets/",
+      "note": "Tradecraft"
+    },
+    {
+      "title": "ICE Flight Monitor",
+      "href": "https://www.humanrightsfirst.org/ice-flight-monitor",
+      "note": "Historical aggregate research"
+    },
+    {
+      "title": "Third Country Deportation Watch",
+      "href": "https://www.thirdcountrydeportationwatch.org/",
+      "note": "Comparative documentation"
+    }
+  ],
+  "compact_sections": [
+    {
+      "rubric_key": "method",
+      "emoji": "🧭",
+      "title": "From observation to evidence / Від спостереження до доказів",
+      "short_title": "Evidence checklist",
+      "points": [
+        "Original source / Першоджерело",
+        "Capture date / Дата фіксації",
+        "Independent corroboration / Незалежне підтвердження",
+        "Uncertainty / Невизначеність",
+        "Procedural status / Процесуальний статус"
+      ]
+    }
+  ]
+}
