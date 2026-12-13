@@ -18,17 +18,17 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          p=Path("weekly/open-source-signal-weekly-2026-W48.json")
+          p=Path("weekly/open-source-signal-weekly-2026-W50.json")
           j=json.loads(p.read_text(encoding="utf-8"))
           url="https://osintsignal.org/weekly/"+j["output_name"]
-          lines=["📡 <b>ТИЖНЕВИЙ СИГНАЛ — W48</b>",
-                 "23–29 листопада 2026", "",
-                 "<b>Коли цифри стають доказами</b>", ""]
+          lines=["📡 <b>ТИЖНЕВИЙ СИГНАЛ — W50</b>",
+                 "7–13 грудня 2026", "",
+                 "<b>За межами сигналу</b>", ""]
           for item in j["items"]:
               lines.append(item["emoji"]+" <b>"+item["rubric_uk"]+"</b>")
               lines.append(item["title_uk"])
               lines.append("")
-          lines.extend(["Головне цього тижня: витік Росстату, репатріація та ідентифікація, реєстр зниклих безвісти, стандарти розслідувань і докази ОЗХЗ. Окремо — методика, ризики та Tool Radar.","","Повний двомовний журнал: "+url])
+          lines.extend(["Головне цього тижня: доповідь ООН, повернення дітей, зниклі безвісти та непідтверджений полон. Окремо — захист джерел, військовий ШІ та Tool Radar.","","Повний двомовний журнал: "+url])
           text="\n".join(lines)
           assert len(text)<3900,len(text)
           Path("weekly-telegram.txt").write_text(text,encoding="utf-8")
