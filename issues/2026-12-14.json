@@ -1,0 +1,202 @@
+{
+  "issue_number": "184",
+  "date_iso": "2026-12-14",
+  "date_label_en": "14 December 2026",
+  "date_label_uk": "14 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Tracing Responsibility",
+  "subtitle_uk": "Відстежуючи відповідальність",
+  "dek_en": "From prisoner returns to AI infrastructure: tracing claims, records and institutional responsibility.",
+  "dek_uk": "Від повернення полонених до інфраструктури ШІ: відстеження тверджень, записів та інституційної відповідальності.",
+  "editorial_frame": {
+    "what_this_is": "Daily editorial digest for 14 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal One / Головний сигнал",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "🛡️ Risk Watch / Межі й ризики",
+    "💰 Infrastructure Signals / Інфраструктурні сигнали",
+    "🧭 Tradecraft / Методика",
+    "🔎 Casefile / Розбір кейсу"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Seven source articles rechecked. AP date corrected to December 12, announcement December 11. RFE/RL clarification added to civilian detention item. Brain and full historical dedup unavailable. Local tests not run."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "📡",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "title_en": "Prisoner exchange: agreement versus implementation",
+      "title_uk": "Обмін полоненими: домовленість та реалізація",
+      "source_name": "Associated Press",
+      "source_url": "https://www.local10.com/news/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+      "source_date_label_en": "12 December",
+      "source_date_label_uk": "12 грудня",
+      "what_happened_en": "Trump announced arrangements for an exchange of 1,702 prisoners from each side on December 11; Zelenskyy confirmed the agreement.",
+      "what_happened_uk": "11 грудня Трамп оголосив про домовленість щодо обміну по 1 702 полонених з кожного боку; Зеленський підтвердив домовленість.",
+      "why_it_matters_en": "Announcements and completed returns are different records.",
+      "why_it_matters_uk": "Анонси та фактичні повернення є різними записами.",
+      "how_to_use_en": "Track official confirmations and completed returns separately.",
+      "how_to_use_uk": "Окремо фіксуйте офіційні підтвердження та фактичні повернення.",
+      "limits_en": "The announced total of 3,404 is not a confirmed completed exchange.",
+      "limits_uk": "Оголошені 3 404 особи не є підтвердженим результатом обміну.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🕯️",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "title_en": "Civilian detention: reconciling reported figures",
+      "title_uk": "Цивільні в неволі: зіставлення показників",
+      "source_name": "ZMINA / Radio Free Europe",
+      "source_url": "https://zmina.info/en/news-en/over-2000-ukrainian-civilians-held-in-russian-prisons-ombudsman-says/",
+      "source_date_label_en": "13 December",
+      "source_date_label_uk": "13 грудня",
+      "what_happened_en": "ZMINA reported the ombudsman's statement about more than 2,000 civilians facing criminal proceedings. Radio Free Europe reported a subsequent press-service clarification of 1,948 on December 10.",
+      "what_happened_uk": "ZMINA повідомила про заяву омбудсмана щодо понад 2 000 цивільних, стосовно яких відкрито кримінальні провадження. Радіо Свобода 10 грудня повідомило про подальше уточнення пресслужби — 1 948 осіб.",
+      "why_it_matters_en": "Repeated detention and revised figures complicate counting.",
+      "why_it_matters_uk": "Повторне утримання та уточнення показників ускладнюють облік.",
+      "how_to_use_en": "Preserve dated versions and distinguish proceedings from people.",
+      "how_to_use_uk": "Зберігайте датовані версії та розрізняйте провадження й людей.",
+      "limits_en": "The scope of the two figures is not independently reconciled. See https://docs.rferl.org/uk-ua/2026/12/10/pdf/33917144/16c163d363d84cf6bd0b565cd0685a43.pdf#page=1",
+      "limits_uk": "Охоплення двох показників незалежно не зіставлено. Див. https://docs.rferl.org/uk-ua/2026/12/10/pdf/33917144/16c163d363d84cf6bd0b565cd0685a43.pdf#page=1",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Nine young people rescued from occupation",
+      "title_uk": "Дев’ять дітей та підлітків врятовано з окупації",
+      "source_name": "Bring Kids Back UA",
+      "source_url": "https://new.bringkidsback.org.ua/en/news/9-children-and-teenagers-were-rescued-from-occupation-last-vn4jekr",
+      "source_date_label_en": "11 December",
+      "source_date_label_uk": "11 грудня",
+      "what_happened_en": "Bring Kids Back UA reported nine rescues by Save Ukraine during the preceding week, describing pressure involving military registration and threats of family separation.",
+      "what_happened_uk": "Bring Kids Back UA повідомила про порятунок дев’ятьох дітей та підлітків командою Save Ukraine протягом попереднього тижня, описавши примус до військового обліку та погрози розлучення з родинами.",
+      "why_it_matters_en": "Accounts help document coercion under occupation.",
+      "why_it_matters_uk": "Свідчення допомагають документувати примус в окупації.",
+      "how_to_use_en": "Record patterns without exposing children's identities.",
+      "how_to_use_uk": "Фіксуйте закономірності без розкриття особистих даних дітей.",
+      "limits_en": "The report describes selected cases, not a population-wide estimate.",
+      "limits_uk": "Повідомлення описує окремі випадки, а не оцінку всього населення.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🛡️",
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "title_en": "Predator: new court testimony",
+      "title_uk": "Predator: нові свідчення в суді",
+      "source_name": "OCCRP / Inside Story",
+      "source_url": "https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software",
+      "source_date_label_en": "11 December",
+      "source_date_label_uk": "11 грудня",
+      "what_happened_en": "Intellexa founder Tal Dilian told an appeals court that Greek intelligence bought and operated Predator. A 2024 Supreme Court ruling had cleared the agency and officials of criminal involvement.",
+      "what_happened_uk": "Засновник Intellexa Таль Діліан заявив апеляційному суду, що грецька розвідка придбала й експлуатувала Predator. У 2024 році Верховний суд не встановив кримінальної причетності служби та посадовців.",
+      "why_it_matters_en": "Court testimony and forensic findings have distinct evidentiary roles.",
+      "why_it_matters_uk": "Судові свідчення та криміналістичні висновки мають різну доказову роль.",
+      "how_to_use_en": "Compare court records, corporate disclosures and published forensic findings.",
+      "how_to_use_uk": "Зіставляйте судові матеріали, корпоративні документи та оприлюднені криміналістичні висновки.",
+      "limits_en": "New testimony is not a final judgment.",
+      "limits_uk": "Нові свідчення не є остаточним судовим рішенням.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "💰",
+      "rubric_en": "Infrastructure Signals",
+      "rubric_uk": "Інфраструктурні сигнали",
+      "title_en": "FinCEN reporting disruption",
+      "title_uk": "Перебої у звітності FinCEN",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/cybersecurity-incident-continues-to-hamper-key-us-treasury-reporting-portal",
+      "source_date_label_en": "11 December",
+      "source_date_label_uk": "11 грудня",
+      "what_happened_en": "OCCRP reported ongoing disruption to financial reporting systems after unauthorized access. FinCEN expected restoration of its secure direct transfer service by December 14.",
+      "what_happened_uk": "OCCRP повідомив про тривалі перебої у системах фінансової звітності після несанкціонованого доступу. FinCEN очікувала відновлення захищеного сервісу передавання даних до 14 грудня.",
+      "why_it_matters_en": "System outages can affect the completeness and timeliness of records.",
+      "why_it_matters_uk": "Збої систем можуть впливати на повноту та своєчасність записів.",
+      "how_to_use_en": "Document availability and reporting delays when evaluating datasets.",
+      "how_to_use_uk": "Фіксуйте доступність і затримки звітності під час оцінювання наборів даних.",
+      "limits_en": "Restoration was a target, not confirmed here; restricted financial reports are not public OSINT datasets.",
+      "limits_uk": "Відновлення було заплановане, але тут не підтверджене; закрита фінансова звітність не є відкритим набором OSINT.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Investigating the physical infrastructure of AI",
+      "title_uk": "Розслідування фізичної інфраструктури ШІ",
+      "source_name": "GIJN",
+      "source_url": "https://gijn.org/stories/investigate-the-data-center-rush-global-south/",
+      "source_date_label_en": "11 December",
+      "source_date_label_uk": "11 грудня",
+      "what_happened_en": "GIJN interviewed Brazilian journalist Laís Martins about identifying data-center projects and corporate intermediaries using electricity connection requests and other reporting sources.",
+      "what_happened_uk": "GIJN опублікувала інтерв’ю з бразильською журналісткою Лаїс Мартінс про виявлення проєктів дата-центрів та корпоративних посередників за заявками на підключення до електромереж та іншими джерелами.",
+      "why_it_matters_en": "Digital services have a physical and administrative footprint.",
+      "why_it_matters_uk": "Цифрові послуги залишають фізичний та адміністративний слід.",
+      "how_to_use_en": "Compare environmental permits, grid applications, corporate records and community interviews.",
+      "how_to_use_uk": "Зіставляйте екологічні дозволи, заявки до електромереж, корпоративні записи та інтерв’ю з громадами.",
+      "limits_en": "A proposed project or connection request does not prove operational capacity.",
+      "limits_uk": "Запланований проєкт або заявка на підключення не доводять фактичної потужності.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🔎",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "Georgia changes surrogacy law",
+      "title_uk": "Грузія змінює законодавство щодо сурогатного материнства",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/georgia-bans-surrogacy-in-fast-tracked-vote-catching-clinics-off-guard",
+      "source_date_label_en": "11 December",
+      "source_date_label_uk": "11 грудня",
+      "what_happened_en": "Georgia's parliament approved a ban on surrogacy on December 10. Lawmakers cited exploitation and trafficking concerns; clinic representatives criticized the rushed process.",
+      "what_happened_uk": "10 грудня парламент Грузії ухвалив заборону сурогатного материнства. Законодавці посилалися на ризики експлуатації й торгівлі людьми; представники клінік критикували поспішність процедури.",
+      "why_it_matters_en": "Regulatory changes can reshape cross-border commercial networks.",
+      "why_it_matters_uk": "Регуляторні зміни можуть змінювати транскордонні комерційні мережі.",
+      "how_to_use_en": "Track legislation, licensing and corporate intermediaries using public records.",
+      "how_to_use_uk": "Відстежуйте законодавство, ліцензування та корпоративних посередників за відкритими документами.",
+      "limits_en": "The legislative rationale does not establish wrongdoing by individual clinics.",
+      "limits_uk": "Мотиви законодавців не доводять порушень з боку окремих клінік.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    }
+  ]
+}
