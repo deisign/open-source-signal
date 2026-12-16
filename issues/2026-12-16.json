@@ -1,0 +1,202 @@
+{
+  "issue_number": "186",
+  "date_iso": "2026-12-16",
+  "date_label_en": "16 December 2026",
+  "date_label_uk": "16 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "The Recruitment Machine",
+  "subtitle_uk": "Машина вербування",
+  "dek_en": "Artificial intelligence, digital infrastructure and transnational exploitation.",
+  "dek_uk": "Штучний інтелект, цифрова інфраструктура та транснаціональна експлуатація.",
+  "editorial_frame": {
+    "what_this_is": "Morning daily digest for 16 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal One / Головний сигнал",
+    "🔎 Casefile / Розбір кейсу",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "🧭 Tradecraft / Методика",
+    "🛡️ Risk Watch / Межі й ризики",
+    "⚖️ Accountability / Відповідальність"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "NYT and INPACT full PDFs reviewed. Brain and full archive dedup not checked. Local tests not run. Second exchange stage pending at editorial cutoff."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "📡",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "title_en": "AI-enabled deceptive recruitment",
+      "title_uk": "ШІ як інфраструктура оманливого вербування",
+      "source_name": "The New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "Anthropic, OpenAI and Meta disclosed a deceptive recruitment campaign. NYT reports that operators claimed 70 arrivals from 70,000 tracked outreaches. Skala denies recruitment allegations.",
+      "what_happened_uk": "Anthropic, OpenAI та Meta розкрили кампанію оманливого вербування. За NYT, оператори заявили про 70 прибуттів до РФ на 70 тисяч відстежених звернень. Skala заперечує звинувачення.",
+      "why_it_matters_en": "Separate operator claims from verified outcomes.",
+      "why_it_matters_uk": "Відокремлюйте заяви операторів від підтверджених результатів.",
+      "how_to_use_en": "Separate operator claims from verified outcomes.",
+      "how_to_use_uk": "Відокремлюйте заяви операторів від підтверджених результатів.",
+      "limits_en": "Direct Kremlin financing or direction was not established.",
+      "limits_uk": "Безпосереднє фінансування чи керівництво Кремля не встановлено.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🔎",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "OneClickVisa: surveillance infrastructure",
+      "title_uk": "OneClickVisa: інфраструктура спостереження",
+      "source_name": "INPACT / All Eyes on Wagner",
+      "source_url": "https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "INPACT links OneClickVisa and ReloCare to Skala Technologies and documents covert surveillance capabilities, related websites and corporate records. Financial records show payments from Tatarstan DOSAAF to Ramsar of about 9.35 million rubles monthly.",
+      "what_happened_uk": "INPACT пов’язує OneClickVisa та ReloCare зі Skala Technologies і документує функції прихованого спостереження, пов’язані сайти та корпоративні записи. Фінансові документи показують виплати татарстанського ДОСААФ компанії Ramsar близько 9,35 млн рублів щомісяця.",
+      "why_it_matters_en": "Combine domain history, forensic findings and corporate records; protect victims.",
+      "why_it_matters_uk": "Поєднуйте історію доменів, криміналістичні висновки та корпоративні записи; захищайте постраждалих.",
+      "how_to_use_en": "Combine domain history, forensic findings and corporate records; protect victims.",
+      "how_to_use_uk": "Поєднуйте історію доменів, криміналістичні висновки та корпоративні записи; захищайте постраждалих.",
+      "limits_en": "No direct payment chain to Skala established. An Indonesian company representative alleges impersonation; the number of affected devices is unknown.",
+      "limits_uk": "Прямий ланцюг платежів до Skala не встановлено. Представниця індонезійської компанії заявила про можливе використання її реквізитів; кількість уражених пристроїв невідома.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🕯️",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "title_en": "Recruitment figures are not enlistment figures",
+      "title_uk": "Показники вербування не дорівнюють кількості контрактів",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "The investigation distinguishes contacts, travel documentation and observed arrivals. These are different evidentiary categories.",
+      "what_happened_uk": "Розслідування розрізняє контакти, оформлення документів та зафіксовані прибуття. Це різні доказові категорії.",
+      "why_it_matters_en": "Maintain separate counts for each verified status.",
+      "why_it_matters_uk": "Ведіть окремий облік кожного підтвердженого статусу.",
+      "how_to_use_en": "Maintain separate counts for each verified status.",
+      "how_to_use_uk": "Ведіть окремий облік кожного підтвердженого статусу.",
+      "limits_en": "Platform observations do not measure the entire recruitment market.",
+      "limits_uk": "Спостереження платформи не охоплюють увесь ринок вербування.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Second exchange stage expected",
+      "title_uk": "Очікується другий етап обміну",
+      "source_name": "President of Ukraine",
+      "source_url": "https://www.president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "The president announced an expected second stage on December 16 after 500 returns on December 15.",
+      "what_happened_uk": "Президент повідомив про очікування другого етапу 16 грудня після повернення 500 людей 15 грудня.",
+      "why_it_matters_en": "Record the morning cutoff and await confirmed outcomes.",
+      "why_it_matters_uk": "Фіксуйте ранковий часовий зріз та очікуйте підтверджених результатів.",
+      "how_to_use_en": "Record the morning cutoff and await confirmed outcomes.",
+      "how_to_use_uk": "Фіксуйте ранковий часовий зріз та очікуйте підтверджених результатів.",
+      "limits_en": "No second-stage total confirmed in this morning edition.",
+      "limits_uk": "У цьому ранковому випуску підсумок другого етапу не підтверджено.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Cross-platform attribution",
+      "title_uk": "Міжплатформна атрибуція",
+      "source_name": "OpenAI",
+      "source_url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "The coordinated disclosure combines observations from multiple technology platforms.",
+      "what_happened_uk": "Скоординоване розкриття поєднує спостереження кількох технологічних платформ.",
+      "why_it_matters_en": "Distinguish public evidence from internal telemetry.",
+      "why_it_matters_uk": "Розрізняйте відкриті докази та внутрішню телеметрію.",
+      "how_to_use_en": "Distinguish public evidence from internal telemetry.",
+      "how_to_use_uk": "Розрізняйте відкриті докази та внутрішню телеметрію.",
+      "limits_en": "Independent researchers cannot automatically reproduce private platform observations.",
+      "limits_uk": "Незалежні дослідники не можуть автоматично відтворити спостереження на основі закритих даних.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🛡️",
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "title_en": "Responding to disinformation attacks",
+      "title_uk": "Протидія дезінформаційним атакам",
+      "source_name": "GIJN",
+      "source_url": "https://gijn.org/stories/lessons-learned-how-survive-disinformation-attacks/",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "Vic Chiang reports lessons shared by journalists and nonprofit leaders at the 2026 International Anti-Corruption Conference.",
+      "what_happened_uk": "Вік Чіанг описує досвід журналістів і керівників громадських організацій, представлений на International Anti-Corruption Conference 2026.",
+      "why_it_matters_en": "Prepare organizational response and evidence preservation procedures.",
+      "why_it_matters_uk": "Готуйте процедури реагування організації та збереження доказів.",
+      "how_to_use_en": "Prepare organizational response and evidence preservation procedures.",
+      "how_to_use_uk": "Готуйте процедури реагування організації та збереження доказів.",
+      "limits_en": "Conference experience is not a universal effectiveness test.",
+      "limits_uk": "Досвід конференції не є універсальним тестом ефективності.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "⚖️",
+      "rubric_en": "Accountability",
+      "rubric_uk": "Відповідальність",
+      "title_en": "Encrypted communications in criminal investigations",
+      "title_uk": "Зашифровані комунікації у кримінальних розслідуваннях",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/bosnian-police-arrest-eight-in-drug-arms-smuggling-raids-tied-to-sky-and-anom",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "Bosnian police arrested eight suspects in a case drawing on Sky and Anom evidence obtained through European partner institutions.",
+      "what_happened_uk": "Поліція Боснії затримала вісьмох підозрюваних у справі, що спирається на матеріали Sky та Anom, отримані через європейські партнерські установи.",
+      "why_it_matters_en": "Distinguish police evidence from public OSINT.",
+      "why_it_matters_uk": "Розрізняйте матеріали правоохоронців та відкриті джерела.",
+      "how_to_use_en": "Distinguish police evidence from public OSINT.",
+      "how_to_use_uk": "Розрізняйте матеріали правоохоронців та відкриті джерела.",
+      "limits_en": "Arrests do not establish guilt.",
+      "limits_uk": "Затримання не встановлюють вини.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    }
+  ]
+}
