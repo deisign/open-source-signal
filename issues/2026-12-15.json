@@ -1,0 +1,177 @@
+{
+  "issue_number": "185",
+  "date_iso": "2026-12-15",
+  "date_label_en": "15 December 2026",
+  "date_label_uk": "15 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Across Borders",
+  "subtitle_uk": "Через кордони",
+  "dek_en": "Humanitarian operations, transnational networks and documentary evidence.",
+  "dek_uk": "Гуманітарні операції, транснаціональні мережі та документальні докази.",
+  "editorial_frame": {
+    "what_this_is": "Retrospective daily digest for 15 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal One / Головний сигнал",
+    "🕯️ Ukraine Lens / Українська оптика",
+    "🌍 Casefile / Розбір кейсу",
+    "💰 Infrastructure Signals / Інфраструктурні сигнали",
+    "🧭 Tradecraft / Методика",
+    "⚖️ Accountability / Відповідальність"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Retrospective publication on December 16. Brain and full archive dedup not checked. Local tests not run."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "📡",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "title_en": "500 people return to Ukraine",
+      "title_uk": "500 людей повернулися в Україну",
+      "source_name": "President of Ukraine",
+      "source_url": "https://www.president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "The president confirmed the first stage returned 500 people.",
+      "what_happened_uk": "Президент підтвердив повернення 500 людей на першому етапі.",
+      "why_it_matters_en": "Separate completed returns from announced totals.",
+      "why_it_matters_uk": "Відокремлюйте фактичні повернення від оголошених показників.",
+      "how_to_use_en": "Separate completed returns from announced totals.",
+      "how_to_use_uk": "Відокремлюйте фактичні повернення від оголошених показників.",
+      "limits_en": "Source-attributed reporting; not independent verification.",
+      "limits_uk": "Дані за джерелом; не незалежна верифікація.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🕯️",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Belarus hosts exchange",
+      "title_uk": "Білорусь приймає обмін",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "Reuters reported a first-stage exchange of 500 prisoners on each side in Belarus.",
+      "what_happened_uk": "Reuters повідомив про обмін по 500 полонених з кожного боку в Білорусі.",
+      "why_it_matters_en": "Compare dated statements and original visual evidence.",
+      "why_it_matters_uk": "Зіставляйте датовані заяви та оригінальні візуальні докази.",
+      "how_to_use_en": "Compare dated statements and original visual evidence.",
+      "how_to_use_uk": "Зіставляйте датовані заяви та оригінальні візуальні докази.",
+      "limits_en": "Source-attributed reporting; not independent verification.",
+      "limits_uk": "Дані за джерелом; не незалежна верифікація.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🌍",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "Colombia to Sudan: recruitment networks",
+      "title_uk": "Від Колумбії до Судану: мережі вербування",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/es/investigacion/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "OCCRP and Cuestión Pública investigated Colombian mercenary recruitment using documents and testimony.",
+      "what_happened_uk": "OCCRP та Cuestión Pública дослідили вербування колумбійських найманців за документами та свідченнями.",
+      "why_it_matters_en": "Compare records across jurisdictions.",
+      "why_it_matters_uk": "Зіставляйте документи різних юрисдикцій.",
+      "how_to_use_en": "Compare records across jurisdictions.",
+      "how_to_use_uk": "Зіставляйте документи різних юрисдикцій.",
+      "limits_en": "Source-attributed reporting; not independent verification.",
+      "limits_uk": "Дані за джерелом; не незалежна верифікація.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "💰",
+      "rubric_en": "Infrastructure Signals",
+      "rubric_uk": "Інфраструктурні сигнали",
+      "title_en": "EU ownership register access",
+      "title_uk": "Доступ до реєстрів власності ЄС",
+      "source_name": "ICIJ",
+      "source_url": "https://www.icij.org/news/2026/12/eu-states-are-shirking-requirements-to-bolster-access-to-beneficial-ownership-registries/",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "ICIJ reports delays in implementing access rules for journalists and NGOs; 18 states received infringement notices in September.",
+      "what_happened_uk": "ICIJ повідомляє про затримки доступу для журналістів та громадських організацій; у вересні 18 держав отримали повідомлення про порушення.",
+      "why_it_matters_en": "Record actual access separately from statutory rights.",
+      "why_it_matters_uk": "Фіксуйте фактичний доступ окремо від законодавчих прав.",
+      "how_to_use_en": "Record actual access separately from statutory rights.",
+      "how_to_use_uk": "Фіксуйте фактичний доступ окремо від законодавчих прав.",
+      "limits_en": "Source-attributed reporting; not independent verification.",
+      "limits_uk": "Дані за джерелом; не незалежна верифікація.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Documenting police violence",
+      "title_uk": "Документування поліцейського насильства",
+      "source_name": "GIJN / Media Defence",
+      "source_url": "https://gijn.org/resource/guide-filming-protests-journalist-rights/",
+      "source_date_label_en": "14 December",
+      "source_date_label_uk": "14 грудня",
+      "what_happened_en": "A guide addresses legal risks and rights when documenting law enforcement conduct.",
+      "what_happened_uk": "Посібник розглядає правові ризики та права під час документування дій правоохоронців.",
+      "why_it_matters_en": "Assess local law and preserve original evidence.",
+      "why_it_matters_uk": "Оцінюйте місцеве законодавство та зберігайте оригінали доказів.",
+      "how_to_use_en": "Assess local law and preserve original evidence.",
+      "how_to_use_uk": "Оцінюйте місцеве законодавство та зберігайте оригінали доказів.",
+      "limits_en": "Source-attributed reporting; not independent verification.",
+      "limits_uk": "Дані за джерелом; не незалежна верифікація.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "⚖️",
+      "rubric_en": "Accountability",
+      "rubric_uk": "Відповідальність",
+      "title_en": "Cyprus lobbying inquiry",
+      "title_uk": "Розслідування лобізму на Кіпрі",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote",
+      "source_date_label_en": "15 December",
+      "source_date_label_uk": "15 грудня",
+      "what_happened_en": "The anti-corruption authority found no evidence linking a donation to the 2016 sanctions vote.",
+      "what_happened_uk": "Антикорупційний орган не встановив доказів зв’язку пожертви з голосуванням щодо санкцій у 2016 році.",
+      "why_it_matters_en": "Distinguish documented contacts from proven influence.",
+      "why_it_matters_uk": "Розрізняйте задокументовані контакти та доведений вплив.",
+      "how_to_use_en": "Distinguish documented contacts from proven influence.",
+      "how_to_use_uk": "Розрізняйте задокументовані контакти та доведений вплив.",
+      "limits_en": "Source-attributed reporting; not independent verification.",
+      "limits_uk": "Дані за джерелом; не незалежна верифікація.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    }
+  ]
+}
