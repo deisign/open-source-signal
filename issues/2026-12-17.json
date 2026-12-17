@@ -1,0 +1,177 @@
+{
+  "issue_number": "187",
+  "date_iso": "2026-12-17",
+  "date_label_en": "17 December 2026",
+  "date_label_uk": "17 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Beyond the Coordinates",
+  "subtitle_uk": "За межами координат",
+  "dek_en": "Humanitarian accountability, evidence and independent verification.",
+  "dek_uk": "Гуманітарна відповідальність, докази та незалежна перевірка.",
+  "editorial_frame": {
+    "what_this_is": "Daily editorial digest for 17 December 2026.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "🕯️ Signal One / Головний сигнал",
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "📋 Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🌍 Casefile / Розбір кейсу",
+    "🧭 Tradecraft / Методика",
+    "🛡️ Infrastructure Signals / Інфраструктурні сигнали"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Sources checked against published reports. Brain and historical dedup not checked; SkyTruth dataset not independently audited; local tests not run."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "🕯️",
+      "rubric_en": "Signal One",
+      "rubric_uk": "Головний сигнал",
+      "title_en": "New evidence submitted to the ICC",
+      "title_uk": "Нові докази передано до МКС",
+      "source_name": "ZMINA",
+      "source_url": "https://zmina.ua/en/event-en/human-rights-defenders-submit-new-evidence-to-the-icc-of-russia%E2%80%99s-persecution-unlawful-imprisonment-and-torture-of-ukrainian-civilians/",
+      "source_date_label_en": "16 December",
+      "source_date_label_uk": "16 грудня",
+      "what_happened_en": "OMCT, MIHR and ZMINA submitted evidence concerning unlawful detention, torture and persecution of Ukrainian civilians in occupied territories.",
+      "what_happened_uk": "OMCT, МІПЛ та ZMINA передали матеріали щодо незаконного позбавлення волі, катувань і переслідування українських цивільних на окупованих територіях.",
+      "why_it_matters_en": "Document patterns and provenance of evidence.",
+      "why_it_matters_uk": "Документуйте систематичність порушень та походження доказів.",
+      "how_to_use_en": "Document patterns and provenance of evidence.",
+      "how_to_use_uk": "Документуйте систематичність порушень та походження доказів.",
+      "limits_en": "A submission is not a judicial finding.",
+      "limits_uk": "Подання не є судовим встановленням вини.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Two exchange stages completed",
+      "title_uk": "Два етапи обміну завершено",
+      "source_name": "Associated Press",
+      "source_url": "https://apnews.com/article/34d78ab93323acf8ffc1656803792968",
+      "source_date_label_en": "16 December",
+      "source_date_label_uk": "16 грудня",
+      "what_happened_en": "500 Ukrainians returned on December 15 and 502 on December 16. Another 700 are planned under the announced 1,702-per-side arrangement.",
+      "what_happened_uk": "15 грудня повернулися 500 українців, 16 грудня — 502. Ще 700 планують повернути в межах оголошеної домовленості про 1702 особи з кожного боку.",
+      "why_it_matters_en": "Separate completed returns from planned exchanges.",
+      "why_it_matters_uk": "Розмежовуйте фактичні повернення та заплановані обміни.",
+      "how_to_use_en": "Separate completed returns from planned exchanges.",
+      "how_to_use_uk": "Розмежовуйте фактичні повернення та заплановані обміни.",
+      "limits_en": "The remaining 700 are not yet confirmed returns.",
+      "limits_uk": "Повернення ще 700 осіб не підтверджено.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "📋",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "title_en": "A separate channel for civilian returns",
+      "title_uk": "Окремий механізм повернення цивільних",
+      "source_name": "hromadske / Interfax-Ukraine / Humanitarian Media Hub",
+      "source_url": "https://hromadske.ua/suspilstvo/276113-ukrayina-vidkryvaye-napriam-povernennia-tsyvilnykh-polonenykh-iz-rosiyi-vereshchuk",
+      "source_date_label_en": "16 December",
+      "source_date_label_uk": "16 грудня",
+      "what_happened_en": "Iryna Vereshchuk announced a separate civilian-return initiative with US assistance on December 16. She also reported handing US envoys lists of 700 people for the next exchange (https://interfax.com.ua/news/general/1253418.html). Separately, Dmytro Lubinets reported handing the Russian ombudsman lists of 2,000 civilians on December 15. At his December 10 press conference, he described the I Want to Go to My Own project in the context of voluntary departure to Russia and civilian-return negotiations (https://hmh.news/43049/lubinecz-rozpoviv-pro-povernennya-ukrayinskyh-ditej-i-czyvilnyh/).",
+      "what_happened_uk": "Ірина Верещук 16 грудня повідомила про окремий напрям повернення цивільних за допомогою США та передачу американським представникам списків на 700 осіб для наступного обміну (https://interfax.com.ua/news/general/1253418.html). Окремо Дмитро Лубінець повідомив про передачу російському омбудсману списків 2000 цивільних 15 грудня. На пресконференції 10 грудня він пояснив роль проєкту «Хочу к своїм» у контексті добровільного виїзду до Росії та переговорів щодо повернення цивільних (https://hmh.news/43049/lubinecz-rozpoviv-pro-povernennya-ukrayinskyh-ditej-i-czyvilnyh/).",
+      "why_it_matters_en": "Track lists, negotiations and releases as distinct categories.",
+      "why_it_matters_uk": "Розмежовуйте списки, переговори та фактичні звільнення.",
+      "how_to_use_en": "Track lists, negotiations and releases as distinct categories.",
+      "how_to_use_uk": "Розмежовуйте списки, переговори та фактичні звільнення.",
+      "limits_en": "Vereshchuk did not name the project in the reviewed statement; its role in the new agreement is not established.",
+      "limits_uk": "У перевіреній заяві Верещук не згадала проєкт; його роль у новій домовленості не встановлена.",
+      "tags": [
+        "ukraine",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🌍",
+      "rubric_en": "Casefile",
+      "rubric_uk": "Розбір кейсу",
+      "title_en": "When tanker coordinates lie",
+      "title_uk": "Тіньовий флот: коли координати брешуть",
+      "source_name": "OCCRP / SkyTruth",
+      "source_url": "https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela",
+      "source_date_label_en": "16 December",
+      "source_date_label_uk": "16 грудня",
+      "what_happened_en": "SkyTruth confirmed false AIS positions for 245 tankers between January 2025 and March 2026. OCCRP found at least 149 sanctioned vessels, over 100 name changes affecting individual vessels, and 37 vessels sold to undisclosed or unknown buyers. Dataset: https://skytruth.org/insights/intentional-ais-position-falsification-in-the-tanker-fleet",
+      "what_happened_uk": "SkyTruth підтвердила фальсифікацію координат AIS у 245 танкерів за січень 2025 — березень 2026 року. OCCRP встановив, що щонайменше 149 суден під санкціями, понад 100 змінювали назву, а 37 продано невідомим або нерозкритим покупцям. Набір даних: https://skytruth.org/insights/intentional-ais-position-falsification-in-the-tanker-fleet",
+      "why_it_matters_en": "Cross-check telemetry against independent satellite observations and ownership records.",
+      "why_it_matters_uk": "Зіставляйте телеметрію з незалежними супутниковими спостереженнями та реєстрами власності.",
+      "how_to_use_en": "Cross-check telemetry against independent satellite observations and ownership records.",
+      "how_to_use_uk": "Зіставляйте телеметрію з незалежними супутниковими спостереженнями та реєстрами власності.",
+      "limits_en": "Spoofing alone does not establish a sanctions violation.",
+      "limits_uk": "Сам факт спуфінгу не доводить порушення санкцій.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Retrospective geolocation in the DRC",
+      "title_uk": "Ретроспективна геолокація у ДР Конго",
+      "source_name": "Bellingcat / Jeune Afrique",
+      "source_url": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/",
+      "source_date_label_en": "16 December",
+      "source_date_label_uk": "16 грудня",
+      "what_happened_en": "Bellingcat and Jeune Afrique investigated a photograph published by Kyrylo Budanov in September and geolocated it in the Democratic Republic of the Congo.",
+      "what_happened_uk": "Bellingcat та Jeune Afrique дослідили фотографію, опубліковану Кирилом Будановим у вересні, та геолокували її у Демократичній Республіці Конго.",
+      "why_it_matters_en": "Separate image location from claims about identities and missions.",
+      "why_it_matters_uk": "Розмежовуйте місце зйомки та твердження про особи й завдання.",
+      "how_to_use_en": "Separate image location from claims about identities and missions.",
+      "how_to_use_uk": "Розмежовуйте місце зйомки та твердження про особи й завдання.",
+      "limits_en": "Geolocation does not establish the mission or affiliation of the people pictured.",
+      "limits_uk": "Геолокація не встановлює завдання чи належність зображених осіб.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🛡️",
+      "rubric_en": "Infrastructure Signals",
+      "rubric_uk": "Інфраструктурні сигнали",
+      "title_en": "International action against Akira",
+      "title_uk": "Міжнародна операція проти Akira",
+      "source_name": "Europol",
+      "source_url": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation",
+      "source_date_label_en": "14 December",
+      "source_date_label_uk": "14 грудня",
+      "what_happened_en": "Europol reported coordinated action on December 9 involving authorities from 12 countries, one arrest and disruption or seizure of over 300 servers and domains.",
+      "what_happened_uk": "Europol повідомив про скоординовану операцію 9 грудня за участі органів 12 країн, одне затримання та вилучення або припинення роботи понад 300 серверів і доменів.",
+      "why_it_matters_en": "Distinguish cyber intelligence, financial tracing and judicial evidence.",
+      "why_it_matters_uk": "Розмежовуйте кіберрозвідку, фінансове відстеження та судові докази.",
+      "how_to_use_en": "Distinguish cyber intelligence, financial tracing and judicial evidence.",
+      "how_to_use_uk": "Розмежовуйте кіберрозвідку, фінансове відстеження та судові докази.",
+      "limits_en": "An arrest does not establish guilt; private investigative evidence is not necessarily public.",
+      "limits_uk": "Затримання не встановлює вини; матеріали слідства не обов’язково є відкритими.",
+      "tags": [
+        "global",
+        "osint"
+      ]
+    }
+  ]
+}
