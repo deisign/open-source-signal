@@ -1,0 +1,269 @@
+{
+  "issue_number": "W51",
+  "slug": "open-source-signal-weekly-2026-W51",
+  "output_name": "open-source-signal-weekly-2026-W51.html",
+  "date_iso": "2026-12-20",
+  "week_label_en": "14–20 December 2026",
+  "week_label_uk": "14–20 грудня 2026",
+  "title_en": "Open Source Signal Weekly",
+  "title_uk": "Тижневий сигнал відкритих джерел",
+  "subtitle_en": "The Industry of Coercion",
+  "subtitle_uk": "Індустрія примусу",
+  "dek_en": "Humanitarian returns, deceptive recruitment, digital coercion and the evidence behind accountability.",
+  "dek_uk": "Повернення людей, оманливе вербування, цифровий примус та доказова основа відповідальності.",
+  "editorial_frame": {
+    "what_this_is": "Weekly editorial synthesis of 14–20 December 2026, with two separately approved casefiles.",
+    "what_this_is_not": "Independent forensic or judicial verification."
+  },
+  "rubric_map": [
+    "📡 Signal of the Week / Сигнал тижня",
+    "🔎 Casefiles I & II / Розбори кейсів I та II",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🧭 Tradecraft / Методика",
+    "🛡️ Risk Watch / Межі й ризики",
+    "🧰 Toolbox / Інструментарій"
+  ],
+  "editorial_note_en": "Two dimensions of Russia’s war became especially visible this week: mechanisms for returning people from captivity and an industry supplying new people to the war. From humanitarian negotiations to commercial recruitment, from state rewards to digital surveillance, the central question remains what independently verifiable evidence can establish. Two original casefiles examine complementary aspects of deceptive recruitment without treating hypotheses as documented outcomes.",
+  "editorial_note_uk": "Цього тижня стали особливо помітними дві сторони російської війни: механізми повернення людей із неволі та індустрія, яка постачає війні нових людей. Від дипломатичних переговорів до комерційного вербування, від державних нагород до цифрового стеження — центральне питання полягає в тому, що саме можуть встановити незалежно верифіковані докази. Два окремі розбори досліджують взаємопов’язані аспекти оманливого вербування, не ототожнюючи гіпотези із задокументованими результатами.",
+  "items": [
+    {
+      "rubric_key": "signal",
+      "emoji": "📡",
+      "rubric_en": "Signal of the Week",
+      "rubric_uk": "Сигнал тижня",
+      "title_en": "Exchange and the problem of verifying status",
+      "title_uk": "Обмін і проблема верифікації статусу",
+      "what_happened_en": "On 15–16 December, 1,002 people returned to Ukraine. A further 700 were planned under the announced arrangement. Iryna Vereshchuk also announced a separate direction of work on returning civilians from Russian captivity with US assistance.",
+      "what_happened_uk": "15–16 грудня в Україну повернулися 1002 людини. Ще 700 планували повернути в межах оголошеної домовленості. Ірина Верещук також повідомила про окремий напрям роботи з повернення цивільних із російської неволі за сприяння США.",
+      "why_it_matters_en": "Humanitarian negotiations, records and verified outcomes are different categories. A public commitment matters, but must not be counted as an accomplished return.",
+      "why_it_matters_uk": "Гуманітарні переговори, записи та підтверджені результати — різні категорії. Публічна домовленість важлива, але не дорівнює здійсненому поверненню.",
+      "how_to_use_en": "Maintain separate records for inclusion on a list, confirmation of captivity, agreement on return and actual release; retain the date and source for each change.",
+      "how_to_use_uk": "Окремо обліковуйте включення до списку, підтвердження полону, погодження повернення та фактичне звільнення; зберігайте дату і джерело кожної зміни.",
+      "limits_en": "The remaining 700 were not confirmed returns at the editorial cutoff. The new civilian-return initiative does not establish the outcome for any particular person.",
+      "limits_uk": "Повернення ще 700 осіб на момент редакційного зрізу не підтверджено. Оголошення цивільного напряму не встановлює результату для конкретної особи.",
+      "source_line_en": "Sources: https://apnews.com/article/34d78ab93323acf8ffc1656803792968 ; https://hromadske.ua/suspilstvo/276113-ukrayina-vidkryvaye-napriam-povernennia-tsyvilnykh-polonenykh-iz-rosiyi-vereshchuk",
+      "source_line_uk": "Джерела: https://apnews.com/article/34d78ab93323acf8ffc1656803792968 ; https://hromadske.ua/suspilstvo/276113-ukrayina-vidkryvaye-napriam-povernennia-tsyvilnykh-polonenykh-iz-rosiyi-vereshchuk",
+      "tags": [
+        "weekly",
+        "2026-W51"
+      ]
+    },
+    {
+      "rubric_key": "method",
+      "emoji": "🔎",
+      "rubric_en": "Casefile I",
+      "rubric_uk": "Розбір кейсу I",
+      "title_en": "The Architecture of Deceptive Recruitment",
+      "title_uk": "Архітектура оманливого вербування",
+      "what_happened_en": "On 15 December Anthropic, OpenAI and Meta disclosed coordinated findings on a Russia-origin deceptive recruitment operation targeting foreign nationals for Russia’s war against Ukraine. OpenAI described activity across around 20 countries and more than 60 technology services. Operator records indicated around 70,000 leads and approximately 70 apparent sign-ups; neither figure establishes how many people reached Russia or entered military service. The operation combined commercial recruitment, administrative software, advertising and human operators. The platform investigations attributed the network to Moscow-registered Skala Technologies; INPACT/All Eyes on Wagner independently documented relevant infrastructure and corporate links. Skala denied the allegations in a statement to The New York Times.\n\nThe evidence is heterogeneous: platform telemetry and internal operator records, public web and company records, app analysis and journalistic interviews. These categories complement rather than duplicate one another. The companies coordinated disclosures, so their reports cannot simply be counted as wholly independent confirmations of every claim.",
+      "what_happened_uk": "15 грудня Anthropic, OpenAI та Meta оприлюднили скоординовані результати розслідування російської операції з оманливого вербування іноземців для війни проти України. OpenAI описала діяльність приблизно у 20 країнах із використанням понад 60 технологічних сервісів. Внутрішні записи операторів свідчать про близько 70 тисяч потенційних контактів та приблизно 70 ймовірних залучень; жоден із показників не встановлює, скільки людей прибули до Росії чи вступили на військову службу. Операція поєднувала комерційне вербування, адміністративне програмне забезпечення, рекламу та роботу операторів. Платформи пов’язали мережу із зареєстрованою в Москві Skala Technologies; INPACT / All Eyes on Wagner незалежно задокументувала відповідну інфраструктуру та корпоративні зв’язки. Skala відкинула звинувачення в коментарі The New York Times.\n\nДоказова база неоднорідна: телеметрія платформ і внутрішні записи операторів, публічні вебресурси та корпоративні документи, аналіз застосунку й журналістські інтерв’ю. Ці категорії доповнюють одна одну. Платформи координували оприлюднення, тому їхні звіти не можна механічно вважати цілком незалежним підтвердженням кожного твердження.",
+      "why_it_matters_en": "Recruitment is not simply the generation of deceptive advertisements. It is a commercial and technological system. INPACT reports financial records showing that recruitment company Ramsar received about RUB 9.35 million a month from the Tatarstan branch of DOSAAF for military-contract recruitment-related services. The payment documentation illuminates a wider market, but it does not establish direct payments to Skala. Anthropic documented contacts with Russian military and security institutions, yet found no evidence that those institutions directed or financed the company.",
+      "why_it_matters_uk": "Вербування не зводиться до генерації оманливих оголошень. Це комерційна й технологічна система. INPACT повідомляє про фінансові документи, за якими компанія Ramsar отримувала близько 9,35 млн рублів щомісяця від татарстанського підрозділу ДОСААФ за послуги, пов’язані з військовим контрактним набором. Документи висвітлюють ширший ринок, але не встановлюють прямих платежів Skala. Anthropic задокументувала контакти з російськими військовими та силовими установами, однак не встановила, що вони керували компанією або фінансували її.",
+      "how_to_use_en": "Distinguish technical linkage, corporate attribution, documentary proof of payment, and evidence of state direction. Preserve the provenance of each assertion. Treat internal estimates as attributed records rather than as independently confirmed outcomes.",
+      "how_to_use_uk": "Розмежовуйте технічні зв’язки, корпоративну атрибуцію, документальне підтвердження платежів та докази державного керівництва. Зберігайте походження кожного твердження. Внутрішні оцінки подавайте як атрибутовані записи, а не як незалежно підтверджені результати.",
+      "limits_en": "Shared infrastructure alone does not prove common ownership. The suggested subcontracting chain remains a hypothesis, and no demonstrated direct funding chain to Skala is established. The company denies the allegations. No operational recruitment instructions are reproduced.",
+      "limits_uk": "Спільна інфраструктура сама по собі не доводить спільного володіння. Припущення про субпідрядні відносини залишається гіпотезою, прямий ланцюг фінансування Skala не доведено. Компанія відкидає звинувачення. Операційні деталі вербування не відтворюємо.",
+      "source_line_en": "Sources: https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html ; https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/ ; https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia ; https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/",
+      "source_line_uk": "Джерела: https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html ; https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/ ; https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia ; https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/",
+      "tags": [
+        "weekly",
+        "2026-W51"
+      ]
+    },
+    {
+      "rubric_key": "method",
+      "emoji": "🔎",
+      "rubric_en": "Casefile II",
+      "rubric_uk": "Розбір кейсу II",
+      "title_en": "Digital Coercion",
+      "title_uk": "Цифровий примус",
+      "what_happened_en": "INPACT’s Stalking You to Death investigation documents surveillance capabilities in the OneClickVisa mobile application associated with recruitment. Anthropic’s reporting corroborates access to sensitive communications and location information as part of the operation. The central question is why a purported employment or visa service would require such extensive access to applicants’ devices.\n\nThe evidence supports a set of distinct hypotheses about the purpose of the software: monitoring whereabouts may be used to constrain departure from the recruitment process; access to communications may facilitate isolation or pressure; financial control may deepen dependence; continued surveillance after arrival may extend coercion; and information collection may serve an intelligence purpose. Each is a possible interpretation, not a proven practice.",
+      "what_happened_uk": "Розслідування INPACT Stalking You to Death документує можливості стеження в мобільному застосунку OneClickVisa, пов’язаному з вербуванням. Матеріал Anthropic підтверджує наявність у межах операції доступу до чутливих комунікацій та інформації про місцеперебування. Центральне питання: навіщо сервісу, який нібито допомагає працевлаштуватися або отримати візу, настільки широкий доступ до пристроїв кандидатів?\n\nДокази дозволяють розглядати кілька окремих гіпотез щодо призначення програми: моніторинг місцеперебування може обмежувати можливість виходу з процесу вербування; доступ до комунікацій — сприяти ізоляції чи тиску; фінансовий контроль — посилювати залежність; продовження стеження після прибуття — подовжувати примус; збирання інформації потенційно може мати розвідувальне призначення. Кожне з цих пояснень є можливою інтерпретацією, а не доведеною практикою.",
+      "why_it_matters_en": "A deceptive job offer may be the beginning of exploitation rather than its end. If an operator gains control over a person’s communications or financial environment, digital surveillance can become an enduring mechanism of dependency. This is why the case matters beyond ordinary online fraud.",
+      "why_it_matters_uk": "Оманлива пропозиція роботи може бути початком експлуатації, а не її завершенням. Якщо оператор отримує можливості контролювати комунікаційне чи фінансове середовище людини, цифрове стеження може перетворитися на тривалий механізм залежності. Саме тому цей кейс виходить за межі звичайного онлайн-шахрайства.",
+      "how_to_use_en": "For victim protection, distinguish forensic findings from hypotheses about intent and actual use. Avoid publication of victim data. INPACT provides defensive guidance for people who installed the application in its original investigation; seek trusted assistance if a device may be compromised.",
+      "how_to_use_uk": "Для захисту потерпілих відокремлюйте результати технічного аналізу від припущень про наміри та реальне використання. Не оприлюднюйте дані потерпілих. INPACT надає рекомендації із захисту людям, які встановили застосунок, в оригінальному розслідуванні; за підозри на компрометацію пристрою звертайтеся по допомогу до надійних фахівців.",
+      "limits_en": "The number of affected devices, actual use of every capability, and any transfer of collected data to state security services remain unestablished. Skala denied the allegations in NYT. This casefile does not reproduce surveillance implementation details.",
+      "limits_uk": "Кількість уражених пристроїв, фактичне використання кожної можливості та передавання зібраних даних державним спецслужбам не встановлено. Skala відкинула звинувачення в NYT. Деталі реалізації стеження не відтворюємо.",
+      "source_line_en": "Sources: https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/ ; https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia ; https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+      "source_line_uk": "Джерела: https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/ ; https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia ; https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+      "tags": [
+        "weekly",
+        "2026-W51"
+      ]
+    },
+    {
+      "rubric_key": "verification",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "title_en": "State rewards and individual accountability",
+      "title_uk": "Державне заохочення та індивідуальна відповідальність",
+      "what_happened_en": "CIR and NGL.media identified 502 publicly documented recipients of the Hero of Russia title among participants in the war against Ukraine; at least 35 feature in criminal proceedings in Ukraine. Separately, ZMINA, MIHR and OMCT submitted new evidence concerning persecution and torture of Ukrainian civilians to the International Criminal Court.",
+      "what_happened_uk": "CIR та NGL.media ідентифікували 502 учасників війни проти України, нагороджених званням «Герой Росії»; щонайменше 35 фігурують у кримінальних провадженнях в Україні. Окремо ZMINA, МІПЛ та OMCT передали нові докази до Міжнародного кримінального суду щодо переслідування та катування українських цивільних.",
+      "why_it_matters_en": "These are complementary dimensions of accountability research: individual procedural status and institutional practices.",
+      "why_it_matters_uk": "Це взаємодоповнювальні виміри дослідження відповідальності: індивідуальний процесуальний статус та інституційні практики.",
+      "how_to_use_en": "Link award records and official case documents while preserving their differing provenance and procedural status; maintain a separate evidence register for systemic patterns.",
+      "how_to_use_uk": "Зіставляйте відомості про нагороди та офіційні документи справ, зберігаючи їхнє походження і процесуальний статус; системні практики обліковуйте окремо.",
+      "limits_en": "An allegation is not a conviction; an ICC submission is not a judicial finding.",
+      "limits_uk": "Підозра не є вироком; подання до МКС не є судовим встановленням вини.",
+      "source_line_en": "Sources: https://www.info-res.org/eyes-on-russia/articles/russia-honours-soldiers-investigated-for-war-crimes/ ; https://ngl.media/2026/12/17/vidznaka-za-zvirstva/ ; https://zmina.ua/en/event-en/human-rights-defenders-submit-new-evidence-to-the-icc-of-russia%E2%80%99s-persecution-unlawful-imprisonment-and-torture-of-ukrainian-civilians/",
+      "source_line_uk": "Джерела: https://www.info-res.org/eyes-on-russia/articles/russia-honours-soldiers-investigated-for-war-crimes/ ; https://ngl.media/2026/12/17/vidznaka-za-zvirstva/ ; https://zmina.ua/en/event-en/human-rights-defenders-submit-new-evidence-to-the-icc-of-russia%E2%80%99s-persecution-unlawful-imprisonment-and-torture-of-ukrainian-civilians/",
+      "tags": [
+        "weekly",
+        "2026-W51"
+      ]
+    },
+    {
+      "rubric_key": "captivity",
+      "emoji": "🕯️",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "title_en": "The hidden losses of occupation",
+      "title_uk": "Невидимі втрати окупованих територій",
+      "what_happened_en": "The Kyiv Independent reported a King's College London estimate of 12,700–18,700 men from occupied Ukrainian territory who died while serving in the Russian military between February 2022 and September 2026.",
+      "what_happened_uk": "The Kyiv Independent повідомив про оцінку King's College London: від 12 700 до 18 700 чоловіків з окупованих українських територій загинули під час служби в російській армії у лютому 2022 — вересні 2026 року.",
+      "why_it_matters_en": "Aggregate Russian military losses conceal the impact of occupation and recruitment on residents of occupied Ukrainian territory.",
+      "why_it_matters_uk": "Сукупні російські військові втрати приховують вплив окупації й вербування на населення окупованих українських територій.",
+      "how_to_use_en": "Distinguish registry records and estimated counts; document scope, confidence and reporting cutoff for each measure.",
+      "how_to_use_uk": "Розділяйте реєстрові записи та розрахункові оцінки; фіксуйте охоплення, рівень упевненості та часові межі кожного показника.",
+      "limits_en": "The restricted original dataset and full report were not independently checked; the figures follow The Kyiv Independent’s reporting.",
+      "limits_uk": "Закритий первинний масив і повний звіт незалежно не перевірено; показники наведено за The Kyiv Independent.",
+      "source_line_en": "Sources: https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/",
+      "source_line_uk": "Джерела: https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/",
+      "tags": [
+        "weekly",
+        "2026-W51"
+      ]
+    },
+    {
+      "rubric_key": "method",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "When digital coordinates are not proof",
+      "title_uk": "Коли цифрові координати не є доказом",
+      "what_happened_en": "SkyTruth and OCCRP examined tracking data involving 245 tankers with signs of falsified AIS positions in January 2025–March 2026.",
+      "what_happened_uk": "SkyTruth та OCCRP дослідили дані відстеження 245 танкерів з ознаками фальсифікації координат AIS у січні 2025 — березні 2026 року.",
+      "why_it_matters_en": "A source of telemetry controlled by the subject of investigation may be unreliable.",
+      "why_it_matters_uk": "Джерело телеметрії, яке потенційно контролює об’єкт дослідження, може бути ненадійним.",
+      "how_to_use_en": "Corroborate historical telemetry with independently produced observations, dated records and source metadata.",
+      "how_to_use_uk": "Зіставляйте історичну телеметрію з незалежними спостереженнями, датованими документами та метаданими джерел.",
+      "limits_en": "Spoofing alone does not prove a sanctions breach; the dataset was not independently audited.",
+      "limits_uk": "Сам факт фальсифікації координат не доводить порушення санкцій; набір даних незалежно не перевірено.",
+      "source_line_en": "Sources: https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela ; https://skytruth.org/insights/intentional-ais-position-falsification-in-the-tanker-fleet",
+      "source_line_uk": "Джерела: https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela ; https://skytruth.org/insights/intentional-ais-position-falsification-in-the-tanker-fleet",
+      "tags": [
+        "weekly",
+        "2026-W51"
+      ]
+    },
+    {
+      "rubric_key": "risk",
+      "emoji": "🛡️",
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "title_en": "AI and commercial spyware",
+      "title_uk": "ШІ та комерційне шпигунство",
+      "what_happened_en": "Citizen Lab’s BADFRIEND research reported evidence of a Candiru-linked WeChat vulnerability and subsequent remediation. Researchers also raised the possibility of language-model assistance in development.",
+      "what_happened_uk": "У дослідженні BADFRIEND Citizen Lab повідомила про ознаки пов’язаної з Candiru вразливості WeChat та подальше виправлення. Дослідники також припускають можливе використання мовних моделей під час розробки.",
+      "why_it_matters_en": "Commercial spyware is a risk to investigators and vulnerable communities.",
+      "why_it_matters_uk": "Комерційне шпигунське ПЗ становить ризик для дослідників і вразливих спільнот.",
+      "how_to_use_en": "Keep applications updated, review digital security practices and refer suspected compromises to trusted specialist support.",
+      "how_to_use_uk": "Оновлюйте застосунки, переглядайте практики цифрової безпеки та звертайтеся до надійних фахівців у разі підозри на компрометацію.",
+      "limits_en": "AI assistance remains a hypothesis. No confirmed infection count is established here, and technical exploitation details are omitted.",
+      "limits_uk": "Використання ШІ залишається гіпотезою. Кількість фактичних заражень тут не встановлено; технічні деталі експлуатації не відтворюємо.",
+      "source_line_en": "Sources: https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+      "source_line_uk": "Джерела: https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+      "tags": [
+        "weekly",
+        "2026-W51"
+      ]
+    },
+    {
+      "rubric_key": "tools",
+      "emoji": "🧰",
+      "rubric_en": "Toolbox",
+      "rubric_uk": "Інструментарій",
+      "title_en": "Three components for a documentary evidence base",
+      "title_uk": "Три компоненти для документальної доказової бази",
+      "what_happened_en": "Tool Radar #189 reviews Semantra for document search, Perma.cc for preserving sources and JournalInt for reviewing proposed relations with source passages.",
+      "what_happened_uk": "Tool Radar №189 розглядає Semantra для пошуку в документах, Perma.cc для збереження джерел та JournalInt для перевірки запропонованих зв’язків за фрагментами джерел.",
+      "why_it_matters_en": "Discovery, preservation and attribution are different tasks; a single tool need not perform them all.",
+      "why_it_matters_uk": "Пошук, збереження та атрибуція — різні завдання; один інструмент не обов’язково має виконувати їх усі.",
+      "how_to_use_en": "Preserve original material, search the collection, and review proposed links in their original context.",
+      "how_to_use_uk": "Зберігайте вихідні матеріали, здійснюйте пошук у масиві та перевіряйте запропоновані зв’язки в первинному контексті.",
+      "limits_en": "A conceptual workflow based on documentation; no integrated hands-on testing. JournalInt is an invitation-only beta for public material.",
+      "limits_uk": "Концептуальна послідовність на основі документації; інтегрованого практичного тестування не проводили. JournalInt — бета за запрошеннями лише для публічних матеріалів.",
+      "source_line_en": "Sources: https://osintsignal.org/issues/open-source-signal-2026-12-19.html",
+      "source_line_uk": "Джерела: https://osintsignal.org/issues/open-source-signal-2026-12-19.html",
+      "tags": [
+        "weekly",
+        "2026-W51"
+      ]
+    }
+  ],
+  "reading_list": [
+    {
+      "title": "The Architecture of Deceptive Recruitment / Архітектура оманливого вербування",
+      "href": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+      "note": "Casefile I"
+    },
+    {
+      "title": "Stalking You to Death",
+      "href": "https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/",
+      "note": "Casefile I & II"
+    },
+    {
+      "title": "Anthropic Threat Intelligence",
+      "href": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "note": "Platform disclosure / Звіт платформи"
+    },
+    {
+      "title": "OpenAI Threat Report",
+      "href": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/",
+      "note": "Platform disclosure / Звіт платформи"
+    },
+    {
+      "title": "CIR / NGL.media — State rewards / Відзнака за звірства",
+      "href": "https://ngl.media/2026/12/17/vidznaka-za-zvirstva/",
+      "note": "War Crimes Verification / Верифікація"
+    },
+    {
+      "title": "Citizen Lab — BADFRIEND",
+      "href": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+      "note": "Risk Watch"
+    },
+    {
+      "title": "OCCRP — Shadow Fleet",
+      "href": "https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela",
+      "note": "Tradecraft / Методика"
+    },
+    {
+      "title": "GIJN — Ronna Rísquez",
+      "href": "https://gijn.org/stories/10-questions-ronna-risquez/",
+      "note": "Tradecraft / Методика"
+    },
+    {
+      "title": "GIJN — European investigations 2026 / Європейські розслідування 2026",
+      "href": "https://gijn.org/stories/2026-editors-picks-additional-europe/",
+      "note": "Reading List / До читання"
+    }
+  ],
+  "compact_sections": [
+    {
+      "rubric_key": "method",
+      "emoji": "🧭",
+      "title": "Attribution and verification / Атрибуція та верифікація",
+      "short_title": "Evidence distinctions / Розмежування доказів",
+      "points": [
+        "Technical linkage / Технічний зв’язок",
+        "Corporate attribution / Корпоративна атрибуція",
+        "Documented payment / Документально підтверджений платіж",
+        "State direction as a separate question / Державне керівництво як окреме питання",
+        "Confirmed outcome vs. operator estimate / Підтверджений результат та оцінка оператора"
+      ]
+    }
+  ]
+}
