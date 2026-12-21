@@ -1,0 +1,172 @@
+{
+  "issue_number": "189",
+  "date_iso": "2026-12-19",
+  "date_label_en": "19 December 2026",
+  "date_label_uk": "19 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Tool Radar",
+  "language_label": "EN + UKR",
+  "subtitle_en": "From Documents to Evidence",
+  "subtitle_uk": "Від документів до доказів",
+  "dek_en": "Document search, source preservation, relationships and visual research.",
+  "dek_uk": "Пошук у документах, збереження джерел, зв’язки та візуальне дослідження.",
+  "editorial_frame": {
+    "what_this_is": "Editorial selection for 19 December 2026. Discovery sources include Journalist's Toolbox; tool descriptions are based on original documentation.",
+    "what_this_is_not": "A list of new releases or independent technical tests."
+  },
+  "rubric_map": [
+    "🧰 Tool Radar / Радар інструментів"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "JournalInt and ImpactLine discovered on Journalist’s Toolbox, updated 19 December: https://journaliststoolbox.ai/investigative-reporting-osint/. Perma.cc, Semantra, GeoNames and RAWGraphs selected from the toolkit coverage registry; full historical dedup and hands-on testing not completed."
+  ],
+  "items": [
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "JournalInt",
+      "source_url": "https://www.journalint.com/en",
+      "source_date_label_en": "Editorial selection, 19 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 19 грудня 2026",
+      "title_en": "JournalInt",
+      "title_uk": "JournalInt",
+      "what_happened_en": "AI-assisted extraction of entities and relationships from documents. Proposed connections can be reviewed against the supporting passages and corrected before inclusion in a graph.",
+      "what_happened_uk": "Вилучення сутностей і зв’язків із документів за допомогою ШІ. Запропоновані зв’язки можна зіставити з відповідними фрагментами джерела та виправити перед внесенням до графа.",
+      "why_it_matters_en": "Connect claims to documentary provenance rather than accepting generated relations as facts.",
+      "why_it_matters_uk": "Пов’язувати твердження з документальними джерелами, не приймаючи згенеровані зв’язки за факти.",
+      "how_to_use_en": "Input: public PDF, other supported document or URL. Output: reviewable graph with source passages.",
+      "how_to_use_uk": "Вхід: публічний PDF, інший підтримуваний документ або URL. Вихід: граф із фрагментами джерел для перевірки.",
+      "limits_en": "Free invitation-only beta; public material only. Vendor-described capabilities, not independently tested.",
+      "limits_uk": "Безплатна бета за запрошеннями; лише публічні матеріали. Можливості описані розробником; незалежного тестування не проводили.",
+      "tags": [
+        "tool-radar",
+        "journalint"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Semantra",
+      "source_url": "https://github.com/freedmand/semantra",
+      "source_date_label_en": "Editorial selection, 19 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 19 грудня 2026",
+      "title_en": "Semantra",
+      "title_uk": "Semantra",
+      "what_happened_en": "A semantic search tool for local document collections that retrieves related passages beyond exact keyword matches.",
+      "what_happened_uk": "Інструмент семантичного пошуку в локальних масивах документів, здатний знаходити тематично близькі фрагменти без буквального збігу ключових слів.",
+      "why_it_matters_en": "Search large research corpora while retaining access to source material.",
+      "why_it_matters_uk": "Шукати у великих дослідницьких масивах зі збереженням доступу до джерела.",
+      "how_to_use_en": "Input: document collection and research query. Output: matching passages for human review.",
+      "how_to_use_uk": "Вхід: масив документів та дослідницький запит. Вихід: релевантні фрагменти для ручної перевірки.",
+      "limits_en": "Semantic similarity is not proof of a claim; check passages against the original document.",
+      "limits_uk": "Семантична подібність не доводить твердження; звіряйте фрагменти з оригіналом.",
+      "tags": [
+        "tool-radar",
+        "semantra"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "Perma.cc",
+      "source_url": "https://perma.cc/docs",
+      "source_date_label_en": "Editorial selection, 19 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 19 грудня 2026",
+      "title_en": "Perma.cc",
+      "title_uk": "Perma.cc",
+      "what_happened_en": "Web archiving service that creates persistent citation links to captures of webpages.",
+      "what_happened_uk": "Сервіс вебархівування, що створює постійні посилання для цитування збережених вебсторінок.",
+      "why_it_matters_en": "Preserve references in investigations, academic reporting and legal documentation.",
+      "why_it_matters_uk": "Зберігати посилання у розслідуваннях, наукових публікаціях та юридичних документах.",
+      "how_to_use_en": "Input: publicly accessible URL. Output: archived record and Perma Link.",
+      "how_to_use_uk": "Вхід: загальнодоступний URL. Вихід: архівний запис і постійне посилання Perma Link.",
+      "limits_en": "An archived copy preserves the content, not its truthfulness; access and capture limitations apply.",
+      "limits_uk": "Архівна копія зберігає зміст, але не гарантує його правдивості; існують обмеження доступу й архівування.",
+      "tags": [
+        "tool-radar",
+        "perma_cc"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "GeoNames",
+      "source_url": "https://www.geonames.org/",
+      "source_date_label_en": "Editorial selection, 19 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 19 грудня 2026",
+      "title_en": "GeoNames",
+      "title_uk": "GeoNames",
+      "what_happened_en": "Open geographical gazetteer with more than 13 million features, alternate names and daily data exports.",
+      "what_happened_uk": "Відкритий географічний довідник із понад 13 мільйонами об’єктів, альтернативними назвами та щоденним експортом даних.",
+      "why_it_matters_en": "Normalize place names across different sources and languages.",
+      "why_it_matters_uk": "Нормалізувати географічні назви в різних джерелах та мовах.",
+      "how_to_use_en": "Input: a place-name query or downloaded gazetteer. Output: candidate geographical records.",
+      "how_to_use_uk": "Вхід: запит за топонімом або завантажений довідник. Вихід: можливі відповідні географічні записи.",
+      "limits_en": "Verify historical names, administrative status and ambiguous matches against dated sources.",
+      "limits_uk": "Історичні назви, адміністративну належність та неоднозначні збіги звіряйте з датованими джерелами.",
+      "tags": [
+        "tool-radar",
+        "geonames"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "ImpactLine",
+      "source_url": "https://www.impactline.org/methodology",
+      "source_date_label_en": "Editorial selection, 19 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 19 грудня 2026",
+      "title_en": "ImpactLine",
+      "title_uk": "ImpactLine",
+      "what_happened_en": "Public budget research service that links figures to published government records and fiscal periods.",
+      "what_happened_uk": "Сервіс дослідження публічних бюджетів із прив’язкою показників до оприлюднених державних документів та фінансових періодів.",
+      "why_it_matters_en": "Find useful entry points for public-finance investigations.",
+      "why_it_matters_uk": "Знаходити відправні точки для дослідження державних фінансів.",
+      "how_to_use_en": "Input: available jurisdiction and budget period. Output: budget figures and source links.",
+      "how_to_use_uk": "Вхід: доступна юрисдикція та бюджетний період. Вихід: бюджетні показники та посилання на джерела.",
+      "limits_en": "Coverage is limited; confirm figures against original budget documents and accounting definitions.",
+      "limits_uk": "Охоплення обмежене; підтверджуйте показники за первинними бюджетними документами та обліковими визначеннями.",
+      "tags": [
+        "tool-radar",
+        "impactline"
+      ]
+    },
+    {
+      "rubric_en": "Tool Radar",
+      "rubric_uk": "Радар інструментів",
+      "theme": "investigations",
+      "emoji": "🧰",
+      "source_name": "RAWGraphs",
+      "source_url": "https://rawgraphs.io/about",
+      "source_date_label_en": "Editorial selection, 19 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 19 грудня 2026",
+      "title_en": "RAWGraphs",
+      "title_uk": "RAWGraphs",
+      "what_happened_en": "Open-source visualization framework for creating charts, flows and multidimensional diagrams from structured data.",
+      "what_happened_uk": "Відкритий інструмент створення графіків, візуалізації потоків і багатовимірних діаграм зі структурованих даних.",
+      "why_it_matters_en": "Communicate complex findings through clear visual representations.",
+      "why_it_matters_uk": "Подавати складні результати досліджень у зрозумілій візуальній формі.",
+      "how_to_use_en": "Input: structured table. Output: configurable visual representation suitable for editorial work.",
+      "how_to_use_uk": "Вхід: структурована таблиця. Вихід: візуалізація, яку можна налаштувати для редакційної роботи.",
+      "limits_en": "The chart is only as reliable as its underlying data, definitions and visual encoding.",
+      "limits_uk": "Надійність графіка залежить від якості вихідних даних, визначень і способу візуального подання.",
+      "tags": [
+        "tool-radar",
+        "rawgraphs"
+      ]
+    }
+  ]
+}
