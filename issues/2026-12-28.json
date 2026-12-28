@@ -1,0 +1,156 @@
+{
+  "issue_number": "196",
+  "date_iso": "2026-12-28",
+  "date_label_en": "28 December 2026",
+  "date_label_uk": "28 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Checking what disappeared",
+  "subtitle_uk": "Як перевірити те, що зникло",
+  "dek_en": "Digital evidence in Ukrainian courts, an investigation into an occupation programme and a test for screenshots of supposedly deleted articles.",
+  "dek_uk": "Як суди працюють із цифровими слідами, як дослідити установу на окупованій території та як перевірити скриншот нібито видаленої статті.",
+  "editorial_frame": {
+    "what_this_is": "Editorial digest for 28 December 2026. Source dates appear on each card.",
+    "what_this_is_not": "An independent investigation or judicial finding."
+  },
+  "rubric_map": [
+    "⚖ ️ / |",
+    "🇺 🇦 / |",
+    "🧭 | / T",
+    "🗺 ️ / |"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Source window 23–28 December 2026. Preserve attribution and reporting cutoffs."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "⚖",
+      "rubric_en": "️",
+      "rubric_uk": "|",
+      "source_name": "Радіо Свобода / Ukraine Justice Report",
+      "source_url": "https://www.radiosvoboda.org/amp/voyenni-zlochyny-rosiyi-sudy-media/33928185.html",
+      "source_date_label_en": "26 December",
+      "source_date_label_uk": "26 грудня",
+      "tags": [
+        "ukraine",
+        "courts",
+        "verification"
+      ],
+      "title_uk": "Що залишається у справі, коли місце злочину недоступне",
+      "title_en": "What remains in a case when the scene is inaccessible?",
+      "what_happened_uk": "У матеріалі Радіо Свобода про українські суди йдеться про роботу прокурорів із супутниковими знімками, відео та геолокацією. Частину речових доказів втрачено, а свідки виїхали за кордон.",
+      "what_happened_en": "Radio Free Europe/Radio Liberty examined how Ukrainian prosecutors use satellite imagery, video and geolocation when physical evidence has been lost and witnesses have moved abroad.",
+      "why_it_matters_uk": "Одне провадження може охоплювати десятки потерпілих і кількох обвинувачених. Порівнювати ці підсумки напряму некоректно.",
+      "why_it_matters_en": "A single proceeding can involve many victims and several defendants. Each total answers a different question.",
+      "how_to_use_uk": "Для судового репортажу випишіть окремо твердження прокурора, матеріал на його підтримку, заперечення захисту й оцінку суду. Позначте заочний розгляд.",
+      "how_to_use_en": "For each claim, log the prosecution’s exhibit, any defence challenge and the court’s assessment. Flag trials held in absentia.",
+      "limits_uk": "Огляд практики пояснює труднощі доказування. Висновки щодо конкретної справи перевіряйте за текстом рішення.",
+      "limits_en": "The review describes recurring obstacles. Consult the ruling for findings in a particular case."
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🇺",
+      "rubric_en": "🇦",
+      "rubric_uk": "|",
+      "source_name": "Центр журналістських розслідувань",
+      "source_url": "https://investigator.org.ua/ua/investigations/288418/",
+      "source_date_label_en": "26 December",
+      "source_date_label_uk": "26 грудня",
+      "tags": [
+        "ukraine",
+        "occupation",
+        "children"
+      ],
+      "title_uk": "Як дослідити мережу «ВОИН», захистивши дітей",
+      "title_en": "Investigating the VOIN network while protecting children",
+      "what_happened_uk": "ЦЖР дослідив, як російський центр «ВОИН» залучає підлітків на окупованій частині Херсонщини до військової підготовки. Журналісти описали історію центру й організацію його місцевої філії.",
+      "what_happened_en": "The Centre for Investigative Journalism examined how Russia’s VOIN programme involves teenagers in military training in occupied Kherson region. Reporters traced the organisation’s history and the role of its local branch.",
+      "why_it_matters_uk": "Публічні заяви про масштаби програми можна перевіряти за історією установ і звітами про окремі набори.",
+      "why_it_matters_en": "Institutional records and cohort reports provide a way to test publicity claims about the programme’s scale.",
+      "how_to_use_uk": "Побудуйте хронологію реєстрації, відкриття філії та звітів про навчання. Для кожного показника з’ясуйте, чи рахували учасників, чи відвідування.",
+      "how_to_use_en": "Build a timeline of registration, branch opening and training reports. Establish whether each figure counts participants or attendances.",
+      "limits_uk": "Кілька поїздок однієї дитини можуть збільшити підсумок. Не публікуйте імен, облич чи приватного листування неповнолітніх.",
+      "limits_en": "Repeat attendance may inflate totals. Withhold minors’ names, faces and private communications."
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "|",
+      "rubric_uk": "T",
+      "source_name": "OCCRP",
+      "source_url": "https://www.occrp.org/en/news/lebanon-judge-indicts-over-50-former-top-officials-over-2020-beirut-blast",
+      "source_date_label_en": "24 December",
+      "source_date_label_uk": "24 грудня",
+      "tags": [
+        "court records",
+        "accountability",
+        "lebanon"
+      ],
+      "title_uk": "Бейрут. Що означають дві цифри в одному обвинуваченні",
+      "title_en": "Beirut’s indictment has two different counts",
+      "what_happened_uk": "За даними OCCRP, у справі про вибух у порту Бейрута обвинувачення висунуто понад 60 особам та організаціям. Серед них понад 50 колишніх високопосадовців.",
+      "what_happened_en": "OCCRP reported that the Beirut port blast indictment covers more than 60 people and entities, including over 50 former senior officials.",
+      "why_it_matters_uk": "Обидві цифри описують той самий документ. Вужча категорія входить до ширшої.",
+      "why_it_matters_en": "Both figures describe the same filing. Former officials form a subset of all parties charged.",
+      "how_to_use_uk": "У судовій базі розділіть осіб та організації. Позначте роль кожного фігуранта і стадію розгляду на дату документа.",
+      "how_to_use_en": "Classify people and organisations separately. Record each party’s role and procedural status as of the filing date.",
+      "limits_uk": "Обвинувальний документ викладає позицію обвинувачення. Вини фігурантів він не встановлює.",
+      "limits_en": "The filing sets out allegations. Guilt remains for the court to determine."
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "|",
+      "rubric_uk": "T",
+      "source_name": "Full Fact",
+      "source_url": "https://fullfact.org/culture-and-society/bill-gates-hasnt-warned-enjoy-your-last-christmas/",
+      "source_date_label_en": "23 December",
+      "source_date_label_uk": "23 грудня",
+      "tags": [
+        "web archives",
+        "fact checking",
+        "screenshots"
+      ],
+      "title_uk": "Скриншот є. Чи існувала стаття?",
+      "title_en": "A screenshot survives. Did the article exist?",
+      "what_happened_uk": "Full Fact перевірила скриншот нібито видаленого допису Білла Гейтса. Редакція не знайшла надійних підтверджень публікації в блозі, архівах чи незалежних медіа й простежила поширення зображення на іншому сайті.",
+      "what_happened_en": "Full Fact investigated a screenshot attributed to Bill Gates. It found no reliable trace of the alleged post on his blog, in archives or in independent coverage, and traced the claim to a separate publication.",
+      "why_it_matters_uk": "Дата на скриншоті й дата першої знайденої згадки можуть належати до різних історій.",
+      "why_it_matters_en": "The date printed on an image and the earliest verifiable appearance of that image can tell different stories.",
+      "how_to_use_uk": "Шукайте точний заголовок і характерну фразу окремо. Запишіть, де знайдено текст, де лише картинку, а де посилання на оригінал.",
+      "how_to_use_en": "Search the headline and a distinctive phrase separately. Log which sources supply text, an image or a direct link to the original.",
+      "limits_uk": "Вебархів міг пропустити короткочасну публікацію. Висновок спирається на сукупність перевірок.",
+      "limits_en": "Web archives can miss short-lived pages. The conclusion depends on the combined checks."
+    },
+    {
+      "theme": "global",
+      "emoji": "🗺",
+      "rubric_en": "️",
+      "rubric_uk": "|",
+      "source_name": "Bellingcat",
+      "source_url": "https://challenge.bellingcat.com/december-2026/",
+      "source_date_label_en": "December 2026 · daily series",
+      "source_date_label_uk": "Грудень 2026 · щоденна серія",
+      "tags": [
+        "geolocation",
+        "training",
+        "visual verification"
+      ],
+      "title_uk": "Практикум. Де стояв фотограф?",
+      "title_en": "Practice locating the photographer",
+      "what_happened_uk": "У грудневому календарі Bellingcat щодня з’являється фотографія. Щоб розв’язати завдання, треба позначити квадрат карти, з якого зроблено знімок.",
+      "what_happened_en": "Bellingcat’s December calendar offers a daily photograph. Solving it requires selecting the map square from which the picture was taken.",
+      "why_it_matters_uk": "Упізнати будівлю простіше, ніж пояснити взаємне розташування деталей переднього та заднього планів.",
+      "why_it_matters_en": "Recognising a landmark is easier than explaining how foreground and background features line up.",
+      "how_to_use_uk": "Перед відповіддю запишіть дві можливі точки огляду і знайдіть деталь, яка виключає одну з них. Обміняйтеся поясненнями з колегою.",
+      "how_to_use_en": "Before submitting, write down two possible viewpoints and identify a detail that rules one out. Compare your reasoning with a colleague.",
+      "limits_uk": "Календар перевіряє вибір квадрата. Дату, походження й автентичність реального знімка доведеться встановлювати окремо.",
+      "limits_en": "The calendar tests grid selection. Real-world photographs also require date, provenance and authenticity checks."
+    }
+  ]
+}
