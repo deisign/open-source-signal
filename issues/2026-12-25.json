@@ -1,0 +1,182 @@
+{
+  "issue_number": "194",
+  "date_iso": "2026-12-25",
+  "date_label_en": "25 December 2026",
+  "date_label_uk": "25 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Before official confirmation",
+  "subtitle_uk": "Коли про полон уже відомо",
+  "dek_en": "Ukraine’s captivity records, a press freedom tally and a satellite calibration notice all turn on how observations enter a dataset.",
+  "dek_uk": "Що означають 989 записів у системі Коордштабу, як ІМІ рахує порушення і чому на супутниковому знімку може бракувати даних.",
+  "editorial_frame": {
+    "what_this_is": "Editorial digest for 25 December 2026. Source dates appear on each card.",
+    "what_this_is_not": "An independent investigation or judicial finding."
+  },
+  "rubric_map": [
+    "📋 | / L",
+    "🇺 🇦 / |",
+    "🛡 ️ / |",
+    "🔎 | / A",
+    "🗺 ️ / |"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Source window 22–25 December 2026. Preserve attribution and reporting cutoffs."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "📋",
+      "rubric_en": "|",
+      "rubric_uk": "L",
+      "source_name": "ZMINA / Координаційний штаб",
+      "source_url": "https://zmina.info/news/koordynaczijnyj-shtab-zaproponuvav-obminyaty-vijskovopolonenyh-za-formuloyu-vsih-na-vsih/",
+      "source_date_label_en": "25 December",
+      "source_date_label_uk": "25 грудня",
+      "tags": [
+        "ukraine",
+        "captivity",
+        "verification"
+      ],
+      "title_uk": "989 військових у категорії «Полон (інші джерела)»",
+      "title_en": "Ukraine has evidence of captivity for 989 service members awaiting formal confirmation",
+      "what_happened_uk": "Станом на 25 грудня Коордштаб мав відомості про полон 989 українських військових, щодо яких росія ще не передала підтвердження через МКЧХ. Україна запропонувала їх обміняти.",
+      "what_happened_en": "On 25 December Ukraine’s Coordination Headquarters said it had evidence that 989 service members were in Russian captivity without confirmation from Russia through the ICRC. Ukraine proposed an exchange.",
+      "why_it_matters_uk": "У 5 716 випадках із 12 343 офіційно підтверджених Україна отримала відомості про полон раніше з інших джерел.",
+      "why_it_matters_en": "In 5,716 of the 12,343 cases formally confirmed to date, Ukraine already had information from other sources.",
+      "how_to_use_uk": "Зберігайте окремо дату першого повідомлення, дату підтвердження через МКЧХ і дату повернення. Для публікації достатньо зведених даних.",
+      "how_to_use_en": "Keep separate dates for the first report, formal notification and return. Publish aggregate figures.",
+      "limits_uk": "989 — залишок на конкретну дату. Його не можна додавати до історичних підсумків. Про домовленість щодо обміну ще не йдеться.",
+      "limits_en": "The 989 figure is a snapshot. Adding it to historical totals would mix different measures. The proposal does not establish an agreement."
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "📋",
+      "rubric_en": "|",
+      "rubric_uk": "L",
+      "source_name": "ZMINA / Харківська правозахисна група",
+      "source_url": "https://zmina.info/news/u-2026-roczi-z-rosijskogo-polonu-ne-zvilnyly-zhodnoyi-ukrayinky-harkivska-pravozahysna-grupa/",
+      "source_date_label_en": "24 December",
+      "source_date_label_uk": "24 грудня",
+      "tags": [
+        "ukraine",
+        "captivity",
+        "women"
+      ],
+      "title_uk": "Кого не видно в загальній цифрі повернень",
+      "title_en": "Whom an overall return figure can hide",
+      "what_happened_uk": "За словами директора ХПГ Євгена Захарова, від початку року до 24 грудня з російського полону не повернули жодної українки. За 2025 рік він назвав шість звільнених жінок.",
+      "what_happened_en": "Kharkiv Human Rights Protection Group director Yevhen Zakharov reported no Ukrainian women released from Russian captivity in 2026 by 24 December. He reported six in 2025.",
+      "why_it_matters_uk": "Загальна кількість повернень може зростати, навіть коли окрема група роками чекає на звільнення.",
+      "why_it_matters_en": "An overall increase in returns can obscure a prolonged wait for a particular group.",
+      "how_to_use_uk": "У таблиці повернень розділіть військових і цивільних. Для кожної групи позначте, де джерело вказує нуль, а де взагалі не подає розподілу.",
+      "how_to_use_en": "Separate civilian and military returns. Mark explicit zeroes differently from categories the source did not report.",
+      "limits_uk": "Це заява правозахисника на дату виступу. Оцінки кількості утримуваних жінок потребують окремої перевірки.",
+      "limits_en": "This is a dated statement by a human rights advocate. Estimates of women still held require separate corroboration."
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🇺",
+      "rubric_en": "🇦",
+      "rubric_uk": "|",
+      "source_name": "Інститут масової інформації",
+      "source_url": "https://imi.org.ua/monitorings/za-chotyry-roky-j-desyat-misyatsiv-povnomasshtabnoyi-vijny-rf-skoyila-1002-zlochyny-proty-zhurnalistiv-i-media",
+      "source_date_label_en": "24 December",
+      "source_date_label_uk": "24 грудня",
+      "tags": [
+        "ukraine",
+        "press freedom",
+        "monitoring"
+      ],
+      "title_uk": "Що стоїть за цифрою 1 002 у моніторингу ІМІ",
+      "title_en": "What IMI counted in 1,002 recorded incidents",
+      "what_happened_uk": "ІМІ повідомив про 1 002 злочини росії проти журналістів і медіа від початку повномасштабного вторгнення. За період з 24 листопада до 24 грудня інститут додав дев’ять випадків.",
+      "what_happened_en": "Ukraine’s Institute of Mass Information recorded 1,002 Russian violations against journalists and media outlets since the full-scale invasion began, including nine cases reported for 24 November to 24 December.",
+      "why_it_matters_uk": "До моніторингу входять і погрози журналістам, і пошкодження редакцій, і кібератаки. Одиницею обліку є випадок.",
+      "why_it_matters_en": "The series covers threats, damage to newsrooms and cyberattacks. Its unit is an incident.",
+      "how_to_use_uk": "Для графіка динаміки беріть показник за період. Загальний підсумок залиште для перевірки ймовірних уточнень заднім числом.",
+      "how_to_use_en": "Plot the period count. Use the cumulative series to check for retrospective revisions.",
+      "limits_uk": "З підсумку не можна вивести кількість унікальних потерпілих або судових вироків.",
+      "limits_en": "The total cannot establish the number of distinct victims or convictions."
+    },
+    {
+      "theme": "global",
+      "emoji": "🛡",
+      "rubric_en": "️",
+      "rubric_uk": "|",
+      "source_name": "OCCRP / Inside Story",
+      "source_url": "https://www.occrp.org/en/news/documents-link-greek-spy-agency-to-predator-spyware",
+      "source_date_label_en": "22 December",
+      "source_date_label_uk": "22 грудня",
+      "tags": [
+        "surveillance",
+        "contracts",
+        "attribution"
+      ],
+      "title_uk": "Хто значиться замовником Predator у Греції",
+      "title_en": "Who was listed as the Greek customer for Predator?",
+      "what_happened_uk": "В апеляційному суді Афін захист представив угоду, де грецьку розвідку EYP зазначено як погодженого замовника Predator. Декларація кінцевого користувача називає службу єдиним користувачем.",
+      "what_happened_en": "Defence lawyers in an Athens appeal presented an agreement naming Greek intelligence agency EYP as the approved customer for Predator. An end-user declaration lists it as the sole user.",
+      "why_it_matters_uk": "В одному пакеті документів продавець, посередник і користувач виконують різні ролі.",
+      "why_it_matters_en": "A single procurement file can distinguish the vendor, reseller and end user.",
+      "how_to_use_uk": "Випишіть сторони кожного документа, його дату й того, хто подав його суду. Для тверджень про фактичне застосування заведіть окремий перелік доказів.",
+      "how_to_use_en": "Record each document’s date, parties and submitting party. Keep a separate evidence list for claims of actual use.",
+      "limits_uk": "Угода не встановлює, хто санкціонував стеження за конкретною людиною.",
+      "limits_en": "The agreement cannot establish who authorised surveillance of any individual."
+    },
+    {
+      "theme": "global",
+      "emoji": "🔎",
+      "rubric_en": "|",
+      "rubric_uk": "A",
+      "source_name": "Full Fact",
+      "source_url": "https://fullfact.org/culture-and-society/viral-christmas-drone-show-ai/",
+      "source_date_label_en": "22 December",
+      "source_date_label_uk": "22 грудня",
+      "tags": [
+        "verification",
+        "synthetic media",
+        "geolocation"
+      ],
+      "title_uk": "Різдвяне шоу над Темзою видав міський краєвид",
+      "title_en": "The London skyline gave away a fabricated Christmas show",
+      "what_happened_uk": "Full Fact перевірила відео нібито різдвяного шоу над Тауерським мостом. Панорама не відповідала ракурсу з берега, а сервіс Meta виявив позначку синтетичного вмісту та збіг зі згенерованим звуком.",
+      "what_happened_en": "Full Fact checked a purported Christmas show over Tower Bridge. The skyline conflicted with the apparent viewpoint. Meta’s tool also reported an AI watermark and a match to synthetic audio.",
+      "why_it_matters_uk": "Перевірку перспективи можна повторити незалежно від доступу до сервісу Meta.",
+      "why_it_matters_en": "Readers can repeat the perspective check independently of Meta’s tool.",
+      "how_to_use_uk": "На стоп-кадрі позначте міст, ліхтарі й далекі будівлі. Зіставте їхній взаємний порядок із панорамами обох берегів.",
+      "how_to_use_en": "Mark the bridge, streetlights and distant buildings in a still. Compare their relative order with panoramas from each bank.",
+      "limits_uk": "Невідповідність ракурсу ставить під сумнів підпис. Спосіб створення відео потребує додаткових ознак.",
+      "limits_en": "A viewpoint mismatch challenges the caption. Identifying how the clip was produced takes additional evidence."
+    },
+    {
+      "theme": "global",
+      "emoji": "🗺",
+      "rubric_en": "️",
+      "rubric_uk": "|",
+      "source_name": "Copernicus Data Space Ecosystem",
+      "source_url": "https://dataspace.copernicus.eu/news/2026-12-22-copernicus-sentinel-3b-unavailability-notice-lunar-calibration-planned-24-december",
+      "source_date_label_en": "22 December",
+      "source_date_label_uk": "22 грудня",
+      "tags": [
+        "satellite imagery",
+        "metadata",
+        "quality"
+      ],
+      "title_uk": "Чому варто читати журнал роботи супутника",
+      "title_en": "Read the satellite service notices before interpreting gaps",
+      "what_happened_uk": "Copernicus попередив, що під час запланованого на 24 грудня калібрування Sentinel-3B за Місяцем якість кількох типів даних могла погіршитися. Для різних приладів указано різні проміжки.",
+      "what_happened_en": "Copernicus warned that a scheduled lunar calibration of Sentinel-3B on 24 December could degrade several data products. The affected intervals varied by instrument.",
+      "why_it_matters_uk": "Технічна перерва може створити видиму зміну в часовому ряді.",
+      "why_it_matters_en": "Instrument operations can introduce an apparent change in a time series.",
+      "how_to_use_uk": "Звірте час знімання в UTC, назву приладу та позначки якості продукту з повідомленням оператора. Збережіть його поруч із даними.",
+      "how_to_use_en": "Match the UTC acquisition time, instrument and product quality flags to the operator notice. Archive it with the data.",
+      "limits_uk": "Попередження описує очікуваний вплив. Якість конкретного спостереження перевіряють за його метаданими.",
+      "limits_en": "The notice describes expected effects. Check the metadata for the individual observation."
+    }
+  ]
+}
