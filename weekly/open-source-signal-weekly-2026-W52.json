@@ -1,0 +1,330 @@
+{
+  "issue_number": "W52",
+  "slug": "open-source-signal-weekly-2026-W52",
+  "output_name": "open-source-signal-weekly-2026-W52.html",
+  "date_iso": "2026-12-27",
+  "week_label_en": "21–27 December 2026",
+  "week_label_uk": "21–27 грудня 2026",
+  "title_en": "Open Source Signal Weekly",
+  "title_uk": "Тижневий сигнал відкритих джерел",
+  "subtitle_en": "What the register leaves out",
+  "subtitle_uk": "Що лишається за межами реєстру",
+  "dek_en": "Delayed captivity notifications, missing footage and ageing newsroom contacts. Two casefiles and a practical exercise in comparing tables.",
+  "dek_uk": "Запізнілі підтвердження полону, відсутні відеозаписи й застарілі контакти редакцій. Два розбори та практикум із порівняння таблиць.",
+  "editorial_frame": {
+    "what_this_is": "An editorial synthesis of reporting and methods from 21–27 December 2026.",
+    "what_this_is_not": "An independent census or forensic determination."
+  },
+  "rubric_map": [
+    "📡 Signal of the Week / Сигнал тижня",
+    "🔎 Casefiles I & II / Розбори кейсів I та II",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🕯️ Losses, Captivity & Missing / Втрати, полон, зниклі",
+    "🧭 Tradecraft / Методика",
+    "🛡️ Risk Watch / Межі й ризики",
+    "🧰 Toolbox / Інструментарій"
+  ],
+  "editorial_note_en": "Suppose a register shrinks by one person in a week. Can we report that someone came home? In a captivity register, formal notification alone could move a record into another category while the person remains captive. This week we examine how a date, a source and a reason for a change can alter the story behind a number.",
+  "editorial_note_uk": "Уявіть, що за тиждень кількість людей у реєстрі зменшилася на одну особу. Чи можна написати, що хтось повернувся додому? У випадку з обліком полону достатньо, щоб надійшло офіційне підтвердження і запис перейшов до іншої категорії. Людина все ще може бути в неволі. Цього тижня ми простежили, як змінюється сенс повідомлення, коли поруч із числом з’являються дата, джерело і причина зміни.",
+  "items": [
+    {
+      "rubric_key": "signal",
+      "emoji": "📡",
+      "rubric_en": "Signal of the Week",
+      "rubric_uk": "Сигнал тижня",
+      "source_line_en": "ZMINA / Координаційний штаб · ZMINA",
+      "source_line_uk": "ZMINA / Координаційний штаб · ZMINA",
+      "tags": [
+        "ukraine",
+        "captivity",
+        "verification",
+        "missing persons",
+        "identification"
+      ],
+      "title_uk": "Коли підтвердження запізнюється",
+      "title_en": "When confirmation arrives late",
+      "what_happened_uk": "У 5 716 випадках українська сторона мала відомості про полон ще до підтвердження через МКЧХ. На 25 грудня Коордштаб окремо обліковував 989 військових, щодо яких такого повідомлення від росії ще не було.",
+      "what_happened_en": "Ukraine already had information about 5,716 cases before formal notification through the ICRC. On 25 December its Coordination Headquarters separately counted 989 service members still awaiting that notification from Russia.",
+      "why_it_matters_uk": "З погляду родини, слідчого й установи, яка веде облік, перша достовірна звістка може припасти на різні дні.",
+      "why_it_matters_en": "A family, an investigator and a registry may each receive their first reliable information on a different day.",
+      "how_to_use_uk": "Замість перезаписувати статус, додайте подію з датою, джерелом і підставою зміни. Зберігайте попередню версію для перевірки.",
+      "how_to_use_en": "Append a dated event with its source and reason for the change. Keep the earlier version available for audit.",
+      "limits_uk": "Перший показник накопичений за весь період. Другий описує стан на одну дату. Вони не утворюють спільного підсумку.",
+      "limits_en": "One figure is historical and the other a snapshot. They cannot be summed into a single total."
+    },
+    {
+      "rubric_key": "method",
+      "emoji": "🔎",
+      "rubric_en": "Casefile I",
+      "rubric_uk": "Розбір кейсу I",
+      "source_line_en": "MIT Technology Review / Times of San Diego",
+      "source_line_uk": "MIT Technology Review / Times of San Diego",
+      "tags": [
+        "data journalism",
+        "surveillance accountability",
+        "open data",
+        "verification"
+      ],
+      "title_uk": "Чи існує запис, який мала б зробити камера?",
+      "title_en": "Does the footage exist?",
+      "what_happened_uk": "У розслідуванні загибелі мігрантів біля кордону США журналісти поєднали історичні дані, відповіді на запити та відомості про системи спостереження. Оприлюднений набір даних дозволяє поставити окреме питання до кожного висновку. Чи йдеться про можливість спостереження, чи хтось справді переглянув запис?",
+      "what_happened_en": "Reporters investigating migrant deaths near the US border combined historical data, records requests and information on surveillance systems. Their published dataset invites a question about each conclusion. Was observation possible, or did someone actually review footage?",
+      "why_it_matters_uk": "Між цими твердженнями є кілька ланок. Система мала працювати, створити запис і зберегти його до моменту запиту. Відповідь однієї установи може стосуватися лише останньої ланки.",
+      "why_it_matters_en": "Several conditions intervene. The system had to be operating, record the event and retain the file until it was requested. An agency response may address only the last condition.",
+      "how_to_use_uk": "Розділіть відповіді на запити за змістом. «Запис не створювали», «строк зберігання минув», «доступ обмежено» і «відповіді немає» мають залишатися різними значеннями. Порахуйте частку кожного серед усіх запитів.",
+      "how_to_use_en": "Code replies separately for no recording made, retention expired, access denied and no response. Report each category as a share of all requests, including unanswered ones.",
+      "limits_uk": "Це запропонована редакцією схема перевірки. Самої відсутності файла недостатньо, щоб стверджувати, що його навмисно знищили.",
+      "limits_en": "This coding scheme is our editorial proposal. A missing file alone cannot establish deliberate destruction."
+    },
+    {
+      "rubric_key": "method",
+      "emoji": "🔎",
+      "rubric_en": "Casefile II",
+      "rubric_uk": "Розбір кейсу II",
+      "source_line_en": "The Guardian / Hewa Network · Electronic Frontier Foundation / Surveillance Self-Defense",
+      "source_line_uk": "The Guardian / Hewa Network · Electronic Frontier Foundation / Surveillance Self-Defense",
+      "tags": [
+        "digital safety",
+        "journalists",
+        "source protection",
+        "attribution",
+        "investigator OPSEC"
+      ],
+      "title_uk": "Хто тепер читає редакційну скриньку?",
+      "title_en": "Who receives the newsroom’s tips now?",
+      "what_happened_uk": "The Intercept підтвердив компрометацію каналу Signal для зв’язку з джерелами. За повідомленням The Guardian, редакція не змогла незалежно підтвердити висновок Hewa Network про причетних. Для людини, яка збирається передати документи, найтерміновіше питання — чи можна сьогодні користуватися старим контактом.",
+      "what_happened_en": "The Intercept acknowledged a compromise of its Signal tip channel. The Guardian reported that the outlet could not independently confirm Hewa Network’s attribution. A source ready to share documents faces an immediate decision about whether an old contact still works safely.",
+      "why_it_matters_uk": "Контакт міг бути справжнім на дату публікації. Копії старих інструкцій у матеріалах редакції можуть залишатися доступними ще довго після зміни отримувача.",
+      "why_it_matters_en": "A contact may have been genuine when published. Copies of old instructions can circulate long after control of the destination changes.",
+      "how_to_use_uk": "Визначте, хто в редакції відповідає за сторінку контактів. Перевірте посилання зі старих статей і підготуйте коротке повідомлення про зміну каналу. Для перевірки скористайтеся нейтральним тестовим повідомленням без даних джерела.",
+      "how_to_use_en": "Assign an editor to maintain the contact page. Check links from older stories and prepare a short channel-change notice. Use a harmless test message containing no source information.",
+      "limits_uk": "З матеріалу не випливає, що всі повідомлення прочитала стороння особа або що зламано протокол Signal.",
+      "limits_en": "The reporting does not establish that every message was read by a third party or that the Signal protocol was broken."
+    },
+    {
+      "rubric_key": "verification",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "source_line_en": "ZMINA · Ministry of Defence of Ukraine",
+      "source_line_uk": "ZMINA · Ministry of Defence of Ukraine",
+      "tags": [
+        "ukraine",
+        "civilian captivity",
+        "accountability",
+        "documentation",
+        "evidence"
+      ],
+      "title_uk": "Одна справа, кілька процесуальних дат",
+      "title_en": "One case, several procedural dates",
+      "what_happened_uk": "ZMINA навела дані прокуратури про підозри 56 представникам російських пенітенціарних установ, передачу до суду справ щодо 31 особи та 13 засуджених.",
+      "what_happened_en": "ZMINA reported prosecution figures covering 56 Russian prison officials notified of suspicion, cases concerning 31 people sent to court and 13 people convicted.",
+      "why_it_matters_uk": "Людина може послідовно потрапити в усі три групи. Для обчислення частки вироків слід знати склад кожної групи.",
+      "why_it_matters_en": "A person can pass through all three stages. Calculating a conviction rate requires knowing which people belong to each cohort.",
+      "how_to_use_uk": "Прив’яжіть до номера провадження окремі дати процесуальних рішень. Позначте, чи набрав вирок законної сили.",
+      "how_to_use_en": "Link each procedural decision to the case number and date. Record whether the judgment is final.",
+      "limits_uk": "Наведені зведення не дозволяють відновити індивідуальні траєкторії справ.",
+      "limits_en": "The aggregates do not reveal individual case histories."
+    },
+    {
+      "rubric_key": "captivity",
+      "emoji": "🕯️",
+      "rubric_en": "Losses, Captivity & Missing",
+      "rubric_uk": "Втрати, полон, зниклі",
+      "source_line_en": "Mediazona · ZMINA / Crimea Global",
+      "source_line_uk": "Mediazona · ZMINA / Crimea Global",
+      "tags": [
+        "ukraine",
+        "russian losses",
+        "statistics",
+        "verification",
+        "foreign recruitment"
+      ],
+      "title_uk": "Поіменний список і оцінка масштабу",
+      "title_en": "Named lists and estimates of scale",
+      "what_happened_uk": "Медіазона пояснила різницю між поіменним списком російських втрат і модельною оцінкою. У матеріалі ZMINA про Кенію різні показники наводили родини зниклих та уряд.",
+      "what_happened_en": "Mediazona distinguished named Russian military deaths from statistical estimates. In ZMINA’s report on Kenya, families and the government described different populations.",
+      "why_it_matters_uk": "У першому випадку різняться способи підрахунку. У другому треба ще встановити, кого включили до кожної групи.",
+      "why_it_matters_en": "The first comparison turns on method. The second also requires identifying who qualified for each count.",
+      "how_to_use_uk": "Під кожною цифрою вкажіть категорію, дату зрізу, спосіб перевірки та правила видалення дублів.",
+      "how_to_use_en": "Annotate each figure with its population, cutoff date, verification method and deduplication rules.",
+      "limits_uk": "Різниця двох підсумків не дає надійної оцінки кількості неврахованих людей.",
+      "limits_en": "Subtracting these totals cannot reliably estimate how many people were missed."
+    },
+    {
+      "rubric_key": "method",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "source_line_en": "OCCRP / Schemes · Global Witness",
+      "source_line_uk": "OCCRP / Schemes · Global Witness",
+      "tags": [
+        "ukraine",
+        "financial investigations",
+        "ownership",
+        "accountability",
+        "lobbying"
+      ],
+      "title_uk": "Який зв’язок підтверджує документ?",
+      "title_en": "Which relationship does a document establish?",
+      "what_happened_uk": "У розслідуванні про Дубай журналісти зіставили майнові записи з українськими провадженнями. Global Witness відстежила зміни в лобістських деклараціях щодо нафтової угоди.",
+      "what_happened_en": "Reporters compared Dubai property records with Ukrainian proceedings. Global Witness traced amendments to lobbying disclosures concerning an oil deal.",
+      "why_it_matters_uk": "У графі зв’язків одна лінія може приховати відмінність між власністю, представництвом і джерелом платежу.",
+      "why_it_matters_en": "An unlabelled edge can collapse ownership, representation and payment into one ambiguous relationship.",
+      "how_to_use_uk": "Підпишіть кожну лінію дієсловом із документа. Додайте дату дії та дату оприлюднення уточнення.",
+      "how_to_use_en": "Give each edge a verb supported by the record. Add the effective date and the publication date of any amendment.",
+      "limits_uk": "Майновий запис не пояснює походження коштів. Сам факт лобіювання не доводить порушення.",
+      "limits_en": "Property records leave the source of funds open. Lobbying alone does not establish wrongdoing."
+    },
+    {
+      "rubric_key": "risk",
+      "emoji": "🛡️",
+      "rubric_en": "Risk Watch",
+      "rubric_uk": "Межі й ризики",
+      "source_line_en": "Full Fact · Copernicus Data Space Ecosystem",
+      "source_line_uk": "Full Fact · Copernicus Data Space Ecosystem",
+      "tags": [
+        "verification",
+        "synthetic media",
+        "geolocation",
+        "satellite imagery",
+        "metadata"
+      ],
+      "title_uk": "Два способи перевірити дивне зображення",
+      "title_en": "Two ways to question an unusual image",
+      "what_happened_uk": "Для відео з Лондона Full Fact перевірила перспективу. Для супутникових даних Sentinel-3B оператор заздалегідь попередив про ризик погіршення якості під час калібрування.",
+      "what_happened_en": "Full Fact checked perspective in a London video. For Sentinel-3B data, the operator warned in advance of possible quality degradation during calibration.",
+      "why_it_matters_uk": "В одному випадку перевірка починається з геометрії сцени, в іншому — з умов роботи приладу.",
+      "why_it_matters_en": "One inquiry starts with scene geometry, the other with instrument conditions.",
+      "how_to_use_uk": "Запишіть альтернативне пояснення аномалії й перевірку, яка могла б його виключити.",
+      "how_to_use_en": "Write down a competing explanation for the anomaly and a test that could rule it out.",
+      "limits_uk": "Окрема аномалія не встановлює наміру ввести аудиторію в оману.",
+      "limits_en": "A single anomaly cannot establish intent to deceive."
+    },
+    {
+      "rubric_key": "tools",
+      "emoji": "🧰",
+      "rubric_en": "Toolbox",
+      "rubric_uk": "Інструментарій",
+      "source_line_en": "daff · sqlite-utils",
+      "source_line_uk": "daff · sqlite-utils",
+      "tags": [
+        "tool-radar",
+        "data quality",
+        "daff",
+        "sqlite-utils"
+      ],
+      "title_uk": "Три рядки до і після",
+      "title_en": "Three rows before and after",
+      "what_happened_uk": "У навчальних даних редакції з трьох записів один зберігся, другий змінив статус, третій зник. Додався новий запис.",
+      "what_happened_en": "Of three synthetic records, one stayed unchanged, one changed status and one disappeared. A new record took its place.",
+      "why_it_matters_uk": "Зведений підсумок залишився незмінним. Порівняння версій виявило три зміни.",
+      "why_it_matters_en": "The total held steady while a comparison revealed three changes.",
+      "how_to_use_uk": "За допомогою daff зіставте рядки. У SQLite перевірте розподіл за статусом до і після оновлення.",
+      "how_to_use_en": "Compare rows with daff. In SQLite, check status distributions before and after the update.",
+      "limits_uk": "Приклад вигаданий. У реальному реєстрі пояснення змін потребує консультації з розпорядником даних.",
+      "limits_en": "This is a synthetic example. Ask the data custodian to explain changes in a real register."
+    }
+  ],
+  "reading_list": [
+    {
+      "title": "989 військових у категорії «Полон (інші джерела)» / Ukraine has evidence of captivity for 989 service members awaiting formal confirmation",
+      "href": "https://zmina.info/news/koordynaczijnyj-shtab-zaproponuvav-obminyaty-vijskovopolonenyh-za-formuloyu-vsih-na-vsih/",
+      "note": "ZMINA / Координаційний штаб"
+    },
+    {
+      "title": "Від заяви про зникнення до ідентифікації / From a missing-person report to identification",
+      "href": "https://zmina.info/news/yak-pid-chas-vijny-rozsliduyut-znyknennya-lyudej-slidcha-policziyi-lvivshhyny-poyasnyla-shho-vidbuvayetsya-pislya-zvernennya-rodyny/",
+      "note": "ZMINA"
+    },
+    {
+      "title": "Потенційна видимість — ще не доказ існування запису / Potential visibility is not evidence of a recording",
+      "href": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+      "note": "MIT Technology Review / Times of San Diego"
+    },
+    {
+      "title": "Шифрований канал не обов’язково справжній / An encrypted channel is not necessarily an authentic channel",
+      "href": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+      "note": "The Guardian / Hewa Network"
+    },
+    {
+      "title": "Режим блокування: менше ризиків, але не імунітет / Lockdown Mode: reduced exposure, not immunity",
+      "href": "https://ssd.eff.org/module/how-to-enable-lockdown-mode-on-iphone",
+      "note": "Electronic Frontier Foundation / Surveillance Self-Defense"
+    },
+    {
+      "title": "Архітектура цивільного полону / The architecture of civilian captivity",
+      "href": "https://zmina.info/en/news-en/ukraine-names-56-russian-prison-officials-as-suspects-over-torture-and-deaths-of-civilian-captives/",
+      "note": "ZMINA"
+    },
+    {
+      "title": "Як інформація стає судовим доказом / From recorded material to court evidence",
+      "href": "https://mod.gov.ua/en/news/ukraine-war-crimes-evidence-frontline-to-court",
+      "note": "Ministry of Defence of Ukraine"
+    },
+    {
+      "title": "Поіменний облік і статистична оцінка втрат — не одне й те саме / The difference between named deaths and statistical estimates",
+      "href": "https://en.zona.media/article/2026/12/18/russian_losses_2026",
+      "note": "Mediazona"
+    },
+    {
+      "title": "Вербування кенійців: чому різняться обліки зниклих / Kenyan recruitment: competing counts of missing people",
+      "href": "https://zmina.info/en/columns-en/the-price-of-an-african-life-is-7500-how-russia-recruits-kenyans/",
+      "note": "ZMINA / Crimea Global"
+    },
+    {
+      "title": "Нерухомість у Дубаї та українські корупційні справи / Dubai property records and Ukrainian corruption cases",
+      "href": "https://www.occrp.org/en/investigation/how-ukrainians-accused-of-corruption-at-home-snapped-up-luxury-real-estate-in-dubai",
+      "note": "OCCRP / Schemes"
+    },
+    {
+      "title": "Лобістські декларації як документальний слід / Lobbying records as a documentary trail",
+      "href": "https://globalwitness.org/en/campaigns/fossil-fuels/businessmen-venezuela-oil-deal-sanctions-buster-fraudster/",
+      "note": "Global Witness"
+    },
+    {
+      "title": "Різдвяне шоу над Темзою видав міський краєвид / The London skyline gave away a fabricated Christmas show",
+      "href": "https://fullfact.org/culture-and-society/viral-christmas-drone-show-ai/",
+      "note": "Full Fact"
+    },
+    {
+      "title": "Чому варто читати журнал роботи супутника / Read the satellite service notices before interpreting gaps",
+      "href": "https://dataspace.copernicus.eu/news/2026-12-22-copernicus-sentinel-3b-unavailability-notice-lunar-calibration-planned-24-december",
+      "note": "Copernicus Data Space Ecosystem"
+    },
+    {
+      "title": "daff · різниця між версіями / daff · compare two snapshots",
+      "href": "https://github.com/paulfitz/daff",
+      "note": "daff"
+    },
+    {
+      "title": "sqlite-utils · відтворюваний підрахунок / sqlite-utils · reproducible counts",
+      "href": "https://sqlite-utils.datasette.io/en/stable/",
+      "note": "sqlite-utils"
+    }
+  ],
+  "compact_sections": [
+    {
+      "rubric_key": "method",
+      "emoji": "🧭",
+      "title": "Before publication / Перед публікацією",
+      "short_title": "Questions for the editor / Запитання редактору",
+      "points": [
+        "Who enters the count? / Кого включено до підрахунку?",
+        "What changes a status? / Що змінює статус?",
+        "Which version did we use? / Яку версію ми використали?"
+      ]
+    },
+    {
+      "rubric_key": "risk",
+      "emoji": "🛡️",
+      "title": "Source safety / Захист джерел",
+      "short_title": "Contact audit / Перевірка контактів",
+      "points": [
+        "Check the current recipient / Перевірити отримувача",
+        "Update old links / Оновити старі посилання",
+        "Test with harmless data / Перевірити на нечутливих даних"
+      ]
+    }
+  ]
+}
