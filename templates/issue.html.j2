@@ -187,6 +187,9 @@
       color: #3d382f;
       font-size: 20px;
     }
+    .hero-uk.subtitle { font-family: var(--display-cyr); }
+    body.lang-both .hero-uk.subtitle { margin-top: 12px; }
+    body.lang-both .hero-uk.dek { margin-top: 8px; }
     .toolbar {
       position: sticky;
       top: 0;
@@ -354,6 +357,8 @@
     .lang-panel {
       padding: 10px 34px 16px 36px;
     }
+    body.lang-en .hero-uk,
+    body.lang-uk .hero-en,
     body.lang-en .lang-panel.uk,
     body.lang-en .rubric .uk,
     body.lang-uk .lang-panel.en,
@@ -699,10 +704,12 @@ footer .trust-links a:hover {
           <span class="pill">{{ issue['issue_type'] }}</span>
           <span class="pill">{{ issue['language_label'] }}</span>
         </div>
-        <h1>{{ issue['title_en'] }}</h1>
-        <p class="ua-masthead">{{ issue['title_uk'] }}</p>
-        <p class="subtitle">{{ issue['subtitle_en'] }}</p>
-        <p class="dek">{{ issue['dek_en'] }}</p>
+        <h1 class="hero-en" lang="en">{{ issue['title_en'] }}</h1>
+        <p class="ua-masthead hero-uk" lang="uk">{{ issue['title_uk'] }}</p>
+        <p class="subtitle hero-en" lang="en">{{ issue['subtitle_en'] }}</p>
+        {% if issue.get('subtitle_uk') %}<p class="subtitle hero-uk" lang="uk">{{ issue['subtitle_uk'] }}</p>{% endif %}
+        <p class="dek hero-en" lang="en">{{ issue['dek_en'] }}</p>
+        {% if issue.get('dek_uk') %}<p class="dek hero-uk" lang="uk">{{ issue['dek_uk'] }}</p>{% endif %}
       </div>
     </div>
   </header>
