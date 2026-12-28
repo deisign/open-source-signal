@@ -1,0 +1,178 @@
+{
+  "issue_number": "195",
+  "date_iso": "2026-12-26",
+  "date_label_en": "26 December 2026",
+  "date_label_uk": "26 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Tool Radar",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Three rows yesterday, three today. What changed?",
+  "subtitle_uk": "Три рядки вчора, три сьогодні. Що змінилося?",
+  "dek_en": "Two sample tables contain three records each. Only one survived unchanged. Six tools for checking public registers.",
+  "dek_uk": "У двох навчальних таблицях по три записи. Лише один лишився без змін. Шість інструментів для перевірки відкритих реєстрів.",
+  "editorial_frame": {
+    "what_this_is": "Six tools for auditing public datasets, illustrated with synthetic records.",
+    "what_this_is_not": "A release calendar or a performance benchmark."
+  },
+  "rubric_map": [
+    "🧰 | / T"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Tested on synthetic data: csvkit, VisiData, daff and sqlite-utils. Miller and qsv reviewed from documentation."
+  ],
+  "items": [
+    {
+      "theme": "investigations",
+      "emoji": "🧰",
+      "rubric_en": "|",
+      "rubric_uk": "T",
+      "source_name": "csvkit",
+      "source_url": "https://csvkit.readthedocs.io/en/latest/",
+      "source_date_label_en": "Editorial selection, 26 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 26 грудня 2026",
+      "tags": [
+        "tool-radar",
+        "data quality",
+        "csvkit"
+      ],
+      "title_uk": "csvkit · контрольна кількість",
+      "title_en": "csvkit · establish a baseline",
+      "what_happened_uk": "Команда csvstat --count повернула 3 для першої навчальної таблиці. У ній є два стовпці — код запису та статус.",
+      "what_happened_en": "Running csvstat --count on the first sample returned 3. The file has two columns, a record ID and a status.",
+      "why_it_matters_uk": "Після імпорту варто перевірити, скільки рядків прочитала програма.",
+      "why_it_matters_en": "A baseline helps catch records lost during import.",
+      "how_to_use_uk": "Порахуйте записи до й після перетворення. Збережіть результат із назвою файла й датою вивантаження.",
+      "how_to_use_en": "Count records before and after conversion. Log the filename and export date alongside the result.",
+      "limits_uk": "Однакові підсумки сумісні з повною заміною вмісту.",
+      "limits_en": "Even a complete replacement can leave the count unchanged."
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🧰",
+      "rubric_en": "|",
+      "rubric_uk": "T",
+      "source_name": "VisiData",
+      "source_url": "https://www.visidata.org/",
+      "source_date_label_en": "Editorial selection, 26 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 26 грудня 2026",
+      "tags": [
+        "tool-radar",
+        "data quality",
+        "visidata"
+      ],
+      "title_uk": "VisiData · огляд таблиці",
+      "title_en": "VisiData · inspect the table",
+      "what_happened_uk": "У навчальному прикладі VisiData перенесла три записи з CSV до TSV, зберігши коди A, B і C та відповідні статуси.",
+      "what_happened_en": "VisiData converted the three sample rows from CSV to TSV, preserving IDs A, B and C with their statuses.",
+      "why_it_matters_uk": "В огляді стовпця легше помітити рідкісні написання однієї категорії.",
+      "why_it_matters_en": "A column frequency view brings uncommon spellings to the surface.",
+      "how_to_use_uk": "Перегляньте частоти статусів і поверніться до рядків із незвичними значеннями. Збережіть вихідний файл окремо.",
+      "how_to_use_en": "Inspect status frequencies and return to rows with unusual values. Keep a separate original.",
+      "limits_uk": "Перевірили перетворення формату. Рідкісне значення може бути цілком коректним.",
+      "limits_en": "Our test covered conversion. A rare value may be legitimate."
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🧰",
+      "rubric_en": "|",
+      "rubric_uk": "T",
+      "source_name": "daff",
+      "source_url": "https://github.com/paulfitz/daff",
+      "source_date_label_en": "Editorial selection, 26 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 26 грудня 2026",
+      "tags": [
+        "tool-radar",
+        "data quality",
+        "daff"
+      ],
+      "title_uk": "daff · різниця між версіями",
+      "title_en": "daff · compare two snapshots",
+      "what_happened_uk": "У нашому тесті daff показав, що A лишився без змін, B змінив статус з open на closed, C зник, а D з’явився.",
+      "what_happened_en": "In our test daff showed A unchanged, B moving from open to closed, C removed and D added.",
+      "why_it_matters_uk": "За незмінного підсумку відбулися три різні зміни.",
+      "why_it_matters_en": "Three distinct changes left the total untouched.",
+      "how_to_use_uk": "Зіставте копії за стабільним кодом. Розділіть додані й вилучені рядки та виправлення в наявних записах.",
+      "how_to_use_en": "Align snapshots using a stable key. Separate insertions and deletions from edits to existing rows.",
+      "limits_uk": "Зникнення рядка може пояснюватися фільтром експорту. Причину шукайте в описі реєстру.",
+      "limits_en": "An export filter can hide a row. Consult the register documentation before assigning a cause."
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🧰",
+      "rubric_en": "|",
+      "rubric_uk": "T",
+      "source_name": "sqlite-utils",
+      "source_url": "https://sqlite-utils.datasette.io/en/stable/",
+      "source_date_label_en": "Editorial selection, 26 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 26 грудня 2026",
+      "tags": [
+        "tool-radar",
+        "data quality",
+        "sqlite-utils"
+      ],
+      "title_uk": "sqlite-utils · відтворюваний підрахунок",
+      "title_en": "sqlite-utils · reproducible counts",
+      "what_happened_uk": "Після імпорту першого CSV до SQLite запит із групуванням за статусом повернув два відкриті записи й один закритий.",
+      "what_happened_en": "After importing the first CSV into SQLite, grouping by status returned two open records and one closed record.",
+      "why_it_matters_uk": "Той самий запит можна виконати для наступної версії й перевірити зміну розподілу.",
+      "why_it_matters_en": "Running the same query on the next snapshot makes shifts in the distribution visible.",
+      "how_to_use_uk": "Збережіть версії в окремих таблицях. Додайте до редакційного архіву текст запиту та результат.",
+      "how_to_use_en": "Keep snapshots in separate tables. Archive the query and result together.",
+      "limits_uk": "Якщо коди повторюються, підрахунок рядків завищить кількість унікальних об’єктів.",
+      "limits_en": "Repeated IDs can inflate a row count relative to distinct entities."
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🧰",
+      "rubric_en": "|",
+      "rubric_uk": "T",
+      "source_name": "Miller",
+      "source_url": "https://miller.readthedocs.io/en/latest/",
+      "source_date_label_en": "Editorial selection, 26 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 26 грудня 2026",
+      "tags": [
+        "tool-radar",
+        "data quality",
+        "miller"
+      ],
+      "title_uk": "Miller · узгодження форматів",
+      "title_en": "Miller · reconcile formats",
+      "what_happened_uk": "Miller читає CSV, TSV і JSON та дозволяє вибирати поля за назвою. Це зручно, коли наступну версію реєстру опублікували в іншому форматі.",
+      "what_happened_en": "Miller handles CSV, TSV and JSON and selects fields by name, useful when a publisher changes export formats.",
+      "why_it_matters_uk": "Порівняння однойменних полів зменшує залежність від порядку колонок.",
+      "why_it_matters_en": "Named fields make comparisons less sensitive to column order.",
+      "how_to_use_uk": "З обох версій виведіть код і статус в однаковій послідовності. Перевірте коди з початковими нулями.",
+      "how_to_use_en": "Export ID and status in the same order from both snapshots. Check IDs with leading zeroes.",
+      "limits_uk": "Огляд за документацією. Однакові назви полів не гарантують однакового змісту.",
+      "limits_en": "Documentation review only. Identical field names can hide changes in definition."
+    },
+    {
+      "theme": "investigations",
+      "emoji": "🧰",
+      "rubric_en": "|",
+      "rubric_uk": "T",
+      "source_name": "qsv",
+      "source_url": "https://github.com/dathere/qsv",
+      "source_date_label_en": "Editorial selection, 26 December 2026",
+      "source_date_label_uk": "Редакційна добірка, 26 грудня 2026",
+      "tags": [
+        "tool-radar",
+        "data quality",
+        "qsv"
+      ],
+      "title_uk": "qsv · перевірка словника категорій",
+      "title_en": "qsv · audit category values",
+      "what_happened_uk": "Команда frequency у qsv складає частотну таблицю значень вибраного стовпця CSV.",
+      "what_happened_en": "The qsv frequency command tabulates values in a selected CSV column.",
+      "why_it_matters_uk": "Поява нової категорії може пояснити раптове зменшення старої.",
+      "why_it_matters_en": "A newly introduced category may explain a drop in an existing one.",
+      "how_to_use_uk": "Порівняйте переліки статусів за дві дати. Перш ніж об’єднувати написання, звірте їх із довідником видавця.",
+      "how_to_use_en": "Compare status vocabularies across two dates. Consult the publisher’s codebook before merging variants.",
+      "limits_uk": "Огляд за документацією. Перевірте обмеження кількості результатів і спосіб обліку порожніх значень.",
+      "limits_en": "Documentation review only. Check output limits and how empty values are handled."
+    }
+  ]
+}
