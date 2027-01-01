@@ -1,0 +1,158 @@
+{
+  "issue_number": "200",
+  "date_iso": "2027-01-01",
+  "date_label_en": "1 January 2027",
+  "date_label_uk": "1 січня 2027",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "New year, new source constraints",
+  "subtitle_uk": "Новий рік, нові обмеження джерел",
+  "dek_en": "Verification of competing claims, administrative datasets, a search API transition and archival research.",
+  "dek_uk": "Перевірка суперечливих заяв, адміністративні дані, зміна пошукового API та архівні дослідження.",
+  "editorial_frame": {
+    "what_this_is": "Editorial digest for 1 January 2027. Source dates appear on each card.",
+    "what_this_is_not": "An independent investigation or judicial finding."
+  },
+  "rubric_map": [
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🧭 Tradecraft / Методика",
+    "🗃️ Tradecraft / Методика",
+    "👁️ Surveillance Watch / Інфраструктура стеження"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Source window: 26 December 2026–1 January 2027; 26 December programme announcement included on its scheduled commencement date.",
+    "Five editorially selected cards; no filler. Recent local daily drafts and weekly W52 checked for repeated source URLs."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Ceasefire claims: compare counting rules first",
+      "title_uk": "Заяви про перемир’я: спочатку порівнюємо правила підрахунку",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/",
+      "source_date_label_en": "1 January",
+      "source_date_label_uk": "1 січня",
+      "what_happened_en": "Reuters reported competing Ukrainian and Russian allegations of ceasefire violations on New Year’s Day and said it could not independently verify them.",
+      "what_happened_uk": "Reuters повідомило про взаємні заяви України та Росії щодо порушень перемир’я в новорічний день і зазначило, що не змогло незалежно їх перевірити.",
+      "why_it_matters_en": "The apparent comparability of two totals can be misleading if the parties count different event types or reporting periods.",
+      "why_it_matters_uk": "Зовнішня зіставність двох підсумків може вводити в оману, якщо сторони рахують різні типи подій або використовують різні звітні періоди.",
+      "how_to_use_en": "Record each claim with attribution, its stated definition and reporting period. Keep separately confirmed events apart from unverified totals.",
+      "how_to_use_uk": "Фіксуйте кожну заяву із зазначенням джерела, заявленого визначення та звітного періоду. Тримайте окремо незалежно підтверджені події та неперевірені підсумки.",
+      "limits_en": "Attribution is not corroboration; the claims alone do not establish equivalence or responsibility.",
+      "limits_uk": "Посилання на джерело не є незалежним підтвердженням; самі заяви не встановлюють рівнозначності чи відповідальності.",
+      "tags": [
+        "claim verification",
+        "media monitoring",
+        "Ukraine"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "title_en": "Civilian harm: compensation records are a separate dataset",
+      "title_uk": "Шкода цивільним: записи про компенсації — окремий набір даних",
+      "source_name": "ZMINA",
+      "source_url": "https://zmina.info/news/z-1-sichnya-2027-roku-v-ukrayini-rodyny-zagyblyh-czyvilnyh-otrymuvatymut-po-100-tysyach-gryven-dopomogy/",
+      "source_date_label_en": "26 December; effective 1 January",
+      "source_date_label_uk": "26 грудня; початок дії — 1 січня",
+      "what_happened_en": "ZMINA reported that a pilot state assistance programme for families of civilians killed in the war was scheduled to begin on 1 January 2027.",
+      "what_happened_uk": "ZMINA повідомила, що з 1 січня 2027 року має розпочатися пілотна державна програма допомоги родинам цивільних, які загинули внаслідок війни.",
+      "why_it_matters_en": "Applications and decisions under a programme can illuminate administrative recognition, but they do not constitute a complete civilian casualty dataset.",
+      "why_it_matters_uk": "Заяви й рішення в межах програми можуть висвітлювати адміністративне визнання втрат, але не утворюють повного реєстру загиблих цивільних.",
+      "how_to_use_en": "When aggregate statistics become available, document eligibility, reporting period, applications and decisions as separate measures. Compare with independent civilian-harm documentation without collecting personal applicant data.",
+      "how_to_use_uk": "Коли з’являться агреговані показники, окремо документуйте критерії участі, звітний період, заяви й рішення. Зіставляйте їх із незалежною документацією шкоди цивільним, не збираючи персональних даних заявників.",
+      "limits_en": "Programme coverage and payment counts cannot be used as an estimate of total deaths.",
+      "limits_uk": "Охоплення програми та кількість виплат не можна використовувати як оцінку загальної кількості загиблих.",
+      "tags": [
+        "civilian harm",
+        "administrative data",
+        "accountability"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Google Custom Search JSON API: transition deadline",
+      "title_uk": "Google Custom Search JSON API: гранична дата переходу",
+      "source_name": "Google for Developers",
+      "source_url": "https://developers.google.com/custom-search/v1/overview?hl=en",
+      "source_date_label_en": "Transition deadline: 1 January 2027",
+      "source_date_label_uk": "Гранична дата переходу: 1 січня 2027",
+      "what_happened_en": "Google’s documentation says the Custom Search JSON API is closed to new customers and existing customers must transition by 1 January 2027.",
+      "what_happened_uk": "У документації Google зазначено, що Custom Search JSON API закрито для нових клієнтів, а чинні клієнти мають перейти на інші рішення до 1 січня 2027 року.",
+      "why_it_matters_en": "Search-based OSINT automation may silently lose coverage if a failed request is interpreted as an empty result.",
+      "why_it_matters_uk": "Автоматизований пошук у відкритих джерелах може непомітно втратити охоплення, якщо невдалий запит тлумачиться як порожня видача.",
+      "how_to_use_en": "Inventory dependent jobs, test queries against known public records, report failure separately from zero matches and compare coverage before changing adapters. Keep GDELT as a distinct media-monitoring source.",
+      "how_to_use_uk": "Проведіть інвентаризацію залежних завдань, перевірте запити на відомих публічних документах, розрізняйте помилки й нуль збігів та зіставте охоплення перед заміною модулів. Зберігайте GDELT як окреме джерело медіамоніторингу.",
+      "limits_en": "This deadline concerns the specified API, not all Google search services. Alternatives are not necessarily coverage-equivalent.",
+      "limits_uk": "Ця гранична дата стосується конкретного API, а не всіх пошукових сервісів Google. Альтернативи не обов’язково забезпечують однакове охоплення.",
+      "tags": [
+        "search API",
+        "monitoring",
+        "reproducibility"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🗃️",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Public Domain Day: a new historical research window",
+      "title_uk": "День суспільного надбання: нове вікно історичних досліджень",
+      "source_name": "Duke Center for the Study of the Public Domain",
+      "source_url": "https://cspd.law.duke.edu/publicdomainday/2027",
+      "source_date_label_en": "1 January 2027",
+      "source_date_label_uk": "1 січня 2027",
+      "what_happened_en": "Duke University’s annual Public Domain Day guide describes the entry of qualifying works published in 1931 into the United States public domain in 2027.",
+      "what_happened_uk": "Щорічний огляд Університету Дюка до Дня суспільного надбання описує перехід у суспільне надбання США у 2027 році відповідних творів, опублікованих 1931 року.",
+      "why_it_matters_en": "Historical documents and editions can improve provenance research and help trace the earliest publication of a claim or image.",
+      "why_it_matters_uk": "Історичні документи й видання можуть поліпшити дослідження походження матеріалів і допомогти простежити найранішу публікацію твердження чи зображення.",
+      "how_to_use_en": "Record an item’s edition, publication date, repository and stated rights status. Keep archive copies linked to their catalogue records.",
+      "how_to_use_uk": "Фіксуйте видання, дату публікації, сховище та зазначений правовий статус матеріалу. Пов’язуйте архівні копії з відповідними каталожними записами.",
+      "limits_en": "Public-domain status is jurisdiction- and edition-dependent; this guide does not establish rights for every later edition or digitisation.",
+      "limits_uk": "Статус суспільного надбання залежить від юрисдикції та видання; цей огляд не встановлює правовий статус усіх пізніших видань чи цифрових копій.",
+      "tags": [
+        "archives",
+        "provenance",
+        "historical records"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "👁️",
+      "rubric_en": "Surveillance Watch",
+      "rubric_uk": "Інфраструктура стеження",
+      "title_en": "Local public records behind surveillance reporting",
+      "title_uk": "Місцеві публічні документи за матеріалами про стеження",
+      "source_name": "404 Media",
+      "source_url": "https://www.404media.co/our-favorite-moments-of-2026/",
+      "source_date_label_en": "1 January",
+      "source_date_label_uk": "1 січня",
+      "what_happened_en": "In its 2026 retrospective, 404 Media highlighted readers’ participation in local public discussions about surveillance and technology infrastructure.",
+      "what_happened_uk": "У підсумковому матеріалі за 2026 рік 404 Media звернуло увагу на участь читачів у місцевих публічних обговореннях стеження й технологічної інфраструктури.",
+      "why_it_matters_en": "Municipal records can connect national technology debates with concrete public decisions and procurement processes.",
+      "why_it_matters_uk": "Муніципальні документи дають змогу пов’язувати загальнонаціональні дискусії про технології з конкретними публічними рішеннями та закупівлями.",
+      "how_to_use_en": "For a public-policy claim, trace the public meeting, agenda, minutes and adopted resolution. Distinguish a discussion from a vote and a vote from implementation.",
+      "how_to_use_uk": "Для перевірки твердження про публічну політику простежте відкрите засідання, порядок денний, протокол та ухвалене рішення. Розрізняйте обговорення, голосування й виконання рішення.",
+      "limits_en": "A retrospective illustrates the method; it does not establish how widespread or effective civic participation was.",
+      "limits_uk": "Підсумковий матеріал ілюструє методику, але не встановлює масштабів чи ефективності громадської участі.",
+      "tags": [
+        "surveillance",
+        "public records",
+        "civic oversight"
+      ]
+    }
+  ]
+}
