@@ -1,0 +1,157 @@
+{
+  "issue_number": "199",
+  "date_iso": "2026-12-31",
+  "date_label_en": "31 December 2026",
+  "date_label_uk": "31 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Counting without confusing categories",
+  "subtitle_uk": "Рахувати, не змішуючи категорій",
+  "dek_en": "Exchange monitoring, human rights surveys, occupation court records, budgets and platform accountability.",
+  "dek_uk": "Моніторинг обмінів, опитування про права людини, документи окупаційних судів, бюджети та підзвітність платформ.",
+  "editorial_frame": {
+    "what_this_is": "Editorial digest for 31 December 2026. Source dates appear on each card.",
+    "what_this_is_not": "An independent investigation or judicial finding."
+  },
+  "rubric_map": [
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🧭 Tradecraft / Методика",
+    "👁️ Surveillance Watch / Інфраструктура стеження"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Source window: 30–31 December 2026.",
+    "Five editorially selected cards; no filler. Recent local daily drafts and weekly W52 checked for repeated source URLs."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Prisoner exchanges: stages and cumulative totals",
+      "title_uk": "Обміни полоненими: етапи та підсумкові числа",
+      "source_name": "Координаційний штаб з питань поводження з військовополоненими",
+      "source_url": "https://koordshtab.gov.ua/posts/novyy-etap-velykoho-obminu-shche-350-ukrayinskykh-voyiniv-zustrichayut-novyy-rik-na-batkivshchyni-4117",
+      "source_date_label_en": "31 December",
+      "source_date_label_uk": "31 грудня",
+      "what_happened_en": "Ukraine’s Coordination Headquarters announced the return of another 350 Ukrainian service members in an exchange stage, following the previous day’s announcement.",
+      "what_happened_uk": "Координаційний штаб повідомив про повернення ще 350 українських військовослужбовців у межах нового етапу обміну після повідомлення попереднього дня.",
+      "why_it_matters_en": "A stage, a cumulative total and the number of media reports are three different units of observation.",
+      "why_it_matters_uk": "Етап обміну, накопичений підсумок і кількість публікацій у медіа — три різні одиниці обліку.",
+      "how_to_use_en": "Maintain an event register keyed by official announcement and reporting period. Link international and local coverage to the same event without adding repeated numbers.",
+      "how_to_use_uk": "Ведіть реєстр подій за офіційними повідомленнями та звітними періодами. Прив’язуйте міжнародні й місцеві публікації до тієї самої події, не додаючи повторно наведені числа.",
+      "limits_en": "Do not derive unconfirmed individual outcomes or totals for other categories from this announcement.",
+      "limits_uk": "Не виводьте з цього повідомлення непідтверджені індивідуальні результати або підсумки щодо інших категорій.",
+      "tags": [
+        "exchanges",
+        "event deduplication",
+        "media monitoring"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "Human rights surveys: measuring perceptions",
+      "title_uk": "Опитування про права людини: вимірювання сприйняття",
+      "source_name": "ZMINA",
+      "source_url": "https://zmina.info/news/u-2026-roczi-v-ukrayini-najkrashhe-dotrymuyutsya-kulturni-prava-opytuvannya/",
+      "source_date_label_en": "31 December",
+      "source_date_label_uk": "31 грудня",
+      "what_happened_en": "ZMINA reported results from the fifth wave of a Ukrainian human rights survey. Respondents rated observance of cultural rights highest, at 3.4 out of five.",
+      "what_happened_uk": "ZMINA оприлюднила результати п’ятої хвилі українського опитування про права людини. Найвище респонденти оцінили дотримання культурних прав — 3,4 бала з п’яти.",
+      "why_it_matters_en": "Survey perceptions can illuminate public experience but do not directly measure violations or institutional compliance.",
+      "why_it_matters_uk": "Сприйняття респондентів допомагає зрозуміти суспільний досвід, але безпосередньо не вимірює порушень чи виконання інституційних зобов’язань.",
+      "how_to_use_en": "Compare question wording, sample design and fieldwork dates across survey waves. Plot the scale and response categories explicitly.",
+      "how_to_use_uk": "Порівнюйте формулювання запитань, структуру вибірки та дати польового етапу між хвилями. На графіку чітко позначайте шкалу й категорії відповідей.",
+      "limits_en": "Avoid extrapolating small score differences without uncertainty estimates or treating perceptions as audited outcomes.",
+      "limits_uk": "Не тлумачте невеликі відмінності оцінок без показників невизначеності й не прирівнюйте сприйняття до перевірених результатів.",
+      "tags": [
+        "survey",
+        "human rights",
+        "data literacy"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "title_en": "Occupation court notices as evidence of repression",
+      "title_uk": "Повідомлення окупаційних судів як свідчення репресій",
+      "source_name": "ZMINA",
+      "source_url": "https://zmina.info/news/v-okupovanij-zaporizkij-oblasti-chotyroh-ukrayincziv-nezakonno-zasudyly-za-pidtrymku-zsu-ta-peredachu-danyh-ukrayini/",
+      "source_date_label_en": "31 December",
+      "source_date_label_uk": "31 грудня",
+      "what_happened_en": "ZMINA reported sentences issued by occupation courts against four Ukrainians in occupied Zaporizhzhia region.",
+      "what_happened_uk": "ZMINA повідомила про вироки окупаційних судів щодо чотирьох українців на окупованій території Запорізької області.",
+      "why_it_matters_en": "An occupation authority’s public notice documents its stated actions, not the truth of its accusations or the legitimacy of its proceedings.",
+      "why_it_matters_uk": "Публічне повідомлення окупаційного органу документує заявлені ним дії, а не правдивість звинувачень чи законність провадження.",
+      "how_to_use_en": "Preserve the public notice and any independently available rights-monitoring documentation; label allegations, confirmed procedural events and legal assessments separately. Redact personal data in public summaries.",
+      "how_to_use_uk": "Зберігайте публічне повідомлення та незалежні правозахисні матеріали, якщо вони доступні; окремо позначайте звинувачення, підтверджені процесуальні події й правові оцінки. У публічних оглядах приховуйте персональні дані.",
+      "limits_en": "An occupation court notice alone is not an independently verified account of the alleged conduct.",
+      "limits_uk": "Саме повідомлення окупаційного суду не є незалежно перевіреним описом інкримінованих дій.",
+      "tags": [
+        "occupation",
+        "repression",
+        "source criticism"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Follow a budget decision through the records",
+      "title_uk": "Як простежити бюджетне рішення за документами",
+      "source_name": "ZMINA",
+      "source_url": "https://zmina.info/news/genasambleya-oon-zatverdyla-byudzhet-na-2027-rik-pravozahysnyky-zanepokoyeni-nedostatnim-finansuvannyam/",
+      "source_date_label_en": "31 December",
+      "source_date_label_uk": "31 грудня",
+      "what_happened_en": "The UN General Assembly approved its 2027 budget. ZMINA reported rights organisations’ concern about insufficient funding for accountability work.",
+      "what_happened_uk": "Генеральна Асамблея ООН затвердила бюджет на 2027 рік. ZMINA повідомила про занепокоєння правозахисних організацій через недостатнє фінансування роботи з притягнення до відповідальності.",
+      "why_it_matters_en": "A headline budget figure cannot establish whether a particular investigation or monitoring mandate has gained or lost capacity.",
+      "why_it_matters_uk": "Загальна цифра бюджету не показує, чи зросла або зменшилася спроможність конкретного розслідування чи моніторингового мандата.",
+      "how_to_use_en": "Trace the approved resolution, programme-level allocations and subsequent expenditure reports. Preserve financial year, currency and budget scope.",
+      "how_to_use_uk": "Простежте затверджену резолюцію, асигнування за програмами та наступні звіти про витрати. Зберігайте фінансовий рік, валюту й межі бюджету.",
+      "limits_en": "Approved appropriations are not actual expenditure, and projected consequences require later verification.",
+      "limits_uk": "Затверджені асигнування не є фактичними витратами, а прогнозовані наслідки потребують подальшої перевірки.",
+      "tags": [
+        "UN",
+        "budget",
+        "accountability"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "👁️",
+      "rubric_en": "Surveillance Watch",
+      "rubric_uk": "Інфраструктура стеження",
+      "title_en": "Platform accountability: a proposed settlement is not a final order",
+      "title_uk": "Підзвітність платформ: запропоноване врегулювання ще не є остаточним рішенням",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "source_date_label_en": "30 December",
+      "source_date_label_uk": "30 грудня",
+      "what_happened_en": "The Record reported a proposed settlement in litigation involving Snap and state attorneys general, including financial and safety-related provisions.",
+      "what_happened_uk": "The Record повідомило про запропоновану угоду щодо врегулювання судового спору за участю Snap і генеральних прокурорів штатів, з фінансовими положеннями та вимогами щодо безпеки.",
+      "why_it_matters_en": "A legal settlement can become a baseline for measuring platform changes, but only if its procedural status and obligations are clear.",
+      "why_it_matters_uk": "Судове врегулювання може стати основою для оцінювання змін на платформі, але лише за умови чіткого розуміння процесуального статусу й зобов’язань.",
+      "how_to_use_en": "Track the proposed text, any court approval and subsequent official compliance reports as separate milestones.",
+      "how_to_use_uk": "Відстежуйте текст запропонованої угоди, можливе затвердження судом і наступні офіційні звіти про виконання як окремі етапи.",
+      "limits_en": "A proposal does not establish final enforceability or successful implementation.",
+      "limits_uk": "Пропозиція не доводить остаточної юридичної обов’язковості чи успішного виконання.",
+      "tags": [
+        "platform accountability",
+        "legal records",
+        "verification"
+      ]
+    }
+  ]
+}
