@@ -1,0 +1,157 @@
+{
+  "issue_number": "198",
+  "date_iso": "2026-12-30",
+  "date_label_en": "30 December 2026",
+  "date_label_uk": "30 грудня 2026",
+  "slug": "open-source-signal",
+  "title_en": "Open Source Signal",
+  "title_uk": "Сигнал відкритих джерел",
+  "issue_type": "Daily Signal",
+  "language_label": "EN + UKR",
+  "subtitle_en": "Documents, records and gaps",
+  "subtitle_uk": "Документи, записи та прогалини",
+  "dek_en": "Occupation records, mortality data, disinformation corpora and the reliability of digital sources.",
+  "dek_uk": "Документи окупаційних органів, дані про смертність, корпуси дезінформації та надійність цифрових джерел.",
+  "editorial_frame": {
+    "what_this_is": "Editorial digest for 30 December 2026. Source dates appear on each card.",
+    "what_this_is_not": "An independent investigation or judicial finding."
+  },
+  "rubric_map": [
+    "🇺🇦 Ukraine Lens / Українська оптика",
+    "⚖️ War Crimes Verification / Верифікація воєнних злочинів",
+    "🧭 Tradecraft / Методика",
+    "🛡️ Investigator OPSEC / Безпека дослідника"
+  ],
+  "footer_note": "Open Source Signal — preserve sources, document uncertainty, verify independently.",
+  "internal_notes": [
+    "Source window: 29–30 December 2026.",
+    "Five editorially selected cards; no filler. Recent local daily drafts and weekly W52 checked for repeated source URLs."
+  ],
+  "items": [
+    {
+      "theme": "ukraine",
+      "emoji": "🇺🇦",
+      "rubric_en": "Ukraine Lens",
+      "rubric_uk": "Українська оптика",
+      "title_en": "An occupation decree is not proof of implementation",
+      "title_uk": "Окупаційний указ не є доказом його виконання",
+      "source_name": "ZMINA",
+      "source_url": "https://zmina.info/news/prokuratura-rozsliduye-sprobu-rosiyi-pryvlasnyty-chastynu-azovo-syvaskogo-naczionalnogo-pryrodnogo-parku/",
+      "source_date_label_en": "30 December",
+      "source_date_label_uk": "30 грудня",
+      "what_happened_en": "ZMINA reported a Ukrainian prosecutor’s investigation into an attempt by Russia to appropriate part of the Azov-Syvash National Nature Park, following a Russian decree dated 17 December.",
+      "what_happened_uk": "ZMINA повідомила про розслідування українською прокуратурою спроби Росії привласнити частину Азово-Сиваського національного природного парку після російського указу від 17 грудня.",
+      "why_it_matters_en": "A document can establish an administrative claim without establishing control or environmental damage.",
+      "why_it_matters_uk": "Документ може підтверджувати адміністративну претензію, але не фактичний контроль або шкоду довкіллю.",
+      "how_to_use_en": "Archive the decree and prosecutor’s notice as distinct records. Compare legal descriptions with historical public park records and document any discrepancies.",
+      "how_to_use_uk": "Збережіть указ і повідомлення прокуратури як окремі документи. Зіставте юридичні описи з історичними відкритими документами парку.",
+      "limits_en": "An investigation is not a judgment; the decree alone cannot quantify environmental harm.",
+      "limits_uk": "Розслідування не є вироком; сам указ не визначає розміру екологічної шкоди.",
+      "tags": [
+        "occupation",
+        "environment",
+        "document verification"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "⚖️",
+      "rubric_en": "War Crimes Verification",
+      "rubric_uk": "Верифікація воєнних злочинів",
+      "title_en": "Reading Russian mortality records critically",
+      "title_uk": "Як критично читати російські записи про смертність",
+      "source_name": "Slidstvo.Info",
+      "source_url": "https://www.slidstvo.info/news/ponad-3-4-tysiachi-meshkantsiv-okupovanykh-terytoriy-iaki-voiuvaly-za-rf-zahynuly-pid-pokrovskom-i-siverskom-dani-rosstatu/",
+      "source_date_label_en": "30 December",
+      "source_date_label_uk": "30 грудня",
+      "what_happened_en": "Slidstvo.Info analysed Rosstat death-registration data to identify men recorded as residents of occupied Ukrainian territories who died in connection with the war. The analysis uses residence, cause and employment categories.",
+      "what_happened_uk": "Slidstvo.Info проаналізувало дані Росстату про реєстрацію смертей, щоб виокремити чоловіків, записаних як мешканці окупованих територій України, які загинули у зв’язку з війною. Аналіз спирається на місце проживання, причину смерті та категорії зайнятості.",
+      "why_it_matters_en": "Administrative classifications offer a way to study hidden populations but are not equivalent to individual proof of recruitment or coercion.",
+      "why_it_matters_uk": "Адміністративні класифікації дають змогу досліджувати приховані групи, але не є індивідуальним доказом вербування чи примусу.",
+      "how_to_use_en": "Document inclusion criteria, the reporting cutoff and missing values. Publish aggregate sensitivity checks under alternative definitions.",
+      "how_to_use_uk": "Задокументуйте критерії відбору, дату зрізу й пропуски. Публікуйте агреговані результати перевірки за альтернативними визначеннями.",
+      "limits_en": "Registered residence does not establish pre-occupation residence. Incomplete registration and uncertain categories limit conclusions.",
+      "limits_uk": "Зареєстроване місце проживання не встановлює місця проживання до окупації. Неповнота реєстрації та неоднозначність категорій обмежують висновки.",
+      "tags": [
+        "mortality records",
+        "methodology",
+        "accountability"
+      ]
+    },
+    {
+      "theme": "ukraine",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "Repeated propaganda narratives are not a forecast",
+      "title_uk": "Повторювані пропагандистські наративи — ще не прогноз",
+      "source_name": "ZMINA / Центр протидії дезінформації",
+      "source_url": "https://zmina.info/news/rosiya-vykorystovuye-proty-krayin-nato-ti-sami-propagandystski-naratyvy-shho-j-pered-vtorgnennyam-v-ukrayinu-doslidzhennya/",
+      "source_date_label_en": "30 December",
+      "source_date_label_uk": "30 грудня",
+      "what_happened_en": "ZMINA covered a study comparing Russian propaganda narratives in the 100 days preceding the full-scale invasion of Ukraine with a 100-day period in 2026 involving six NATO countries.",
+      "what_happened_uk": "ZMINA розповіла про дослідження, у якому порівняно російські пропагандистські наративи за 100 днів до повномасштабного вторгнення в Україну та за 100-денний період 2026 року щодо шести країн НАТО.",
+      "why_it_matters_en": "The comparison makes recurring narrative patterns measurable, provided the underlying corpora are comparable.",
+      "why_it_matters_uk": "Порівняння дає змогу вимірювати повторюваність наративів за умови зіставності корпусів публікацій.",
+      "how_to_use_en": "In GDELT-based monitoring, retain article counts and source coverage, deduplicate syndicated stories, and code recurring frames using a documented scheme.",
+      "how_to_use_uk": "У медіамоніторингу на основі GDELT зберігайте кількість матеріалів та охоплення джерел, усувайте дублікати передруків і кодуйте повторювані наративи за задокументованою схемою.",
+      "limits_en": "Similarity of narratives cannot establish an impending attack or its probability.",
+      "limits_uk": "Схожість наративів не доводить неминучість нападу і не визначає його ймовірності.",
+      "tags": [
+        "GDELT",
+        "media monitoring",
+        "disinformation"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🧭",
+      "rubric_en": "Tradecraft",
+      "rubric_uk": "Методика",
+      "title_en": "When a court-record system goes offline",
+      "title_uk": "Коли судова інформаційна система недоступна",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "source_date_label_en": "30 December",
+      "source_date_label_uk": "30 грудня",
+      "what_happened_en": "Rhode Island’s courts cancelled scheduled proceedings following a technology incident, The Record reported.",
+      "what_happened_uk": "Як повідомило The Record, суди Род-Айленду скасували заплановані засідання після інциденту з інформаційними системами.",
+      "why_it_matters_en": "A missing court record may reflect disrupted access rather than a missing proceeding or deleted evidence.",
+      "why_it_matters_uk": "Відсутність судового запису може пояснюватися порушенням доступу, а не відсутністю засідання чи видаленням доказів.",
+      "how_to_use_en": "Maintain a source-availability log with retrieval dates, error categories and official public notices. Recheck missing entries after restoration.",
+      "how_to_use_uk": "Ведіть журнал доступності джерел із датами отримання, категоріями помилок та офіційними повідомленнями. Повторно перевіряйте пропущені записи після відновлення.",
+      "limits_en": "The reported disruption does not prove ransomware, deletion or compromise of particular records.",
+      "limits_uk": "Описаний збій не доводить застосування програми-вимагача, видалення чи компрометації конкретних записів.",
+      "tags": [
+        "court records",
+        "source availability",
+        "archives"
+      ]
+    },
+    {
+      "theme": "global",
+      "emoji": "🛡️",
+      "rubric_en": "Investigator OPSEC",
+      "rubric_uk": "Безпека дослідника",
+      "title_en": "AI security: separate confirmed exposure from assumptions",
+      "title_uk": "Безпека ШІ: відокремлюємо підтверджений витік від припущень",
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source_date_label_en": "29 December",
+      "source_date_label_uk": "29 грудня",
+      "what_happened_en": "Google published a statement about unauthorised exfiltration from a testing environment.",
+      "what_happened_uk": "Google оприлюднила заяву про несанкціоноване виведення даних із тестового середовища.",
+      "why_it_matters_en": "Incident notices often leave important scope questions unanswered. Researchers need to distinguish the confirmed environment, affected material and unknowns.",
+      "why_it_matters_uk": "Повідомлення про інциденти часто залишають питання щодо масштабу без відповіді. Дослідникам слід розрізняти підтверджене середовище, уражені матеріали та невідомі обставини.",
+      "how_to_use_en": "Keep a timeline of public notices and revisions. Record exactly what the provider confirms; review what sensitive research material is sent to external AI services.",
+      "how_to_use_uk": "Ведіть хронологію публічних повідомлень та їхніх уточнень. Фіксуйте саме те, що підтверджує постачальник; перегляньте, які чутливі матеріали досліджень передаються зовнішнім сервісам ШІ.",
+      "limits_en": "Do not infer a particular model, dataset or customer-data exposure from unspecified details.",
+      "limits_uk": "Не робіть висновків щодо витоку конкретної моделі, набору даних або даних клієнтів на підставі невизначених подробиць.",
+      "tags": [
+        "AI safety",
+        "incident reporting",
+        "OPSEC"
+      ]
+    }
+  ]
+}
