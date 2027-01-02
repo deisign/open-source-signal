@@ -89,3 +89,10 @@ Read `tool-radar-backlog.md` before Saturday selection and Toolkit updates. Eval
 - Weekly W48 canonical file committed in 7debb7c. Erroneous daily #172 removed in c2eedd3. User confirmed deployment; CI run not independently inspected.
 - Weekly Telegram workflow switched to W48 in 75bbbdb. Single request telegram/weekly_requests/2026-W48.json committed in 2999a00. Delivery not yet verified; do not resend without inspecting the run.
 - Read brain.md before publication; never substitute daily schema for weekly. Next daily number should be checked against the archive (#172 expected).
+
+
+## Operational state — 2027-01-02 (Kyiv)
+
+- Tool Radar #201 (2 January 2027): issue commit f786263c3210b990068f1fc09fa5605b12fc3c57, Toolkit commit 98785427803fc18067b252a0cdf3cee839ced834, backlog commit 8b80fb6e973d9cc863afc7fd411e87e96b65661d. Pages run 53318113452 completed with success (tests, site build, toolkit build and deployment); public issue verified at https://osintsignal.org/issues/open-source-signal-2027-01-02.html. Public Toolkit includes the new records.
+- Seven Toolkit entries (Data.gov.ua API, SearXNG, Brave Search API, Mojeek Search API, Marginalia Search, Mwmbl, OpenAlex) are documentation-reviewed watchlist, not independently tested. Registry 210 → 217 total, 214 public. Preserve GDELT as media-monitoring foundation; new search providers complement it. Backlog contains follow-up tasks for Galileo and Cooper.
+- #201 Telegram not requested or sent yet. For a subsequent request check sent log and deployment before dispatch. Next regular edition is Sunday Weekly Magazine W53 (ISO week-year 2026), subject to verifying the archive and explicit approval.
