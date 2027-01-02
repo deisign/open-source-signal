@@ -11328,3 +11328,282 @@
   coverage_checked_at: "2026-12-12"
   publication_refs: [{"issue":"2026-12-12.json","item_index":5,"href":"issues/open-source-signal-2026-12-12.html"}]
   mention_refs: []
+
+
+- id: data_gov_ua_api
+  name: Data.gov.ua API
+  url: https://data.gov.ua/help/api
+  category: data_analysis_monitoring
+  use_cases:
+  - A search engine may miss a dataset that an agency has already published. The catalogue provides a direct route to the
+    responsible publisher, licence and resource.
+  input: Public dataset keyword or ID
+  output: Dataset and resource metadata; links to files
+  access: free
+  requires_login: false
+  api_available: true
+  access_details_verified: true
+  opsec_level: low
+  legal_risk: low
+  evidence_value: high
+  automation_value: medium
+  learning_cost: low
+  tested_status: watchlist
+  public: true
+  project_fit: A search engine may miss a dataset that an agency has already published. The catalogue provides a direct route
+    to the responsible publisher, licence and resource.
+  notes: Catalogue completeness and update frequency depend on publishers; a metadata record is not confirmation that its
+    file is current or complete. Consult the dataset licence. Documentation reviewed, API not executed.
+  use_cases_uk:
+  - Пошуковик може не бачити набір, який розпорядник уже оприлюднив. Каталог дає прямий шлях до джерела даних, ліцензії та
+    файлів.
+  input_uk:
+  - Ключове слово або ID публічного набору
+  output_uk:
+  - Метадані наборів і ресурсів; посилання на файли
+  notes_uk: Повнота каталогу й частота оновлення залежать від розпорядників. Картка набору не гарантує актуальності чи повноти
+    файла. Перевіряйте ліцензію набору. Документацію переглянуто, запит до API не виконували.
+  coverage_status: reviewed
+  coverage_checked_at: '2027-01-02'
+  publication_refs:
+  - issue: 2027-01-02.json
+    item_index: 0
+    href: issues/open-source-signal-2027-01-02.html
+  mention_refs: []
+- id: searxng
+  name: SearXNG
+  url: https://docs.searxng.org/dev/search_api.html
+  category: data_analysis_monitoring
+  use_cases:
+  - A self-hosted instance can provide a common interface for multiple search adapters without requiring each researcher to
+    use a separate website.
+  input: Non-confidential public search query
+  output: Aggregated results; JSON, CSV or RSS when enabled
+  access: free
+  requires_login: false
+  api_available: true
+  access_details_verified: true
+  opsec_level: medium
+  legal_risk: low
+  evidence_value: medium
+  automation_value: high
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: A self-hosted instance can provide a common interface for multiple search adapters without requiring each researcher
+    to use a separate website.
+  notes: SearXNG does not maintain a universal independent index; it depends on upstream engines, their access rules, syntax
+    and availability. Queries still reach those services; avoid confidential material. Documentation review only.
+  use_cases_uk:
+  - Власний екземпляр дає спільний інтерфейс для кількох пошукових служб замість ручного перемикання між сайтами.
+  input_uk:
+  - Неконфіденційний публічний пошуковий запит
+  output_uk:
+  - Об’єднана видача; JSON, CSV або RSS, якщо увімкнено
+  notes_uk: 'SearXNG не має універсального незалежного індексу: він залежить від зовнішніх служб, правил доступу, синтаксису
+    й доступності. Запити надходять до цих служб; не передавайте конфіденційні матеріали. Лише огляд документації.'
+  coverage_status: reviewed
+  coverage_checked_at: '2027-01-02'
+  publication_refs:
+  - issue: 2027-01-02.json
+    item_index: 1
+    href: issues/open-source-signal-2027-01-02.html
+  mention_refs: []
+- id: brave_search_api
+  name: Brave Search API
+  url: https://api-dashboard.search.brave.com/documentation/services/web-search
+  category: data_analysis_monitoring
+  use_cases:
+  - This is a candidate for replacing a generic web-search adapter, not an identical replacement for Google’s corpus or ranking.
+  input: Public search query and optional filters
+  output: Ranked URLs and snippets
+  access: freemium
+  requires_login: true
+  api_available: true
+  access_details_verified: true
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: high
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: This is a candidate for replacing a generic web-search adapter, not an identical replacement for Google’s corpus
+    or ranking.
+  notes: Plan features can differ, and a freshness filter is not a verified publication date. Check retention rights before
+    storing responses. Coverage and pricing are provider descriptions, not independent measurements.
+  use_cases_uk:
+  - Це кандидат на заміну модуля загального вебпошуку, але не тотожна заміна корпусу й ранжування Google.
+  input_uk:
+  - Публічний запит та необов’язкові фільтри
+  output_uk:
+  - Ранжовані URL і фрагменти тексту
+  notes_uk: Доступні можливості залежать від тарифу, а часовий фільтр не підтверджує дату публікації. Перед зберіганням відповідей
+    перевірте умови. Охоплення й тарифи наведено за документацією постачальника; незалежних вимірювань не проводили.
+  coverage_status: reviewed
+  coverage_checked_at: '2027-01-02'
+  publication_refs:
+  - issue: 2027-01-02.json
+    item_index: 2
+    href: issues/open-source-signal-2027-01-02.html
+  mention_refs: []
+- id: mojeek_search_api
+  name: Mojeek Search API
+  url: https://docs.mojeek.com/
+  category: data_analysis_monitoring
+  use_cases:
+  - A second independently maintained index can reveal relevant URLs missing from the first search provider. Agreement between
+    search engines is not independent confirmation of the underlying claim.
+  input: Public query and language or ranking options
+  output: Ranked web results in JSON or XML
+  access: paid
+  requires_login: true
+  api_available: true
+  access_details_verified: true
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: high
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: A second independently maintained index can reveal relevant URLs missing from the first search provider. Agreement
+    between search engines is not independent confirmation of the underlying claim.
+  notes: The service requires an account and key. The provider says a card is required for the introductory credit and the
+    Startup plan allows only short-term caching. No coverage or cost benchmark performed.
+  use_cases_uk:
+  - Другий незалежно сформований індекс може знайти джерела, які пропустив перший пошуковик. Однакові результати двох пошуковиків
+    не є незалежним підтвердженням самого твердження.
+  input_uk:
+  - Публічний запит, параметри мови чи ранжування
+  output_uk:
+  - Ранжована вебвидача в JSON або XML
+  notes_uk: Сервіс потребує облікового запису й ключа. За даними постачальника, для стартового кредиту потрібна картка, а
+    початковий тариф дозволяє лише короткострокове кешування. Порівняльних вимірювань охоплення чи вартості не проводили.
+  coverage_status: reviewed
+  coverage_checked_at: '2027-01-02'
+  publication_refs:
+  - issue: 2027-01-02.json
+    item_index: 3
+    href: issues/open-source-signal-2027-01-02.html
+  mention_refs: []
+- id: marginalia_search
+  name: Marginalia Search
+  url: https://about.marginalia-search.com/article/api/
+  category: data_analysis_monitoring
+  use_cases:
+  - Smaller specialist websites, personal research blogs and long-lived reference pages can offer useful context that is hard
+    to discover through mainstream ranking.
+  input: Public research query
+  output: Candidate web pages and source links
+  access: freemium
+  requires_login: false
+  api_available: true
+  access_details_verified: true
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: low
+  tested_status: watchlist
+  public: true
+  project_fit: Smaller specialist websites, personal research blogs and long-lived reference pages can offer useful context
+    that is hard to discover through mainstream ranking.
+  notes: The shared key is rate-limited and cannot create custom filters. Non-commercial API terms include CC BY-NC-SA 4.0;
+    commercial terms differ. A niche index is not a complete news archive. Not independently tested.
+  use_cases_uk:
+  - Невеликі спеціалізовані сайти, дослідницькі блоги й давні довідкові сторінки можуть містити корисний контекст, який складно
+    знайти у звичайній видачі.
+  input_uk:
+  - Публічний дослідницький запит
+  output_uk:
+  - Потенційні вебджерела та посилання
+  notes_uk: Спільний ключ має обмеження частоти запитів і не дозволяє створювати власні фільтри. Некомерційний API має умови
+    CC BY-NC-SA 4.0; комерційні умови інші. Нішевий індекс не є повним архівом новин. Незалежного тестування не проводили.
+  coverage_status: reviewed
+  coverage_checked_at: '2027-01-02'
+  publication_refs:
+  - issue: 2027-01-02.json
+    item_index: 4
+    href: issues/open-source-signal-2027-01-02.html
+  mention_refs: []
+- id: mwmbl
+  name: Mwmbl
+  url: https://developer.mwmbl.org/
+  category: data_analysis_monitoring
+  use_cases:
+  - A community-built index is useful as an experimental additional source, particularly when comparing how different ranking
+    systems surface public references.
+  input: Public research query
+  output: Ranked web results from community index
+  access: freemium
+  requires_login: false
+  api_available: true
+  access_details_verified: true
+  opsec_level: medium
+  legal_risk: medium
+  evidence_value: medium
+  automation_value: medium
+  learning_cost: low
+  tested_status: watchlist
+  public: true
+  project_fit: A community-built index is useful as an experimental additional source, particularly when comparing how different
+    ranking systems surface public references.
+  notes: Free quota is not a coverage guarantee. The index is developing and not assumed equivalent to large commercial engines.
+    The anonymous limit is tied to IP; do not evade it. No hands-on benchmark.
+  use_cases_uk:
+  - Індекс, який розвиває спільнота, цікавий як додаткове експериментальне джерело для порівняння результатів різних систем
+    ранжування.
+  input_uk:
+  - Публічний дослідницький запит
+  output_uk:
+  - Ранжована видача з індексу спільноти
+  notes_uk: Безплатна квота не гарантує охоплення. Індекс розвивається; його не можна вважати рівноцінним великим комерційним
+    пошуковикам. Анонімний ліміт прив’язаний до IP; не обходьте його. Практичного порівняння не проводили.
+  coverage_status: reviewed
+  coverage_checked_at: '2027-01-02'
+  publication_refs:
+  - issue: 2027-01-02.json
+    item_index: 5
+    href: issues/open-source-signal-2027-01-02.html
+  mention_refs: []
+- id: openalex
+  name: OpenAlex
+  url: https://help.openalex.org/api/
+  category: data_analysis_monitoring
+  use_cases:
+  - An OSINT researcher looking for a method, such as an evaluation of satellite-image classification or source-verification
+    techniques, needs the underlying research rather than a generated summary.
+  input: Public research topic, identifier or filters
+  output: Bibliographic metadata, identifiers and work links
+  access: freemium
+  requires_login: false
+  api_available: true
+  access_details_verified: true
+  opsec_level: medium
+  legal_risk: low
+  evidence_value: high
+  automation_value: high
+  learning_cost: medium
+  tested_status: watchlist
+  public: true
+  project_fit: An OSINT researcher looking for a method, such as an evaluation of satellite-image classification or source-verification
+    techniques, needs the underlying research rather than a generated summary.
+  notes: Catalogue entries do not establish peer-review status or the correctness of findings. Metadata licensing does not
+    automatically grant rights to the linked full text. Check current access limits. Documentation reviewed only.
+  use_cases_uk:
+  - Осінтерові, який шукає методику, наприклад оцінювання класифікації супутникових зображень чи перевірки джерел, потрібні
+    самі дослідження, а не згенеровані перекази.
+  input_uk:
+  - Публічна тема дослідження, ідентифікатор або фільтри
+  output_uk:
+  - Бібліографічні метадані, ідентифікатори та посилання на праці
+  notes_uk: Каталожний запис не підтверджує рецензування чи правильності висновків. Ліцензія метаданих не поширюється автоматично
+    на повний текст за посиланням. Перевіряйте актуальні обмеження доступу. Лише огляд документації.
+  coverage_status: reviewed
+  coverage_checked_at: '2027-01-02'
+  publication_refs:
+  - issue: 2027-01-02.json
+    item_index: 6
+    href: issues/open-source-signal-2027-01-02.html
+  mention_refs: []
